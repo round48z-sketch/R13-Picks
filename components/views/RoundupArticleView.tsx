@@ -8,6 +8,7 @@ import { AffiliateButton } from "@/components/AffiliateButton";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import type { Article } from "@/content/articles";
 import { getA8ProductLinkHtml } from "@/content/a8-product-links";
+import { monitorGuideSlug, headphoneGuideSlug, nightImageAds, nightPurchaseAds, nightSourceLabel } from "@/content/night-editorial-20261223";
 import { getPilotMoshimoMaterial } from "@/content/pilot-moshimo-rakuten-materials";
 import { affiliateLinks } from "@/content/affiliate-links";
 import type { Locale } from "@/content/i18n/config";
@@ -33,13 +34,16 @@ export function RoundupArticleView({
   const ui = getUi(locale);
   const picks = article.picks ?? [];
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
-  // Scope the new purchase button strictly to the two approved comparison articles.
+  const isNightGuide = article.slug === monitorGuideSlug || article.slug === headphoneGuideSlug;
+  const isA8NightGuide = article.slug === headphoneGuideSlug;
+  // Scope the direct purchase button to the explicitly approved guides.
   const directPurchase = officialMaterials && (
     article.slug === "laptop-stand-comparison-2" ||
-    article.slug === "desk-light-clamp-vs-base-3"
+    article.slug === "desk-light-clamp-vs-base-3" || isNightGuide
   );
   const sourceLabel = { ja: "確認した販売元・公式資料", en: "Seller and official sources", ko: "판매처 및 공식 자료", zh: "销售方与官方资料" }[locale];
   const adMaterialLabel = { ja: "PR｜商品写真から楽天市場の商品ページへ", en: "Ad · Product photo links to Rakuten", ko: "광고 · 상품 사진을 누르면 라쿠텐 상품 페이지", zh: "广告 · 商品图片链接至乐天商品页" }[locale];
+  const a8Label = { ja: "PR｜商品写真からe☆イヤホンの商品ページへ", en: "Ad · Product photo links to e☆earphone", ko: "광고 · 상품 사진을 누르면 e☆이어폰 상품 페이지", zh: "广告 · 商品图片链接至 e☆earphone 商品页" }[locale];
   const hero = article.heroImage ?? article.image;
   const url = `${getSiteUrl()}${localizePath(`/picks/${article.slug}`, locale)}`;
   const jsonLdImage = hero.src.startsWith("http") ? hero.src : `${getSiteUrl()}${hero.src}`;
@@ -202,6 +206,19 @@ export function RoundupArticleView({
           .roundup-purchase-ad > a { min-width: 280px; }
         }
       `}</style>}
+      {isA8NightGuide && <style>{`
+        .roundup-pick-card--night-a8 .a8-product-link { overflow-x:auto; max-width:100%; }
+        .roundup-pick-card--night-a8 .a8-product-link .a8ad {display:block; width:360px; margin:0 auto;}
+        .roundup-pick-card--night-a8 .a8-product-link .a8ad a > img {display:block;max-width:none;}
+        .roundup-pick-card--night-a8 .roundup-official-ad__asset {overflow-x:auto;}
+        @media (min-width: 768px) {
+          .roundup-pick-card--night-a8 {grid-template-columns:360px minmax(0,1fr);gap:22px;}
+        }
+        @media (max-width: 767px) {
+          .roundup-pick-card--night-a8 {width:calc(100vw - 12px); margin-inline:calc((100% - (100vw - 12px))/2);padding:8px;}
+          .roundup-pick-card--night-a8 .roundup-pick-card__content {padding:8px;}
+        }
+      `}</style>}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="roundup-hero">
@@ -323,12 +340,17 @@ export function RoundupArticleView({
             <h2 id="roundup-picks-heading">{article.picksTitle ?? ui.readMore}</h2>
             {picks.map((pick) => {
               const a8Html = getA8ProductLinkHtml(pick.slug);
-              const officialHtml = officialMaterials ? getPilotMoshimoMaterial(pick.slug) : undefined;
+              const officialHtml = officialMaterials ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
               return (
-                <article key={pick.slug} className={officialMaterials ? "roundup-pick-card roundup-pick-card--editorial" : "roundup-pick-card"}>
+                <article key={pick.slug} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}` : "roundup-pick-card"}>
                   {officialMaterials && officialHtml ? (
                     <div className="roundup-pick-card__official-photo">
-                      <MoshimoOfficialMaterial html={officialHtml} label={adMaterialLabel} tracking={{ articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale }} />
+                      {isA8NightGuide ? (
+                        <div className="roundup-official-ad" aria-label={a8Label}>
+                          <A8ProductLink html={officialHtml} />
+                          <p>{a8Label}</p>
+                        </div>
+                      ) : <MoshimoOfficialMaterial html={officialHtml} label={adMaterialLabel} tracking={{ articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale }} />}
                     </div>
                   ) : !officialMaterials ? <div
                     className={
@@ -397,7 +419,7 @@ export function RoundupArticleView({
                         {pick.linkLabel ?? ui.readMore}
                       </Link>
                       {directPurchase && officialHtml && (
-                        <RoundupMoshimoPurchase slug={pick.slug} locale={locale} tracking={{
+                        <RoundupMoshimoPurchase slug={pick.slug} locale={locale} officialHtml={isNightGuide ? nightPurchaseAds[pick.slug]?.[locale] : undefined} tracking={{
                           articleSlug: article.slug, articleTitle: article.title, productName: pick.name,
                           category: article.category, language: locale,
                         }} />
@@ -462,7 +484,7 @@ export function RoundupArticleView({
         ) : null}
 
         {article.sourceLinks && article.sourceLinks.length > 0 && (
-          <section><h2>{sourceLabel}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} rel="noopener noreferrer" target="_blank">{source.label}</a></li>)}</ul></section>
+          <section><h2>{sourceLabel}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} rel="noopener noreferrer" target="_blank">{isNightGuide ? nightSourceLabel(source.url, locale, source.label) : source.label}</a></li>)}</ul></section>
         )}
         <AdSlot size="rectangle" />
       </div>

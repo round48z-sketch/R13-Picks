@@ -1,3 +1,4 @@
+import { nightGuides } from "./night-editorial-20261223";
 import type { CategorySlug } from "./categories";
 import type { SubCategoryId } from "./subcategories";
 
@@ -121,6 +122,7 @@ export type Article = {
  * URL は /picks/[slug] になります。
  */
 export const articles: Article[] = [
+  ...nightGuides,
 {
   "slug": "laptop-stand-comparison-2",
   "category": "desk",

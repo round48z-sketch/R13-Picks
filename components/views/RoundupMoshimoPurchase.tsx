@@ -40,18 +40,19 @@ const purchaseMaterials: Record<string, Record<Locale, string>> = {
   }
 };
 
-export function RoundupMoshimoPurchase({ slug, locale, tracking }: {
+export function RoundupMoshimoPurchase({ slug, locale, tracking, officialHtml }: {
   slug: string;
   locale: Locale;
+  officialHtml?: string;
   tracking: AffiliateClickContext;
 }) {
-  const html = purchaseMaterials[slug]?.[locale];
+  const html = officialHtml ?? purchaseMaterials[slug]?.[locale];
   if (!html) return null;
   function onClick(event: MouseEvent<HTMLDivElement>) {
     const target = event.target;
     if (!(target instanceof Element)) return;
     const link = target.closest("a");
-    if (link?.hostname === "af.moshimo.com") trackAffiliateClick(link.href, tracking);
+    if (link && (link.hostname === "af.moshimo.com" || link.hostname === "px.a8.net")) trackAffiliateClick(link.href, tracking);
   }
   return <div className="roundup-purchase-ad" onClick={onClick}
     dangerouslySetInnerHTML={{ __html: html }} />;
