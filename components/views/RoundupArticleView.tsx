@@ -9,6 +9,7 @@ import { RelatedArticles } from "@/components/RelatedArticles";
 import type { Article } from "@/content/articles";
 import { getA8ProductLinkHtml } from "@/content/a8-product-links";
 import { monitorGuideSlug, headphoneGuideSlug, nightImageAds, nightPurchaseAds, nightSourceLabel } from "@/content/night-editorial-20261223";
+import { walletGuideSlug, dryerGuideSlug } from "@/content/extra-editorial-20261223";
 import { getPilotMoshimoMaterial } from "@/content/pilot-moshimo-rakuten-materials";
 import { affiliateLinks } from "@/content/affiliate-links";
 import type { Locale } from "@/content/i18n/config";
@@ -34,8 +35,9 @@ export function RoundupArticleView({
   const ui = getUi(locale);
   const picks = article.picks ?? [];
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
-  const isNightGuide = article.slug === monitorGuideSlug || article.slug === headphoneGuideSlug;
-  const isA8NightGuide = article.slug === headphoneGuideSlug;
+  const isExtraGuide = article.slug === walletGuideSlug || article.slug === dryerGuideSlug;
+  const isNightGuide = article.slug === monitorGuideSlug || article.slug === headphoneGuideSlug || isExtraGuide;
+  const isA8NightGuide = article.slug === headphoneGuideSlug || isExtraGuide;
   // Scope the direct purchase button to the explicitly approved guides.
   const directPurchase = officialMaterials && (
     article.slug === "laptop-stand-comparison-2" ||
@@ -43,7 +45,7 @@ export function RoundupArticleView({
   );
   const sourceLabel = { ja: "確認した販売元・公式資料", en: "Seller and official sources", ko: "판매처 및 공식 자료", zh: "销售方与官方资料" }[locale];
   const adMaterialLabel = { ja: "PR｜商品写真から楽天市場の商品ページへ", en: "Ad · Product photo links to Rakuten", ko: "광고 · 상품 사진을 누르면 라쿠텐 상품 페이지", zh: "广告 · 商品图片链接至乐天商品页" }[locale];
-  const a8Label = { ja: "PR｜商品写真からe☆イヤホンの商品ページへ", en: "Ad · Product photo links to e☆earphone", ko: "광고 · 상품 사진을 누르면 e☆이어폰 상품 페이지", zh: "广告 · 商品图片链接至 e☆earphone 商品页" }[locale];
+  const a8Label = isExtraGuide ? { ja: "PR｜商品写真から販売元の商品ページへ", en: "Ad · Product photo links to the seller", ko: "광고 · 상품 사진을 누르면 판매처 페이지", zh: "广告 · 商品图片链接至销售方商品页" }[locale] : { ja: "PR｜商品写真からe☆イヤホンの商品ページへ", en: "Ad · Product photo links to e☆earphone", ko: "광고 · 상품 사진을 누르면 e☆이어폰 상품 페이지", zh: "广告 · 商品图片链接至 e☆earphone 商品页" }[locale];
   const hero = article.heroImage ?? article.image;
   const url = `${getSiteUrl()}${localizePath(`/picks/${article.slug}`, locale)}`;
   const jsonLdImage = hero.src.startsWith("http") ? hero.src : `${getSiteUrl()}${hero.src}`;
@@ -219,6 +221,7 @@ export function RoundupArticleView({
           .roundup-pick-card--night-a8 .roundup-pick-card__content {padding:8px;}
         }
       `}</style>}
+      {isExtraGuide && <style>{`.roundup-pick-card--extra-a8 .a8-product-link .a8ad a > img {margin:0 auto;}`}</style>}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="roundup-hero">
@@ -342,7 +345,7 @@ export function RoundupArticleView({
               const a8Html = getA8ProductLinkHtml(pick.slug);
               const officialHtml = officialMaterials ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
               return (
-                <article key={pick.slug} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}` : "roundup-pick-card"}>
+                <article key={pick.slug} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
                   {officialMaterials && officialHtml ? (
                     <div className="roundup-pick-card__official-photo">
                       {isA8NightGuide ? (
