@@ -4043,3 +4043,19 @@ h3 {
 }
 
 
+
+
+/* Editorial comparison cards: use Moshimo's exact 300px image-only ad. The
+   surrounding card and caption are editorial; the ad image and HTML are not changed. */
+.roundup-pick-card--editorial { grid-template-columns: minmax(0,1fr); }
+.roundup-pick-card--editorial .roundup-pick-card__content { min-width:0; }
+.roundup-pick-card--editorial .roundup-pick-card__tagline { font-size:15px; line-height:1.8; color:#e3e3e3; }
+.roundup-pick-card__official-photo { min-width:0; }
+.roundup-pick-card__official-photo .roundup-official-ad { width:100%; text-align:center; color:#b5b5b5; }
+.roundup-pick-card__official-photo .roundup-official-ad__asset { overflow-x:auto; width:100%; padding:0; }
+.roundup-pick-card__official-photo .roundup-official-ad__asset > a { display:inline-block; line-height:0; width:max-content; }
+.roundup-pick-card__official-photo .roundup-official-ad__asset > a > img { max-width:none; display:block; }
+.roundup-pick-card__official-photo .roundup-official-ad p { font-size:11px; line-height:1.55; margin:8px 0 0; color:#b5b5b5; overflow-wrap:anywhere; }
+@media (min-width:768px) {
+ .roundup-pick-card--editorial { grid-template-columns:300px minmax(0,1fr); align-items:start; gap:22px; }
+}
