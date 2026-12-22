@@ -1,6 +1,275 @@
 import type { ArticleTranslation } from "@/content/i18n/article-types";
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "laptop-stand-comparison-2": {
+    "title": "How to choose a laptop stand: two models compared by rotation and load",
+    "seoTitle": "How to choose a laptop stand: two models compared by rotation and load | R13 Picks",
+    "description": "Compare UGREEN 45418 and WAYetTO wtps0006 by rotation, device dimensions and listed load capacity, using seller information rather than hands-on tests.",
+    "productType": "Comparison guide",
+    "excerpt": "Two desktop stands compared by rotation, fit and storage.",
+    "intro": "A laptop stand can raise your display and leave room for a separate keyboard. If you often turn the screen toward a colleague, look for rotation; if you use a heavier notebook, start with its weight and support area. We compare UGREEN and WAYetTO using seller specifications checked December 22, 2026, not hands-on tests or rankings. The header is AI-generated concept imagery, not a photograph of the actual products.",
+    "pointsTitle": "Before you buy",
+    "points": [
+      "Measure the laptop's base and weight, not just its screen diagonal.",
+      "Check desk depth and clearance for turning the screen.",
+      "Allow space for an external keyboard and mouse if raising the screen.",
+      "Check folded dimensions and weight before carrying the stand."
+    ],
+    "sectionsTitle": "Choosing by use",
+    "sections": [
+      {
+        "title": "Make room on the desk",
+        "body": "A raised display leaves room to position a keyboard in front. Allow for the base, an open display and enough cable clearance for the stand to move."
+      },
+      {
+        "title": "Rotation or load rating?",
+        "body": "UGREEN 45418 offers a 360° rotating base for turning a screen toward someone across the desk. WAYetTO lists approximately 10 kg capacity. Fit and the support area still matter; a capacity rating alone cannot establish stability."
+      },
+      {
+        "title": "Fold it away or take it along",
+        "body": "Both models fold. WAYetTO lists about 1.2 kg, so consider it primarily for desk use. UGREEN weight and folded size were not confirmed; check with the seller if portability matters."
+      },
+      {
+        "title": "Check the fit before setting up",
+        "body": "Keep vents clear, check the retaining edges and place the base on a flat surface. Listed size and load ratings do not guarantee stability for every laptop. Cooling and health effects were not measured."
+      }
+    ],
+    "overviewTitle": "Models at a glance",
+    "comparisonTable": {
+      "title": "Comparison",
+      "headers": [
+        "Model",
+        "Structure",
+        "Listed fit and load",
+        "Weight / use"
+      ],
+      "rows": [
+        [
+          "UGREEN 45418",
+          "360° rotation, dual-axis height and tilt",
+          "Up to 17.3 in / 5 kg max",
+          "Unconfirmed weight / screen sharing"
+        ],
+        [
+          "WAYetTO wtps0006",
+          "Height, tilt and folding",
+          "Marketed for 13–19 in class / approx. 10 kg",
+          "Approx. 1.2 kg / desk use"
+        ]
+      ]
+    },
+    "picksTitle": "Two models, two ways to work",
+    "picks": [
+      {
+        "slug": "ugreen-45418-laptop-stand",
+        "name": "UGREEN 45418",
+        "tagline": "The 360° rotating base and dual-axis adjustment make this a useful option when you want to turn a display toward someone during a discussion.",
+        "shortLabel": "Rotation",
+        "priceGuide": "",
+        "tags": [
+          "Rotation"
+        ],
+        "features": [
+          "Iron alloy, silver",
+          "360° rotation, height and tilt",
+          "Up to 17.3 in, max. 5 kg"
+        ],
+        "recommendedFor": [
+          "Meetings and shared screens",
+          "Desks with room for cables and rotation"
+        ],
+        "cautions": [
+          "Confirm weight and folded size with seller."
+        ],
+        "linkLabel": "Details"
+      },
+      {
+        "slug": "wayetto-wtps0006-laptop-stand",
+        "name": "WAYetTO wtps0006",
+        "tagline": "The approximately 10 kg listed capacity and adjustable height and tilt suit consideration for a larger laptop kept on a desk with an external keyboard.",
+        "shortLabel": "Fit and load",
+        "priceGuide": "",
+        "tags": [
+          "Fit and load"
+        ],
+        "features": [
+          "Aluminum alloy, gray or silver",
+          "Approx. 1.2 kg; approx. 10 kg load",
+          "Listed 26 × 21 × 3 cm; measurement state unclear"
+        ],
+        "recommendedFor": [
+          "Larger laptops kept on a desk",
+          "People adjusting screen position to match their workspace"
+        ],
+        "cautions": [
+          "Do not rely on diagonal size alone."
+        ],
+        "linkLabel": "Details"
+      }
+    ],
+    "pickFeaturesLabel": "Features",
+    "pickRecommendedLabel": "Good for",
+    "pickCautionLabel": "Notes",
+    "recommendedTitle": "Recommended for",
+    "recommendedFor": [
+      "Home-office users raising their screen",
+      "External keyboard and mouse users",
+      "People who often share a screen"
+    ],
+    "summary": "Start with UGREEN if turning the screen is a priority, or WAYetTO if the listed load rating is relevant to a larger desktop notebook. Check the dimensions and supported weight before choosing.",
+    "note": "See each seller page for current price and stock.",
+    "ctaLabel": "Details",
+    "imageAlt": "Concept image of a laptop stand and keyboard on a dark desk (AI-generated)"
+  },
+  "desk-light-clamp-vs-base-3": {
+    "title": "Choosing a desk light: three clamp-on and freestanding options",
+    "seoTitle": "Choosing a desk light: three clamp-on and freestanding options | R13 Picks",
+    "description": "Compare wasser39, wasser90 and atRise Y0662 by mounting, coverage, adjustment and power, using seller information.",
+    "productType": "Comparison guide",
+    "excerpt": "Choose between a clamp and a movable freestanding light.",
+    "intro": "Think about where you work before choosing a desk light. A clamp can make more room for a notebook; a freestanding model is an option if you work in several places. We compare wasser39, wasser90 and atRise Y0662 using seller specifications checked December 22, 2026. We did not test brightness or hands-on performance. The header is AI-generated concept imagery, not a photograph of the actual products.",
+    "pointsTitle": "Before you buy",
+    "points": [
+      "Measure tabletop thickness, edge shape and clearance underneath.",
+      "Decide whether you need to light a notebook or a wide setup.",
+      "Check outlet placement and rechargeable versus wired operation.",
+      "Lumens and illuminance describe different quantities; do not rank across unlike test conditions."
+    ],
+    "sectionsTitle": "Choosing by use",
+    "sections": [
+      {
+        "title": "Keep the desktop clear",
+        "body": "A clamp leaves space on the tabletop for a notebook or mouse. Measure the thickness and clearance underneath, including drawers and support beams."
+      },
+      {
+        "title": "Coverage or arm adjustment?",
+        "body": "Wasser39 offers 5000 K daylight-white light, stepless dimming and half-light-distribution. Wasser90 has a three-hinge arm, three color settings and four-step or stepless dimming for repositioning light between tasks."
+      },
+      {
+        "title": "Choose a power option with the base",
+        "body": "atRise Y0662 comes in single rechargeable, single wired and twin rechargeable variants. Both rechargeable types are listed at about 3–8 hours depending on brightness. The wired single version needs an AC adapter that is not included."
+      },
+      {
+        "title": "Set the direction of light at night",
+        "body": "Combine room lighting with the desk light, and adjust its direction to reduce reflections and shadows. Output ratings do not establish comfort. Follow the manual for clamp installation."
+      }
+    ],
+    "overviewTitle": "Models at a glance",
+    "comparisonTable": {
+      "title": "Comparison",
+      "headers": [
+        "Model",
+        "Mount",
+        "Listed features",
+        "Use"
+      ],
+      "rows": [
+        [
+          "wasser39",
+          "Clamp",
+          "5000 K, stepless dimming, half-light mode",
+          "Adjust illuminated area"
+        ],
+        [
+          "wasser90",
+          "Clamp",
+          "3 hinges, color and dimming controls",
+          "Adjust light position"
+        ],
+        [
+          "atRise Y0662",
+          "Freestanding",
+          "2 rechargeable and 1 wired version",
+          "Location and power choice"
+        ]
+      ]
+    },
+    "picksTitle": "Three lighting options in everyday use",
+    "picks": [
+      {
+        "slug": "wasser39-led-clamp-light",
+        "name": "wasser39",
+        "tagline": "A 5000 K daylight-white lamp with a half-light-distribution mode. This is worth considering when you want to adjust the area illuminated around your notebook.",
+        "shortLabel": "Light distribution",
+        "priceGuide": "",
+        "tags": [
+          "Light distribution"
+        ],
+        "features": [
+          "5000 K daylight-white light",
+          "Stepless dimming and half-light mode",
+          "AC powered"
+        ],
+        "recommendedFor": [
+          "Desks that need free surface space",
+          "People who adjust coverage and brightness"
+        ],
+        "cautions": [
+          "Verify desk fit with seller."
+        ],
+        "linkLabel": "Details"
+      },
+      {
+        "slug": "wasser90-led-clamp-light",
+        "name": "wasser90",
+        "tagline": "A three-hinge clamp-on arm with color and brightness controls, useful to consider when alternating between documents and computer work.",
+        "shortLabel": "Light position",
+        "priceGuide": "",
+        "tags": [
+          "Light position"
+        ],
+        "features": [
+          "Clamp, three hinges",
+          "Three color settings",
+          "Four-step / stepless dimming"
+        ],
+        "recommendedFor": [
+          "People alternating between papers and a computer",
+          "People who adjust light position and color"
+        ],
+        "cautions": [
+          "Check outlet and tabletop shape."
+        ],
+        "linkLabel": "Details"
+      },
+      {
+        "slug": "atrise-y0662-led-desk-light",
+        "name": "atRise Y0662",
+        "tagline": "The freestanding design does not need a desk clamp. A rechargeable version can be used away from an outlet when moving between a desk and another room.",
+        "shortLabel": "Power / mobility",
+        "priceGuide": "",
+        "tags": [
+          "Power / mobility"
+        ],
+        "features": [
+          "Single and twin rechargeable, single wired",
+          "Approx. 3–8 h on rechargeable versions depending on brightness",
+          "Wired version has no AC adapter included"
+        ],
+        "recommendedFor": [
+          "Desks with no suitable clamp edge",
+          "People moving the light between rooms (rechargeable version)"
+        ],
+        "cautions": [
+          "Confirm version, color and accessories."
+        ],
+        "linkLabel": "Details"
+      }
+    ],
+    "pickFeaturesLabel": "Features",
+    "pickRecommendedLabel": "Good for",
+    "pickCautionLabel": "Notes",
+    "recommendedTitle": "Recommended for",
+    "recommendedFor": [
+      "Readers wanting free desk space",
+      "People lighting papers or keyboards",
+      "People moving a lamp among locations"
+    ],
+    "summary": "Consider wasser39 for adjusting the lit area, wasser90 for changing arm position and light color, or atRise for a movable base and power options. Start by choosing a mounting style that fits your desk.",
+    "note": "See each seller page for current price and stock.",
+    "ctaLabel": "Details",
+    "imageAlt": "Concept image of a clamp desk light on a dark desk (AI-generated)"
+  },
   "ugreen-45418-laptop-stand": {
     title: "UGREEN 45418｜A laptop stand with 360° rotation and height adjustment",
     seoTitle: "UGREEN 45418｜Laptop stand with 360° rotation and height adjustment (up to 17.3インチ, 5kg load capacity) | R13 Picks",
