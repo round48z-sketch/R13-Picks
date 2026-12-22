@@ -1,3 +1,4 @@
+import { extraGuides, extraTranslations, extraImageAds, extraPurchaseAds, extraSourceLabel } from "./extra-editorial-20261223";
 import type { Article, ArticleImage, RoundupPick } from "./articles";
 import type { ArticleTranslation, RoundupPickTranslation } from "./i18n/article-types";
 import type { Locale } from "./i18n/config";
@@ -146,6 +147,7 @@ function articleBase(slug:string, tr:T, category:Article["category"], relatedSlu
  picks:tr.picks!.map((p):RoundupPick=>({...p,image}))};
 }
 export const nightGuides:Article[]=[
+ ...extraGuides,
  articleBase(monitorGuideSlug,monJA,"gadget",[m24,m27,"work-gadgets-recommendations-10","laptop-stand-comparison-2"],[
   {label:"Acer EK241YGbmix｜公式仕様・販売",url:"https://store.acer.com/ja-jp/acer-23-8-ek241ygbmix"},{label:"Acer EK271P6bi｜公式仕様・販売",url:"https://store.acer.com/ja-jp/acer-ek271p6bi"},
   {label:"Acer Direct EK241YGbmix｜楽天市場",url:"https://item.rakuten.co.jp/acer-direct/ek241ygbmix/"},{label:"Acer Direct EK271P6bi｜楽天市場",url:"https://item.rakuten.co.jp/acer-direct/ek271p6bi/"}],"pc-monitor"),
@@ -158,14 +160,15 @@ export const nightGuides:Article[]=[
   {label:"e☆イヤホン｜ULT WEAR",url:"https://www.e-earphone.jp/products/448872?variant=45983369658609"}])
 ];
 export const nightTranslations:Record<Exclude<Locale,"ja">,Record<string,T>>={
- en:{[monitorGuideSlug]:monEN,[headphoneGuideSlug]:hpEN},
- ko:{[monitorGuideSlug]:monKO,[headphoneGuideSlug]:hpKO},
- zh:{[monitorGuideSlug]:monZH,[headphoneGuideSlug]:hpZH}
+ en:{...extraTranslations.en, [monitorGuideSlug]:monEN,[headphoneGuideSlug]:hpEN},
+ ko:{...extraTranslations.ko, [monitorGuideSlug]:monKO,[headphoneGuideSlug]:hpKO},
+ zh:{...extraTranslations.zh, [monitorGuideSlug]:monZH,[headphoneGuideSlug]:hpZH}
 };
 
 // Exact affiliate materials issued on 2026-12-23, for the R13 Picks website.
 // The official HTML (including impression tags) must not be edited.
 export const nightImageAds:Record<string,string> = {
+ ...extraImageAds,
  [m24]: `<a href="//af.moshimo.com/af/c/click?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Facer-direct%2Fek241ygbmix%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Facer-direct%2Fi%2F10001393%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade"><img src="//thumbnail.image.rakuten.co.jp/@0_mall/acer-direct/cabinet/hb/thum/fixed/4515777611190.jpg?_ex=300x300" alt="" style="border: none;" /></a><img src="//i.moshimo.com/af/i/impression?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616" alt="" loading="lazy" width="1" height="1" style="border: 0px;">`,
  [m27]: `<a href="//af.moshimo.com/af/c/click?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Facer-direct%2Fek271p6bi%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Facer-direct%2Fi%2F10001594%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade"><img src="//thumbnail.image.rakuten.co.jp/@0_mall/acer-direct/cabinet/hb/thum/4515777636155.jpg?_ex=300x300" alt="" style="border: none;" /></a><img src="//i.moshimo.com/af/i/impression?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616" alt="" loading="lazy" width="1" height="1" style="border: 0px;">`,
  [space]: `<span class="a8ad 4AGxfGC-g7-vEyhwp4"></span><script type="text/javascript" src="//statics.a8.net/ad/ad.js"></script><script type="text/javascript">a8adscript('body').showAd({"req": {"mat":"4BA2HB+8P63AI+55QO+BWGDT","alt":"商品リンク","id":"4AGxfGC-g7-vEyhwp4"},"goods": {"ejp":"h"+"ttps://www.e-earphone.jp/products/723108?variant=48080792355057","imu":"h"+"ttps://www.e-earphone.jp/cdn/shop/files/948283_2972534_360x.jpg?v=1777007962"}});</script>`,
@@ -181,6 +184,7 @@ export const nightLegacyImageAds:Record<string,string> = {
 };
 
 export const nightPurchaseAds: Record<string,Record<Locale,string>> = {
+ ...extraPurchaseAds,
   "acer-ek241ygbmix": {
     "ja": "<a href=\"//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Facer-direct%2Fek241ygbmix%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>商品を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5804358&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
     "en": "<a href=\"//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Facer-direct%2Fek241ygbmix%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>View product</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5804358&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
@@ -220,5 +224,5 @@ export function nightSourceLabel(url:string, locale:Locale, original:string) {
  if (url.includes("ankerjapan.com")) return "Anker Soundcore Space 2 | "+l.official;
  if (url.includes("e-earphone.jp")) return (url.includes("723108")?"Soundcore Space 2":"ULT WEAR")+" · e☆earphone | "+l.seller;
  if (url.includes("acer")) return (url.toLowerCase().includes("ek241ygbmix")?"Acer EK241YGbmix":"Acer EK271P6bi")+" | "+(url.includes("rakuten.co.jp")?"Rakuten · "+l.seller:l.official);
- return original;
+ return extraSourceLabel(url,locale,original);
 }
