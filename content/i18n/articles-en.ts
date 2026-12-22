@@ -1,6 +1,8 @@
+import { nightTranslations } from "../night-editorial-20261223";
 import type { ArticleTranslation } from "@/content/i18n/article-types";
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  ...nightTranslations.en,
   "laptop-stand-comparison-2": {
     "title": "How to choose a laptop stand: two models compared by rotation and load",
     "seoTitle": "How to choose a laptop stand: two models compared by rotation and load | R13 Picks",

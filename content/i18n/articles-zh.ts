@@ -1,6 +1,8 @@
+import { nightTranslations } from "../night-editorial-20261223";
 import type { ArticleTranslation } from "@/content/i18n/article-types";
 
 export const articleTranslationsZh: Record<string, ArticleTranslation> = {
+  ...nightTranslations.zh,
   "laptop-stand-comparison-2": {
     "title": "笔记本电脑支架怎么选｜按旋转功能与承重比较两款",
     "seoTitle": "笔记本电脑支架怎么选｜按旋转功能与承重比较两款 | R13 Picks",
