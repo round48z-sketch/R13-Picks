@@ -172,7 +172,7 @@ export function RoundupArticleView({
     ) : null;
 
   return (
-    <article className={roundupPageClass}>
+    <article className={isDiscoveryGuide ? `${roundupPageClass} roundup-page--discovery` : roundupPageClass}>
       {directPurchase && <style>{`
         .roundup-pick-card__ctas--purchase {
           flex-direction: column;
@@ -224,6 +224,16 @@ export function RoundupArticleView({
         }
       `}</style>}
       {isExtraGuide && <style>{`.roundup-pick-card--extra-a8 .a8-product-link .a8ad a > img {margin:0 auto;}`}</style>}
+      {isDiscoveryGuide && <style>{`
+        .roundup-page--discovery .roundup-pick-card--night-a8 .a8-product-link .a8ad {width:300px;}
+        .roundup-page--discovery [id^="guide-detail-"], .roundup-page--discovery [id^="guide-pick-"] {scroll-margin-top:80px;}
+        .roundup-page--discovery .roundup-pick-card__ctas, .roundup-page--discovery .roundup-purchase-ad {width:100%;}
+        .roundup-page--discovery .roundup-pick-card__ctas .cta-button,
+        .roundup-page--discovery .roundup-purchase-ad > a {min-width:0;width:100%;max-width:100%;box-sizing:border-box;}
+        @media (min-width:768px) {
+          .roundup-page--discovery .roundup-pick-card--night-a8 {grid-template-columns:300px minmax(0,1fr);}
+        }
+      `}</style>}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="roundup-hero">
