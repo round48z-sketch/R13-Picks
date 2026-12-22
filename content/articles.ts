@@ -105,6 +105,9 @@ export type Article = {
   useCaseGroups?: UseCaseGroup[];
   /** Shown first in Related articles; the rest is filled automatically. */
   relatedSlugs?: string[];
+  /** Only new verified guides: show the supplied Moshimo material unchanged. */
+  roundupUseOfficialMoshimo?: boolean;
+  sourceLinks?: { label: string; url: string }[];
 };
 
 /**
@@ -118,6 +121,369 @@ export type Article = {
  * URL は /picks/[slug] になります。
  */
 export const articles: Article[] = [
+{
+  "slug": "laptop-stand-comparison-2",
+  "category": "desk",
+  "subCategory": "laptop-stand",
+  "productName": "ノートPCスタンドの選び方｜回転機能・耐荷重で比べる2製品",
+  "publishedAt": "2026-12-22",
+  "image": {
+    "src": "/images/articles/laptop-stand-comparison-2.jpg",
+    "alt": "黒い机の上のノートPCスタンドとキーボードのイメージ（AI生成）",
+    "width": 1600,
+    "height": 900
+  },
+  "layout": "roundup",
+  "hideAffiliateCta": true,
+  "roundupUseOfficialMoshimo": true,
+  "sourceLinks": [
+    {
+      "label": "UGREEN 45418｜UGREEN公式楽天市場店",
+      "url": "https://item.rakuten.co.jp/ugreen-gear/45418/"
+    },
+    {
+      "label": "WAYetTO wtps0006｜販売店",
+      "url": "https://item.rakuten.co.jp/wayetto/wtps0006/"
+    }
+  ],
+  "relatedSlugs": [
+    "desk-setup-5-picks",
+    "work-gadgets-recommendations-10",
+    "ugreen-45418-laptop-stand",
+    "wayetto-wtps0006-laptop-stand"
+  ],
+  "comparisonTableFirst": true,
+  "title": "ノートPCスタンドの選び方｜回転機能・耐荷重で比べる2製品",
+  "seoTitle": "ノートPCスタンドの選び方｜回転機能・耐荷重で比べる2製品 | R13 Picks",
+  "description": "ノートPCスタンドを選ぶ前に、画面の向き、机の奥行き、端末の重さとサイズを確認。UGREEN 45418とWAYetTO wtps0006を販売元の仕様から比較します。",
+  "productType": "比較・選び方",
+  "excerpt": "画面を回すか、置くPCの重さを優先するか。卓上スタンド2製品を比較。",
+  "intro": "デスクに置いたノートPCの画面をもう少し高くしたい、手元にキーボードを広げたい。そんなときに役立つのが高さや角度を調整できるスタンドです。画面を相手に見せる機会が多いなら回転式、重い端末を置くなら耐荷重と底面の支持を重視。今回はUGREENとWAYetTOの2製品を、2026年12月22日に確認した販売元の仕様から比較します。実機試験・ランキングではありません。冒頭の写真はAI生成のイメージで、実際の商品写真ではありません。",
+  "pointsTitle": "購入前の確認ポイント",
+  "points": [
+    "PC本体の重さと底面寸法を測る。画面のインチ数だけで選ばない。",
+    "画面を横に向ける頻度と、机の背面・左右の空きを確認する。",
+    "高さを上げて長く入力するなら、外付けキーボードとマウスを置けるか考える。",
+    "折りたたみ寸法と重量が持ち運びに合うか確認する。"
+  ],
+  "sectionsTitle": "選ぶときのポイント",
+  "sections": [
+    {
+      "title": "机の上に余白をつくる",
+      "body": "外付けキーボードを手前に置き、画面の高さを調整できるのがスタンドの魅力。台座と画面を開くための奥行き、電源・USBケーブルの動く余白を確認すると、設置後の使い方を想像しやすくなります。"
+    },
+    {
+      "title": "画面を見せるなら回転、重さを優先するなら耐荷重",
+      "body": "UGREEN 45418は台座が360°回転するため、机の向かい側に資料を見せる場面に合います。WAYetTOは約10kgの耐荷重表記が選ぶ際の目安に。端末の底面と支持部分が合うことが前提で、耐荷重の数字だけで安定性を比較することはできません。"
+    },
+    {
+      "title": "普段の収納と持ち運び",
+      "body": "どちらも折りたたみ式です。WAYetTOは約1.2kgなので、毎日の携帯より据え置き中心の使い方を想定しやすい製品。UGREENの重量・収納時寸法は未確認のため、持ち歩きたい場合には販売元に確認しましょう。"
+    },
+    {
+      "title": "設置前に確認したいこと",
+      "body": "台座が水平に置けるか、通気孔や端末の留め具が干渉しないかを確認します。大きさや耐荷重は販売元の表記で、すべての端末の安定性を保証するものではありません。放熱や健康上の効果は実測していません。"
+    }
+  ],
+  "overviewTitle": "掲載モデル",
+  "comparisonTable": {
+    "title": "比較表",
+    "headers": [
+      "商品",
+      "主な構造",
+      "対応・耐荷重（販売元表記）",
+      "重量・選ぶ場面"
+    ],
+    "rows": [
+      [
+        "UGREEN 45418",
+        "360°回転・二軸、高さと角度を調整",
+        "最大17.3型／最大5kg",
+        "重量未確認／画面を共有する机"
+      ],
+      [
+        "WAYetTO wtps0006",
+        "高さ・角度調整、折りたたみ",
+        "13〜19型級の案内／約10kg",
+        "約1.2kg／据え置き中心"
+      ]
+    ]
+  },
+  "picksTitle": "2製品の特徴と使い方",
+  "picks": [
+    {
+      "slug": "ugreen-45418-laptop-stand",
+      "name": "UGREEN 45418",
+      "tagline": "360°回転の台座と二軸調整が特徴。打ち合わせで資料を見せたいときに、机の上で画面の向きを変えられるのが魅力です。",
+      "shortLabel": "回転式",
+      "priceGuide": "",
+      "tags": [
+        "回転式"
+      ],
+      "features": [
+        "鉄合金製・シルバー",
+        "360°回転、高さ・角度の調整",
+        "最大耐荷重5kg、最大17.3型"
+      ],
+      "recommendedFor": [
+        "打ち合わせや対面作業で画面の向きを変える人",
+        "ケーブルの余白を確保しつつ、机の上で位置を調整したい人"
+      ],
+      "cautions": [
+        "重量・収納寸法は販売元へ確認。"
+      ],
+      "linkLabel": "詳しく見る",
+      "image": {
+        "src": "/images/articles/laptop-stand-comparison-2.jpg",
+        "alt": "黒い机の上のノートPCスタンドとキーボードのイメージ（AI生成）",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "slug": "wayetto-wtps0006-laptop-stand",
+      "name": "WAYetTO wtps0006",
+      "tagline": "約10kgの耐荷重表記と高さ・角度調整が特徴。大きめの端末を据え置き、外付けキーボードを組み合わせたいデスクに向いています。",
+      "shortLabel": "サイズ・耐荷重",
+      "priceGuide": "",
+      "tags": [
+        "サイズ・耐荷重"
+      ],
+      "features": [
+        "アルミ合金、グレー／シルバー",
+        "約1.2kg、耐荷重約10kg",
+        "寸法表記26×21×3cm（測定状態は要確認）"
+      ],
+      "recommendedFor": [
+        "重めのノートPCを据え置く用途で検討する人",
+        "画面の高さや角度を作業に合わせたい人"
+      ],
+      "cautions": [
+        "インチ表記のみで適合を断定しない。"
+      ],
+      "linkLabel": "詳しく見る",
+      "image": {
+        "src": "/images/articles/laptop-stand-comparison-2.jpg",
+        "alt": "黒い机の上のノートPCスタンドとキーボードのイメージ（AI生成）",
+        "width": 1600,
+        "height": 900
+      }
+    }
+  ],
+  "pickFeaturesLabel": "特徴",
+  "pickRecommendedLabel": "こんな人におすすめ",
+  "pickCautionLabel": "注意事項",
+  "recommendedTitle": "こんな人におすすめ",
+  "recommendedFor": [
+    "在宅ワークで画面位置を見直したい人",
+    "外付けキーボードとマウスを使う人",
+    "会議で画面を共有する機会がある人"
+  ],
+  "summary": "画面を頻繁に共有するならUGREENの回転機能、大きめのノートPCを据え置くならWAYetTOの耐荷重の表記が比較の出発点。どちらも端末の重さと支持部分を確認し、机の上で無理なく使える一台を選びましょう。",
+  "note": "※ 価格・在庫は各販売ページでご確認ください。",
+  "ctaLabel": "詳しく見る"
+},
+{
+  "slug": "desk-light-clamp-vs-base-3",
+  "category": "desk",
+  "subCategory": "desk-light",
+  "productName": "デスクライトの選び方｜クランプ式・置き型3製品を比較",
+  "publishedAt": "2026-12-22",
+  "image": {
+    "src": "/images/articles/desk-light-clamp-vs-base-3.jpg",
+    "alt": "黒い机の端に固定したデスクライトのイメージ（AI生成）",
+    "width": 1600,
+    "height": 900
+  },
+  "layout": "roundup",
+  "hideAffiliateCta": true,
+  "roundupUseOfficialMoshimo": true,
+  "sourceLinks": [
+    {
+      "label": "wasser39｜販売元",
+      "url": "https://item.rakuten.co.jp/rennkou-syouji/wasser39/"
+    },
+    {
+      "label": "wasser90｜販売元",
+      "url": "https://item.rakuten.co.jp/rennkou-syouji/wasser90/"
+    },
+    {
+      "label": "atRise Y0662｜販売元",
+      "url": "https://item.rakuten.co.jp/auc-risecreation/y0662/"
+    }
+  ],
+  "relatedSlugs": [
+    "desk-setup-5-picks",
+    "wasser39-led-clamp-light",
+    "wasser90-led-clamp-light",
+    "atrise-y0662-led-desk-light"
+  ],
+  "comparisonTableFirst": true,
+  "title": "デスクライトの選び方｜クランプ式・置き型3製品を比較",
+  "seoTitle": "デスクライトの選び方｜クランプ式・置き型3製品を比較 | R13 Picks",
+  "description": "机の厚さ・奥行き・電源・照らしたい範囲からデスクライトを選ぶ。wasser39、wasser90、atRise Y0662の販売元仕様を比較します。",
+  "productType": "比較・選び方",
+  "excerpt": "机の端に固定するか、移動できる置き型か。3製品から選び方を整理。",
+  "intro": "デスクライトは、作業する場所と時間に合わせて選ぶと使い方が広がります。机の端に固定できるならクランプ式、部屋や机を変えて使うなら置き型が候補。今回はwasser39、wasser90、atRise Y0662の3製品を、2026年12月22日に確認した販売元の仕様から比較します。明るさや使い心地の実測・ランキングではありません。冒頭の写真はAI生成のイメージで、実際の商品写真ではありません。",
+  "pointsTitle": "購入前の確認ポイント",
+  "points": [
+    "机の厚さ、端の形状、幕板や背面の壁との隙間を測る。",
+    "照らしたい範囲を決める。ノート1冊とモニター2台では必要な光の届き方が違う。",
+    "コンセント位置と充電式・給電式の違いを確認する。",
+    "ルーメンと照度は別の指標。測定条件が違う数値を単純比較しない。"
+  ],
+  "sectionsTitle": "選ぶときのポイント",
+  "sections": [
+    {
+      "title": "机を広く使えるクランプ式",
+      "body": "クランプ式なら天板上に土台を置かずに済むため、ノートやマウスのための余白を確保しやすくなります。天板裏の補強材・幕板・引き出しの干渉や、壁との隙間は事前に確認しておきましょう。"
+    },
+    {
+      "title": "配光とアーム、どちらを重視する？",
+      "body": "wasser39は5000Kの昼白色と無段階調光、ハーフ配光モードを備えます。机の一部に光を向けたいときに検討できます。wasser90は3点ヒンジと3段階調色、4段階・無段階調光が特徴。書類と画面周辺でライトの位置を変えたい人に向いています。"
+    },
+    {
+      "title": "置き型は電源まで選べる",
+      "body": "atRise Y0662はシングル充電式、シングル給電式、ツイン充電式の3タイプ。充電式は明るさ設定により約3〜8時間と販売元が案内しています。移動して使うなら充電式、給電しながら使うなら給電式を比較。給電式にはACアダプターが付属しないため、用意するものを確認しましょう。"
+    },
+    {
+      "title": "夜の作業では光の向きも大切",
+      "body": "部屋全体の照明とデスクライトを組み合わせ、画面への映り込みや手元の影を調整しましょう。出力の数値だけでは使いやすさを判断できません。クランプ式は取扱説明書の取り付け条件に従って設置してください。"
+    }
+  ],
+  "overviewTitle": "掲載モデル",
+  "comparisonTable": {
+    "title": "比較表",
+    "headers": [
+      "商品",
+      "設置方式",
+      "特徴（販売元表記）",
+      "選ぶ場面"
+    ],
+    "rows": [
+      [
+        "wasser39",
+        "クランプ",
+        "5000K・無段階調光・ハーフ配光",
+        "光が当たる範囲を切り替えたい"
+      ],
+      [
+        "wasser90",
+        "クランプ",
+        "3点ヒンジ・3段階調色・調光",
+        "照らす位置の調整を重視"
+      ],
+      [
+        "atRise Y0662",
+        "置き型",
+        "充電式2タイプ・給電式1タイプ",
+        "設置場所や電源方式で選びたい"
+      ]
+    ]
+  },
+  "picksTitle": "3製品の特徴と使い方",
+  "picks": [
+    {
+      "slug": "wasser39-led-clamp-light",
+      "name": "wasser39",
+      "tagline": "昼白色5000Kとハーフ配光モードが特徴。手元のノートを照らしたいときなど、必要な範囲に合わせて光を調整する選択肢です。",
+      "shortLabel": "配光調整",
+      "priceGuide": "",
+      "tags": [
+        "配光調整"
+      ],
+      "features": [
+        "昼白色5000K（販売元表記）",
+        "無段階調光、ハーフ配光モード",
+        "コンセント式"
+      ],
+      "recommendedFor": [
+        "机の上を広く使いたい人",
+        "光を当てる範囲や明るさを調整したい人"
+      ],
+      "cautions": [
+        "天板と設置条件を販売元に確認。"
+      ],
+      "linkLabel": "詳しく見る",
+      "image": {
+        "src": "/images/articles/desk-light-clamp-vs-base-3.jpg",
+        "alt": "黒い机の端に固定したデスクライトのイメージ（AI生成）",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "slug": "wasser90-led-clamp-light",
+      "name": "wasser90",
+      "tagline": "3点ヒンジのアームに調色・調光機能を備えたクランプ式。書類作業とPC作業で照らしたい位置が変わるデスクに合わせやすいのが魅力です。",
+      "shortLabel": "光の位置",
+      "priceGuide": "",
+      "tags": [
+        "光の位置"
+      ],
+      "features": [
+        "クランプ式・3点ヒンジ",
+        "3段階調色",
+        "4段階／無段階調光"
+      ],
+      "recommendedFor": [
+        "書類作業とPC作業を切り替える人",
+        "光の位置や色を時間帯に合わせたい人"
+      ],
+      "cautions": [
+        "コンセントと机の形状を確認。"
+      ],
+      "linkLabel": "詳しく見る",
+      "image": {
+        "src": "/images/articles/desk-light-clamp-vs-base-3.jpg",
+        "alt": "黒い机の端に固定したデスクライトのイメージ（AI生成）",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "slug": "atrise-y0662-led-desk-light",
+      "name": "atRise Y0662",
+      "tagline": "机の端に固定する必要がない置き型。充電式ならコンセントから離れた場所でも使えるため、リビングや作業机を行き来する用途に検討できます。",
+      "shortLabel": "移動・電源",
+      "priceGuide": "",
+      "tags": [
+        "移動・電源"
+      ],
+      "features": [
+        "充電式シングルとツイン、給電式シングル",
+        "充電式は明るさにより約3〜8時間",
+        "給電式にはACアダプターが付属しない"
+      ],
+      "recommendedFor": [
+        "クランプが取り付けられない机を使う人",
+        "置き場所を変えたい人（充電式を選択）"
+      ],
+      "cautions": [
+        "注文時にタイプ、色、付属品を確認。"
+      ],
+      "linkLabel": "詳しく見る",
+      "image": {
+        "src": "/images/articles/desk-light-clamp-vs-base-3.jpg",
+        "alt": "黒い机の端に固定したデスクライトのイメージ（AI生成）",
+        "width": 1600,
+        "height": 900
+      }
+    }
+  ],
+  "pickFeaturesLabel": "特徴",
+  "pickRecommendedLabel": "こんな人におすすめ",
+  "pickCautionLabel": "注意事項",
+  "recommendedTitle": "こんな人におすすめ",
+  "recommendedFor": [
+    "狭い机の作業面を空けたい人",
+    "書類やキーボードの周辺を照らしたい人",
+    "複数の場所でライトを使いたい人"
+  ],
+  "summary": "光の当たる範囲を変えたいならwasser39、アームと光色を柔軟に調整したいならwasser90、移動のしやすさや電源方式で選ぶならatRise。まず机に合う取り付け方を決めると候補を絞りやすくなります。",
+  "note": "※ 価格・在庫は各販売ページでご確認ください。",
+  "ctaLabel": "詳しく見る"
+},
   {
     slug: "ugreen-45418-laptop-stand",
     title: "UGREEN 45418｜360°回転・高さ調整対応のノートPCスタンド",
