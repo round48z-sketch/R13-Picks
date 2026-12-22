@@ -1,11 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
+import { MoshimoOfficialMaterial } from "@/components/MoshimoOfficialMaterial";
 import { A8ProductLink } from "@/components/A8ProductLink";
 import { AdSlot } from "@/components/AdSlot";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import type { Article } from "@/content/articles";
 import { getA8ProductLinkHtml } from "@/content/a8-product-links";
+import { getPilotMoshimoMaterial } from "@/content/pilot-moshimo-rakuten-materials";
 import { affiliateLinks } from "@/content/affiliate-links";
 import type { Locale } from "@/content/i18n/config";
 import { getUi } from "@/content/i18n/ui";
@@ -29,6 +31,9 @@ export function RoundupArticleView({
 }: RoundupArticleViewProps) {
   const ui = getUi(locale);
   const picks = article.picks ?? [];
+  const officialMaterials = article.roundupUseOfficialMoshimo === true;
+  const sourceLabel = { ja: "確認した販売元・公式資料", en: "Seller and official sources", ko: "판매처 및 공식 자료", zh: "销售方与官方资料" }[locale];
+  const adMaterialLabel = { ja: "PR｜商品写真から楽天市場の商品ページへ", en: "Ad · Product photo links to Rakuten", ko: "광고 · 상품 사진을 누르면 라쿠텐 상품 페이지", zh: "广告 · 商品图片链接至乐天商品页" }[locale];
   const hero = article.heroImage ?? article.image;
   const url = `${getSiteUrl()}${localizePath(`/picks/${article.slug}`, locale)}`;
   const jsonLdImage = hero.src.startsWith("http") ? hero.src : `${getSiteUrl()}${hero.src}`;
@@ -157,7 +162,7 @@ export function RoundupArticleView({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="roundup-hero">
-        {picks.length > 0 ? (
+        {picks.length > 0 && !officialMaterials ? (
           <div className="roundup-hero__strip-wrap" aria-label="掲載モデル比較ビジュアル">
             <div className="roundup-hero__strip">
               {picks.map((pick, index) => (
@@ -220,7 +225,7 @@ export function RoundupArticleView({
                   href={localizePath(`/picks/${pick.slug}`, locale)}
                   className="roundup-overview-card"
                 >
-                  <div className="roundup-overview-card__media">
+                  {!officialMaterials && <div className="roundup-overview-card__media">
                     <Image
                       src={pick.image.src}
                       alt={pick.image.alt}
@@ -229,11 +234,11 @@ export function RoundupArticleView({
                       unoptimized={pick.image.src.includes("thumbnail.image.rakuten.co.jp/@0_gold/")}
                       style={{ objectFit: "cover" }}
                     />
-                  </div>
+                  </div>}
                   <div className="roundup-overview-card__body">
                     <p className="roundup-overview-card__name">{pick.name}</p>
                     <p className="roundup-overview-card__label">{pick.shortLabel}</p>
-                    <p className="roundup-overview-card__price">{pick.priceGuide}</p>
+                    {pick.priceGuide && <p className="roundup-overview-card__price">{pick.priceGuide}</p>}
                     <span className="roundup-overview-card__cta">{pick.linkLabel ?? ui.readMore}</span>
                   </div>
                 </Link>
@@ -275,9 +280,14 @@ export function RoundupArticleView({
             <h2 id="roundup-picks-heading">{article.picksTitle ?? ui.readMore}</h2>
             {picks.map((pick) => {
               const a8Html = getA8ProductLinkHtml(pick.slug);
+              const officialHtml = officialMaterials ? getPilotMoshimoMaterial(pick.slug) : undefined;
               return (
-                <article key={pick.slug} className="roundup-pick-card">
-                  <div
+                <article key={pick.slug} className={officialMaterials ? "roundup-pick-card roundup-pick-card--editorial" : "roundup-pick-card"}>
+                  {officialMaterials && officialHtml ? (
+                    <div className="roundup-pick-card__official-photo">
+                      <MoshimoOfficialMaterial html={officialHtml} label={adMaterialLabel} tracking={{ articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale }} />
+                    </div>
+                  ) : !officialMaterials ? <div
                     className={
                       a8Html
                         ? "roundup-pick-card__media roundup-pick-card__media--a8"
@@ -296,13 +306,13 @@ export function RoundupArticleView({
                         style={{ objectFit: "cover" }}
                       />
                     )}
-                  </div>
+                  </div> : null}
                   <div className="roundup-pick-card__content">
                     <h3>
                       <Link href={localizePath(`/picks/${pick.slug}`, locale)}>{pick.name}</Link>
                     </h3>
                     <p className="roundup-pick-card__tagline">{pick.tagline}</p>
-                    <p className="roundup-pick-card__price">{pick.priceGuide}</p>
+                    {pick.priceGuide && <p className="roundup-pick-card__price">{pick.priceGuide}</p>}
                     {pick.tags.length > 0 ? (
                       <ul className="roundup-tags">
                         {pick.tags.map((tag) => (
@@ -343,7 +353,7 @@ export function RoundupArticleView({
                       >
                         {pick.linkLabel ?? ui.readMore}
                       </Link>
-                      {affiliateLinks[pick.slug] ? (
+                      {!officialMaterials && affiliateLinks[pick.slug] ? (
                         <AffiliateButton
                           slug={pick.slug}
                           label={ui.viewProduct}
@@ -402,6 +412,9 @@ export function RoundupArticleView({
           </section>
         ) : null}
 
+        {article.sourceLinks && article.sourceLinks.length > 0 && (
+          <section><h2>{sourceLabel}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} rel="noopener noreferrer" target="_blank">{source.label}</a></li>)}</ul></section>
+        )}
         <AdSlot size="rectangle" />
       </div>
 
