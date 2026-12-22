@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { RoundupMoshimoPurchase } from "./RoundupMoshimoPurchase";
 import { MoshimoOfficialMaterial } from "@/components/MoshimoOfficialMaterial";
 import { A8ProductLink } from "@/components/A8ProductLink";
 import { AdSlot } from "@/components/AdSlot";
@@ -32,6 +33,11 @@ export function RoundupArticleView({
   const ui = getUi(locale);
   const picks = article.picks ?? [];
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
+  // Scope the new purchase button strictly to the two approved comparison articles.
+  const directPurchase = officialMaterials && (
+    article.slug === "laptop-stand-comparison-2" ||
+    article.slug === "desk-light-clamp-vs-base-3"
+  );
   const sourceLabel = { ja: "確認した販売元・公式資料", en: "Seller and official sources", ko: "판매처 및 공식 자료", zh: "销售方与官方资料" }[locale];
   const adMaterialLabel = { ja: "PR｜商品写真から楽天市場の商品ページへ", en: "Ad · Product photo links to Rakuten", ko: "광고 · 상품 사진을 누르면 라쿠텐 상품 페이지", zh: "广告 · 商品图片链接至乐天商品页" }[locale];
   const hero = article.heroImage ?? article.image;
@@ -159,6 +165,43 @@ export function RoundupArticleView({
 
   return (
     <article className={roundupPageClass}>
+      {directPurchase && <style>{`
+        .roundup-pick-card__ctas--purchase {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .roundup-purchase-ad {
+          display: flex;
+          align-items: center;
+          max-width: 100%;
+        }
+        .roundup-purchase-ad > a {
+          box-sizing: border-box;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          min-width: 180px;
+          max-width: 100%;
+          min-height: 52px;
+          padding: 0 20px;
+          border: 1px solid #f3f3f3;
+          background: #f3f3f3;
+          color: #111;
+          font-family: var(--display);
+          font-size: 12px;
+          letter-spacing: 0.22em;
+          text-transform: uppercase;
+          text-decoration: none;
+        }
+        .roundup-purchase-ad > a:hover,
+        .roundup-purchase-ad > a:focus-visible {
+          background: transparent;
+          color: var(--ink);
+        }
+        @media (min-width: 768px) {
+          .roundup-purchase-ad > a { min-width: 280px; }
+        }
+      `}</style>}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="roundup-hero">
@@ -346,13 +389,19 @@ export function RoundupArticleView({
                         </ul>
                       </>
                     ) : null}
-                    <div className="roundup-pick-card__ctas">
+                    <div className={directPurchase ? "roundup-pick-card__ctas roundup-pick-card__ctas--purchase" : "roundup-pick-card__ctas"}>
                       <Link
                         href={localizePath(`/picks/${pick.slug}`, locale)}
                         className="cta-button cta-button--inline"
                       >
                         {pick.linkLabel ?? ui.readMore}
                       </Link>
+                      {directPurchase && officialHtml && (
+                        <RoundupMoshimoPurchase slug={pick.slug} locale={locale} tracking={{
+                          articleSlug: article.slug, articleTitle: article.title, productName: pick.name,
+                          category: article.category, language: locale,
+                        }} />
+                      )}
                       {!officialMaterials && affiliateLinks[pick.slug] ? (
                         <AffiliateButton
                           slug={pick.slug}
