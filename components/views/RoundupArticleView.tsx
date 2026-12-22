@@ -9,6 +9,7 @@ import { RelatedArticles } from "@/components/RelatedArticles";
 import type { Article } from "@/content/articles";
 import { getA8ProductLinkHtml } from "@/content/a8-product-links";
 import { monitorGuideSlug, headphoneGuideSlug, nightImageAds, nightPurchaseAds, nightSourceLabel } from "@/content/night-editorial-20261223";
+import { miniGuideSlug, panGuideSlug } from "@/content/discovery-editorial-20261223";
 import { walletGuideSlug, dryerGuideSlug } from "@/content/extra-editorial-20261223";
 import { getPilotMoshimoMaterial } from "@/content/pilot-moshimo-rakuten-materials";
 import { affiliateLinks } from "@/content/affiliate-links";
@@ -35,7 +36,8 @@ export function RoundupArticleView({
   const ui = getUi(locale);
   const picks = article.picks ?? [];
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
-  const isExtraGuide = article.slug === walletGuideSlug || article.slug === dryerGuideSlug;
+  const isDiscoveryGuide = article.slug === miniGuideSlug || article.slug === panGuideSlug;
+  const isExtraGuide = article.slug === walletGuideSlug || article.slug === dryerGuideSlug || isDiscoveryGuide;
   const isNightGuide = article.slug === monitorGuideSlug || article.slug === headphoneGuideSlug || isExtraGuide;
   const isA8NightGuide = article.slug === headphoneGuideSlug || isExtraGuide;
   // Scope the direct purchase button to the explicitly approved guides.
@@ -91,8 +93,8 @@ export function RoundupArticleView({
     article.sectionsTitle && article.sections && article.sections.length > 0 ? (
       <section>
         <h2>{article.sectionsTitle}</h2>
-        {article.sections.map((section) => (
-          <div key={section.title}>
+        {article.sections.map((section, index) => (
+          <div key={section.title} id={isDiscoveryGuide && index < picks.length ? `guide-detail-${picks[index].slug}` : undefined}>
             <h3>{section.title}</h3>
             <p>{section.body}</p>
           </div>
@@ -170,7 +172,7 @@ export function RoundupArticleView({
     ) : null;
 
   return (
-    <article className={roundupPageClass}>
+    <article className={isDiscoveryGuide ? `${roundupPageClass} roundup-page--discovery` : roundupPageClass}>
       {directPurchase && <style>{`
         .roundup-pick-card__ctas--purchase {
           flex-direction: column;
@@ -222,6 +224,16 @@ export function RoundupArticleView({
         }
       `}</style>}
       {isExtraGuide && <style>{`.roundup-pick-card--extra-a8 .a8-product-link .a8ad a > img {margin:0 auto;}`}</style>}
+      {isDiscoveryGuide && <style>{`
+        .roundup-page--discovery .roundup-pick-card--night-a8 .a8-product-link .a8ad {width:300px;}
+        .roundup-page--discovery [id^="guide-detail-"], .roundup-page--discovery [id^="guide-pick-"] {scroll-margin-top:80px;}
+        .roundup-page--discovery .roundup-pick-card__ctas, .roundup-page--discovery .roundup-purchase-ad {width:100%;}
+        .roundup-page--discovery .roundup-pick-card__ctas .cta-button,
+        .roundup-page--discovery .roundup-purchase-ad > a {min-width:0;width:100%;max-width:100%;box-sizing:border-box;}
+        @media (min-width:768px) {
+          .roundup-page--discovery .roundup-pick-card--night-a8 {grid-template-columns:300px minmax(0,1fr);}
+        }
+      `}</style>}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="roundup-hero">
@@ -285,7 +297,7 @@ export function RoundupArticleView({
               {picks.map((pick) => (
                 <Link
                   key={pick.slug}
-                  href={localizePath(`/picks/${pick.slug}`, locale)}
+                  href={isDiscoveryGuide ? `#guide-pick-${pick.slug}` : localizePath(`/picks/${pick.slug}`, locale)}
                   className="roundup-overview-card"
                 >
                   {!officialMaterials && <div className="roundup-overview-card__media">
@@ -345,7 +357,7 @@ export function RoundupArticleView({
               const a8Html = getA8ProductLinkHtml(pick.slug);
               const officialHtml = officialMaterials ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
               return (
-                <article key={pick.slug} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
+                <article key={pick.slug} id={isDiscoveryGuide ? `guide-pick-${pick.slug}` : undefined} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
                   {officialMaterials && officialHtml ? (
                     <div className="roundup-pick-card__official-photo">
                       {isA8NightGuide ? (
@@ -377,7 +389,7 @@ export function RoundupArticleView({
                   </div> : null}
                   <div className="roundup-pick-card__content">
                     <h3>
-                      <Link href={localizePath(`/picks/${pick.slug}`, locale)}>{pick.name}</Link>
+                      <Link href={isDiscoveryGuide ? `#guide-detail-${pick.slug}` : localizePath(`/picks/${pick.slug}`, locale)}>{pick.name}</Link>
                     </h3>
                     <p className="roundup-pick-card__tagline">{pick.tagline}</p>
                     {pick.priceGuide && <p className="roundup-pick-card__price">{pick.priceGuide}</p>}
@@ -416,7 +428,7 @@ export function RoundupArticleView({
                     ) : null}
                     <div className={directPurchase ? "roundup-pick-card__ctas roundup-pick-card__ctas--purchase" : "roundup-pick-card__ctas"}>
                       <Link
-                        href={localizePath(`/picks/${pick.slug}`, locale)}
+                        href={isDiscoveryGuide ? `#guide-detail-${pick.slug}` : localizePath(`/picks/${pick.slug}`, locale)}
                         className="cta-button cta-button--inline"
                       >
                         {pick.linkLabel ?? ui.readMore}
