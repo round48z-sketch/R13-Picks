@@ -5008,7 +5008,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     excerpt:
       "PC next 중고·재생 노트북 5선. 업무·휴대 관점에서 스펙과 주의점을 비교합니다.",
     intro:
-      "신품보다 예산을 낮추면서 업무용·휴대용 Windows 노트북을 검토할 때, 중고·재생 PC는 후보 중 하나입니다. 이 기사에서는 R13 Picks에서 소개한 PC next 중고·재생 노트북 5제품을 가격 순위가 아니라 CPU·메모리·SSD·화면 크기·무게·보증 등 공식과 개별 기사에서 확인할 수 있는 내용으로 정리합니다. 게재 상품은 모두 중고·재생 PC이며 신품이 아닙니다. 외관과 배터리 상태는 개체 차가 있고 가격·재고도 변동합니다. 구매 전 각 판매 페이지의 최신 정보를 확인해 주세요.",
+      "판매 상황(2026년 12월 23일 확인): NEC 소형 실버는 품절이었으며 나머지 4종은 재고가 확인되었습니다. 바로 구매하려면 재고가 있는 모델부터 검토하고 NEC는 재입고 시 비교용으로 참고하세요. 신품보다 예산을 낮추면서 업무용·휴대용 Windows 노트북을 검토할 때, 중고·재생 PC는 후보 중 하나입니다. 이 기사에서는 R13 Picks에서 소개한 PC next 중고·재생 노트북 5제품을 가격 순위가 아니라 CPU·메모리·SSD·화면 크기·무게·보증 등 공식과 개별 기사에서 확인할 수 있는 내용으로 정리합니다. 게재 상품은 모두 중고·재생 PC이며 신품이 아닙니다. 외관과 배터리 상태는 개체 차가 있고 가격·재고도 변동합니다. 구매 전 각 판매 페이지의 최신 정보를 확인해 주세요.",
     pointsTitle: "중고·재생 노트북을 고를 때의 관점",
     points: [
       "게재 5상품은 모두 중고·재생 PC(신품 아님)",
@@ -5047,7 +5047,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
           "예산을 낮춘 사무·브라우저 작업",
         ],
         [
-          "NEC제 소형(실버) 재생 노트북",
+          "NEC제 소형(실버) 재생 노트북 (12/23 확인: 품절)",
           "NEC / 형번 지정 불가 안내",
           "제8세대 Core i5(개별 형번 미기재)",
           "8GB",
@@ -5105,7 +5105,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         name: "후지쯔 LIFEBOOK 재생 노트북",
         tagline: "제8세대 Core i5·14인치 중고·재생 Windows 노트북.",
         shortLabel: "14인치 재생 LIFEBOOK",
-        priceGuide: "중고·재생 PC(가격은 판매 페이지에서 확인)",
+        priceGuide: "53,800엔(8GB) / 69,800엔(16GB) · 재고 있음 (2026/12/23 확인·변동 가능)",
         tags: ["중고·재생", "Fujitsu", "제8세대", "14인치"],
         features: [
           "중고 재생품.【재생パソコン】으로 판매",
@@ -5125,7 +5125,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         name: "NEC제 소형(실버) 재생 노트북",
         tagline: "제8세대 Core i5·12.5인치 소형 중고·재생 노트북.",
         shortLabel: "NEC 소형 실버",
-        priceGuide: "중고·재생 PC(가격은 판매 페이지에서 확인)",
+        priceGuide: "49,800엔 표시 · 품절(재입고 일정 미확인) (2026/12/23 확인·변동 가능)",
         tags: ["중고·재생", "NEC", "제8세대", "12.5인치"],
         features: [
           "중고 재생품. 사양란에도「중고 재생품」안내",
@@ -5145,7 +5145,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         name: "Fujitsu LIFEBOOK U9311X/F 재생 노트북",
         tagline: "제11세대 Core i5·13.3인치 FHD 터치 경량 재생 노트북.",
         shortLabel: "U9311X/F 터치",
-        priceGuide: "중고·재생 PC(가격은 판매 페이지에서 확인)",
+        priceGuide: "79,800엔 · 재고 있음 (2026/12/23 확인·변동 가능)",
         tags: ["중고·재생", "Fujitsu", "제11세대", "터치"],
         features: [
           "중고 재생품.【재생パソコン】／사양란「중고 재생품」",
@@ -5165,7 +5165,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         name: "Fujitsu LIFEBOOK U9312/K 재생 노트북",
         tagline: "제12세대 Core i5·13.3인치 FHD·공식 무게 738g 재생 노트북.",
         shortLabel: "U9312/K 경량",
-        priceGuide: "중고·재생 PC(가격은 판매 페이지에서 확인)",
+        priceGuide: "84,800엔 · 재고 있음 (2026/12/23 확인·변동 가능)",
         tags: ["중고·재생", "Fujitsu", "제12세대", "738g"],
         features: [
           "중고 재생품.【재생パソコン】／사양란「중고 재생품」",
@@ -5185,7 +5185,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         name: "Panasonic Let's note CF-SV9 재생 노트북",
         tagline: "제10세대 Core i5·메모리 16GB·12.1인치 재생 Let's note.",
         shortLabel: "CF-SV9 16GB",
-        priceGuide: "중고·재생 PC(가격은 판매 페이지에서 확인)",
+        priceGuide: "89,800엔 · 재고 있음 (2026/12/23 확인·변동 가능)",
         tags: ["중고·재생", "Panasonic", "제10세대", "16GB"],
         features: [
           "중고 재생품.【재생パソコン】으로 판매",
@@ -5231,7 +5231,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         title: "소형 노트북으로 예산을 낮추고 싶을 때",
         productName: "NEC제 소형(실버) 재생 노트북",
         productSlug: "nec-mobile-silver-refurbished",
-        body: "12.5인치·1.3 kg. 형번 지정 불가 안내. 해상도 1366×768.",
+        body: "2026년 12월 23일 기준 품절. 12.5인치·1.3kg, 모델 번호 지정 불가. 바로 필요하다면 재고가 있는 후지쯔 LIFEBOOK(예산 중시) 또는 U9312/K(경량 중시)를 비교하세요.",
       },
     ],
     recommendedTitle: "중고·재생 PC를 고를 때의 주의점",
@@ -5492,7 +5492,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     excerpt:
       "중고 재생품. 8세대 Core i5·신품 SSD 256GB·12.5인치 NEC제 소형(실버).",
     intro:
-      "NEC제 소형(실버) 재생 노트북은 PC next(공식 온라인 스토어)에서 「【NEC제 소형(실버)】추천 노트북 (8세대 Core i5)」로 판매되는 중고·재생 노트북입니다. 신품 PC가 아닙니다. 판매 페이지에서는 제조사 NEC, 8세대 Core i5, 메모리 8GB, 신품 SSD 256GB, 12.5인치(1366×768), Windows 11 Home 등으로 안내합니다. 형번은 지정할 수 없다고 명시되어 있습니다. 가격을 낮춘 소형 Windows 노트북을 검토하고 싶을 때 공식 스펙과 보증 조건을 비교하는 후보로 소개합니다. 가격·재고·외관 상태는 개체와 시기에 따라 달라질 수 있으므로 최신 정보는 판매 페이지에서 확인해 주세요.",
+      "재고 확인(2026년 12월 23일): PC next 공식 판매 페이지에서 해당 상품은 품절 상태였습니다. 재입고 일정은 확인되지 않았습니다. 바로 필요하다면 같은 날 재고가 확인된 후지쯔 LIFEBOOK(8GB 53,800엔, 16GB 69,800엔) 또는 경량 U9312/K(84,800엔)를 비교해 보세요. 아래 관련 기사에서 사양을 확인할 수 있습니다. 구매 전 가격과 재고를 판매 페이지에서 다시 확인하세요. NEC제 소형(실버) 재생 노트북은 PC next(공식 온라인 스토어)에서 「【NEC제 소형(실버)】추천 노트북 (8세대 Core i5)」로 판매되는 중고·재생 노트북입니다. 신품 PC가 아닙니다. 판매 페이지에서는 제조사 NEC, 8세대 Core i5, 메모리 8GB, 신품 SSD 256GB, 12.5인치(1366×768), Windows 11 Home 등으로 안내합니다. 형번은 지정할 수 없다고 명시되어 있습니다. 가격을 낮춘 소형 Windows 노트북을 검토하고 싶을 때 공식 스펙과 보증 조건을 비교하는 후보로 소개합니다. 가격·재고·외관 상태는 개체와 시기에 따라 달라질 수 있으므로 최신 정보는 판매 페이지에서 확인해 주세요.",
     pointsTitle: "NEC제 소형(실버) 재생 노트북의 특징(공식 안내)",
     points: [
       "중고 재생품으로 판매. 사양란에도 '중고 재생품'으로 안내",
@@ -5560,7 +5560,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     summary:
       "NEC제 소형(실버) 재생 노트북은 PC next에서 판매하는 중고·재생 Windows 노트북입니다. 8세대 Core i5, 메모리 8GB, 신품 SSD 256GB, 12.5인치, Windows 11 Home 등을 공식 안내 범위에서 확인할 수 있습니다. 형번을 지정할 수 없다는 점과 보증·배터리·외관 주의점도 판매 페이지와 규약에 맞춰 확인한 뒤, 가격을 낮춘 소형 Windows 노트북 후보로 검토해 주세요. 최신 가격·재고·조건은 판매 페이지에서 확인해 주세요.",
     note: "중고·재생품입니다. 최신 가격·재고·보증 조건은 판매 페이지에서 확인해 주세요.",
-    ctaLabel: "상품 보기",
+    ctaLabel: "재고 및 재입고 상황 확인",
     imageAlt: "NEC제 소형(실버) 재생 노트북 상품 이미지",
   },
   "fujitsu-lifebook-refurbished": {

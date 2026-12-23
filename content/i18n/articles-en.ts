@@ -4458,7 +4458,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     excerpt:
       "Five PC next refurbished notebooks. Compare work and portable angles, specs, and caveats.",
     intro:
-      "When you want a Windows notebook for work or carrying around without paying for a brand-new machine, refurbished PCs can be one option. This guide organizes five PC next refurbished notebooks already covered on R13 Picks—not as a price ranking, but by CPU, memory, SSD, display size, weight, and warranty details confirmed on official pages and individual articles. Every model here is used / refurbished, not new. Cosmetics and battery condition can vary by unit, and price and stock change. Confirm the latest details on each product page before buying.",
+      "Stock check (December 23, 2026): The NEC compact silver was sold out; the other four listings were available. If you need a notebook now, start with the in-stock models and keep the NEC as a reference in case it returns. When you want a Windows notebook for work or carrying around without paying for a brand-new machine, refurbished PCs can be one option. This guide organizes five PC next refurbished notebooks already covered on R13 Picks—not as a price ranking, but by CPU, memory, SSD, display size, weight, and warranty details confirmed on official pages and individual articles. Every model here is used / refurbished, not new. Cosmetics and battery condition can vary by unit, and price and stock change. Confirm the latest details on each product page before buying.",
     pointsTitle: "How to think about refurbished notebooks",
     points: [
       "All five picks are used / refurbished (not new)",
@@ -4497,7 +4497,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
           "Lower-cost office / browser work",
         ],
         [
-          "NEC compact (silver) refurbished",
+          "NEC compact (silver) refurbished (sold out, Dec 23)",
           "NEC / model cannot be specified (as listed)",
           "8th-gen Core i5 (exact SKU not listed)",
           "8GB",
@@ -4555,7 +4555,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         name: "Fujitsu LIFEBOOK refurbished laptop",
         tagline: "An 8th-gen Core i5, 14-inch used / refurbished Windows notebook.",
         shortLabel: "14-inch LIFEBOOK",
-        priceGuide: "Refurbished (confirm price on the product page)",
+        priceGuide: "¥53,800 (8GB) / ¥69,800 (16GB) · in stock (checked Dec 23, 2026; subject to change)",
         tags: ["Refurbished", "Fujitsu", "8th gen", "14-inch"],
         features: [
           "Sold as refurbished; title includes 【再生パソコン】",
@@ -4575,7 +4575,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         name: "NEC compact (silver) refurbished laptop",
         tagline: "An 8th-gen Core i5, 12.5-inch compact used / refurbished notebook.",
         shortLabel: "NEC compact silver",
-        priceGuide: "Refurbished (confirm price on the product page)",
+        priceGuide: "¥49,800 displayed · sold out; restock unconfirmed (checked Dec 23, 2026; subject to change)",
         tags: ["Refurbished", "NEC", "8th gen", "12.5-inch"],
         features: [
           "Sold as refurbished; specs also say “中古再生品”",
@@ -4595,7 +4595,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         name: "Fujitsu LIFEBOOK U9311X/F refurbished laptop",
         tagline: "11th-gen Core i5, 13.3-inch FHD touch, lightweight refurbished notebook.",
         shortLabel: "U9311X/F touch",
-        priceGuide: "Refurbished (confirm price on the product page)",
+        priceGuide: "¥79,800 · in stock (checked Dec 23, 2026; subject to change)",
         tags: ["Refurbished", "Fujitsu", "11th gen", "Touch"],
         features: [
           "Sold as refurbished; 【再生パソコン】 / specs “中古再生品”",
@@ -4615,7 +4615,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         name: "Fujitsu LIFEBOOK U9312/K refurbished laptop",
         tagline: "12th-gen Core i5, 13.3-inch FHD, listed weight 738 g.",
         shortLabel: "U9312/K light",
-        priceGuide: "Refurbished (confirm price on the product page)",
+        priceGuide: "¥84,800 · in stock (checked Dec 23, 2026; subject to change)",
         tags: ["Refurbished", "Fujitsu", "12th gen", "738g"],
         features: [
           "Sold as refurbished; 【再生パソコン】 / specs “中古再生品”",
@@ -4635,7 +4635,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         name: "Panasonic Let's note CF-SV9 refurbished laptop",
         tagline: "10th-gen Core i5, 16GB memory, 12.1-inch refurbished Let's note.",
         shortLabel: "CF-SV9 16GB",
-        priceGuide: "Refurbished (confirm price on the product page)",
+        priceGuide: "¥89,800 · in stock (checked Dec 23, 2026; subject to change)",
         tags: ["Refurbished", "Panasonic", "10th gen", "16GB"],
         features: [
           "Sold as refurbished; title includes 【再生パソコン】",
@@ -4681,7 +4681,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         title: "Compact notebook on a tighter budget",
         productName: "NEC compact (silver) refurbished laptop",
         productSlug: "nec-mobile-silver-refurbished",
-        body: "12.5-inch · 1.3 kg. Model cannot be specified. Resolution 1366×768.",
+        body: "Sold out as of December 23, 2026. 12.5-inch, 1.3 kg; model cannot be specified. If you need a PC now, compare the available Fujitsu LIFEBOOK (budget) or U9312/K (lightweight).",
       },
     ],
     recommendedTitle: "Caveats when buying refurbished PCs",
@@ -4942,7 +4942,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     excerpt:
       "Refurbished. 8th-gen Core i5, new 256GB SSD, 12.5-inch NEC compact (Silver).",
     intro:
-      "The NEC compact (Silver) refurbished laptop is sold on the PC next official online store as “[NEC compact (Silver)] recommended laptop (8th-generation Core i5).” It is a used / refurbished notebook—not a new PC. The product page lists manufacturer NEC, an 8th-generation Core i5, 8GB memory, a new 256GB SSD, a 12.5-inch display (1366×768), and Windows 11 Home. It also states that a specific model number cannot be chosen. It is introduced here as a candidate when you want a lower-cost compact Windows notebook and are willing to compare official specs and warranty terms. Price, stock, and cosmetic condition can vary by unit and timing—confirm the latest details on the product page.",
+      "Stock check (December 23, 2026): The exact listing was sold out at PC next; a restock date was not confirmed. If you need a notebook now, the 14-inch Fujitsu LIFEBOOK (8GB ¥53,800 or 16GB ¥69,800) and the lightweight U9312/K (¥84,800) were available on the same date. See the related articles below to compare specifications. Recheck price and availability with the seller before ordering. The NEC compact (Silver) refurbished laptop is sold on the PC next official online store as “[NEC compact (Silver)] recommended laptop (8th-generation Core i5).” It is a used / refurbished notebook—not a new PC. The product page lists manufacturer NEC, an 8th-generation Core i5, 8GB memory, a new 256GB SSD, a 12.5-inch display (1366×768), and Windows 11 Home. It also states that a specific model number cannot be chosen. It is introduced here as a candidate when you want a lower-cost compact Windows notebook and are willing to compare official specs and warranty terms. Price, stock, and cosmetic condition can vary by unit and timing—confirm the latest details on the product page.",
     pointsTitle: "NEC compact (Silver) refurbished laptop highlights (official)",
     points: [
       "Sold as a refurbished / reconditioned PC. The specs table also labels it refurbished",
@@ -5010,7 +5010,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     summary:
       "The NEC compact (Silver) refurbished laptop from PC next is a used / refurbished Windows notebook listed with an 8th-gen Core i5, 8GB memory, a new 256GB SSD, a 12.5-inch panel, and Windows 11 Home. Note that the model number cannot be specified, and review warranty, battery, and appearance notes before treating it as a lower-cost compact Windows notebook option. Confirm the latest price, stock, and terms on the product page.",
     note: "This is a refurbished product. Check the product page for the latest price, stock, and warranty terms.",
-    ctaLabel: "View product",
+    ctaLabel: "Check stock or restock status",
     imageAlt: "NEC compact (Silver) refurbished laptop product image",
   },
   "fujitsu-lifebook-refurbished": {

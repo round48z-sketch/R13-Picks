@@ -4996,7 +4996,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     excerpt:
       "PC next 二手·再生笔记本5选。从办公与便携角度比较规格与注意事项。",
     intro:
-      "若希望比全新更省预算地挑选办公或便携 Windows 笔记本，二手·再生 PC 是可选方向之一。本文不是按价格排名，而是将 R13 Picks 已介绍的 PC next 二手·再生笔记本5款，按官方与各单品文章可确认的 CPU、内存、SSD、屏幕尺寸、重量与保修等信息整理。刊载商品均为二手·再生 PC，不是全新电脑。外观与电池状态可能因个体而异，价格与库存也会变动。购买前请确认各销售页面的最新信息。",
+      "销售情况（2026年12月23日确认）：NEC 小型银色已售罄，其余四款有货。如需尽快购买，建议先考虑有货机型，并将 NEC 作为补货后的比较参考。 若希望比全新更省预算地挑选办公或便携 Windows 笔记本，二手·再生 PC 是可选方向之一。本文不是按价格排名，而是将 R13 Picks 已介绍的 PC next 二手·再生笔记本5款，按官方与各单品文章可确认的 CPU、内存、SSD、屏幕尺寸、重量与保修等信息整理。刊载商品均为二手·再生 PC，不是全新电脑。外观与电池状态可能因个体而异，价格与库存也会变动。购买前请确认各销售页面的最新信息。",
     pointsTitle: "挑选二手·再生笔记本时的思路",
     points: [
       "刊载的5款均为二手·再生 PC（不是全新）",
@@ -5035,7 +5035,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
           "希望降低预算的文书与浏览器作业",
         ],
         [
-          "NEC 小型（银色）再生笔记本",
+          "NEC 小型（银色）再生笔记本（12/23确认：已售罄）",
           "NEC / 说明无法指定型号",
           "第8代 Core i5（规格栏未写具体型号）",
           "8GB",
@@ -5093,7 +5093,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         name: "富士通 LIFEBOOK 再生笔记本",
         tagline: "第8代 Core i5·14英寸二手·再生 Windows 笔记本。",
         shortLabel: "14英寸再生 LIFEBOOK",
-        priceGuide: "二手·再生 PC（价格请在销售页确认）",
+        priceGuide: "53,800日元（8GB）/ 69,800日元（16GB）· 有货（2026/12/23确认，可能变动）",
         tags: ["二手·再生", "Fujitsu", "第8代", "14英寸"],
         features: [
           "作为再生品销售。标题含【再生パソコン】",
@@ -5113,7 +5113,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         name: "NEC 小型（银色）再生笔记本",
         tagline: "第8代 Core i5·12.5英寸小型二手·再生笔记本。",
         shortLabel: "NEC 小型银色",
-        priceGuide: "二手·再生 PC（价格请在销售页确认）",
+        priceGuide: "显示49,800日元 · 已售罄（补货日期未确认）（2026/12/23确认，可能变动）",
         tags: ["二手·再生", "NEC", "第8代", "12.5英寸"],
         features: [
           "作为再生品销售。规格栏亦写「中古再生品」",
@@ -5133,7 +5133,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         name: "Fujitsu LIFEBOOK U9311X/F 再生笔记本",
         tagline: "第11代 Core i5·13.3英寸 FHD 触控轻量再生笔记本。",
         shortLabel: "U9311X/F 触控",
-        priceGuide: "二手·再生 PC（价格请在销售页确认）",
+        priceGuide: "79,800日元 · 有货（2026/12/23确认，可能变动）",
         tags: ["二手·再生", "Fujitsu", "第11代", "触控"],
         features: [
           "作为再生品销售。【再生パソコン】／规格栏「中古再生品」",
@@ -5153,7 +5153,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         name: "Fujitsu LIFEBOOK U9312/K 再生笔记本",
         tagline: "第12代 Core i5·13.3英寸 FHD·官方重量 738g 的再生笔记本。",
         shortLabel: "U9312/K 轻量",
-        priceGuide: "二手·再生 PC（价格请在销售页确认）",
+        priceGuide: "84,800日元 · 有货（2026/12/23确认，可能变动）",
         tags: ["二手·再生", "Fujitsu", "第12代", "738g"],
         features: [
           "作为再生品销售。【再生パソコン】／规格栏「中古再生品」",
@@ -5173,7 +5173,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         name: "Panasonic Let's note CF-SV9 再生笔记本",
         tagline: "第10代 Core i5·内存16GB·12.1英寸再生 Let's note。",
         shortLabel: "CF-SV9 16GB",
-        priceGuide: "二手·再生 PC（价格请在销售页确认）",
+        priceGuide: "89,800日元 · 有货（2026/12/23确认，可能变动）",
         tags: ["二手·再生", "Panasonic", "第10代", "16GB"],
         features: [
           "作为再生品销售。标题含【再生パソコン】",
@@ -5219,7 +5219,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         title: "希望用小型笔记本降低预算",
         productName: "NEC 小型（银色）再生笔记本",
         productSlug: "nec-mobile-silver-refurbished",
-        body: "12.5英寸·1.3 kg。无法指定型号。分辨率 1366×768。",
+        body: "截至2026年12月23日已售罄。12.5英寸、1.3kg，无法指定型号。急需时可比较有货的富士通 LIFEBOOK（重视预算）或 U9312/K（重视便携）。",
       },
     ],
     recommendedTitle: "挑选二手·再生 PC 时的注意事项",
@@ -5480,7 +5480,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     excerpt:
       "二手再生品。第8代 Core i5·全新 SSD 256GB·12.5 英寸 NEC 制小型（银色）。",
     intro:
-      "NEC 制小型（银色）再生笔记本是 PC next（官方在线商店）以「【NEC制小型(シルバー)】イチオシ高性能ノートパソコン (第八世代 Core i5)」名义销售的二手·再生笔记本电脑。它不是全新电脑。销售页面说明包括制造商 NEC、第8代 Core i5、内存 8GB、全新 SSD 256GB、12.5 英寸（1366×768）、Windows 11 Home 等，并写明型号不可指定。适合想降低预算选购小型 Windows 笔记本时，对照官方规格与保修条件列入候选。价格、库存与外观状态可能因个体与时期而异，请在销售页面确认最新信息。",
+      "库存确认（2026年12月23日）：PC next 官方销售页面的该商品已售罄，补货日期尚未确认。如果急需电脑，可比较当日有货的富士通 LIFEBOOK（8GB 53,800日元、16GB 69,800日元）或轻便的 U9312/K（84,800日元）。规格见下方相关文章。购买前请在销售页面重新确认价格与库存。 NEC 制小型（银色）再生笔记本是 PC next（官方在线商店）以「【NEC制小型(シルバー)】イチオシ高性能ノートパソコン (第八世代 Core i5)」名义销售的二手·再生笔记本电脑。它不是全新电脑。销售页面说明包括制造商 NEC、第8代 Core i5、内存 8GB、全新 SSD 256GB、12.5 英寸（1366×768）、Windows 11 Home 等，并写明型号不可指定。适合想降低预算选购小型 Windows 笔记本时，对照官方规格与保修条件列入候选。价格、库存与外观状态可能因个体与时期而异，请在销售页面确认最新信息。",
     pointsTitle: "NEC 制小型（银色）再生笔记本的特点（官方说明）",
     points: [
       "作为二手再生品销售。规格栏也写明为“中古再生品”",
@@ -5548,7 +5548,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     summary:
       "NEC 制小型（银色）再生笔记本是 PC next 在售的二手·再生 Windows 笔记本。可在官方说明范围内确认第8代 Core i5、内存 8GB、全新 SSD 256GB、12.5 英寸、Windows 11 Home 等。请一并注意型号不可指定，并对照销售页面与条款中的保修、电池、外观注意事项后，再作为降低预算的小型 Windows 笔记本候选考虑。最新价格、库存与条件请在销售页面确认。",
     note: "二手·再生品。最新价格、库存与保修条件请在销售页面确认。",
-    ctaLabel: "查看商品",
+    ctaLabel: "查看库存及补货情况",
     imageAlt: "NEC 制小型（银色）再生笔记本商品图片",
   },
   "fujitsu-lifebook-refurbished": {
