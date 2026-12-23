@@ -9,6 +9,7 @@ import { RelatedArticles } from "@/components/RelatedArticles";
 import type { Article } from "@/content/articles";
 import { getA8ProductLinkHtml } from "@/content/a8-product-links";
 import { monitorGuideSlug, headphoneGuideSlug, nightImageAds, nightPurchaseAds, nightSourceLabel } from "@/content/night-editorial-20261223";
+import { deskGuideSlug, hubGuideSlug } from "@/content/day-editorial-20261223";
 import { miniGuideSlug, panGuideSlug } from "@/content/discovery-editorial-20261223";
 import { walletGuideSlug, dryerGuideSlug } from "@/content/extra-editorial-20261223";
 import { getPilotMoshimoMaterial } from "@/content/pilot-moshimo-rakuten-materials";
@@ -36,7 +37,8 @@ export function RoundupArticleView({
   const ui = getUi(locale);
   const picks = article.picks ?? [];
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
-  const isDiscoveryGuide = article.slug === miniGuideSlug || article.slug === panGuideSlug;
+  const isDayGuide = article.slug === deskGuideSlug || article.slug === hubGuideSlug;
+  const isDiscoveryGuide = article.slug === miniGuideSlug || article.slug === panGuideSlug || isDayGuide;
   const isExtraGuide = article.slug === walletGuideSlug || article.slug === dryerGuideSlug || isDiscoveryGuide;
   const isNightGuide = article.slug === monitorGuideSlug || article.slug === headphoneGuideSlug || isExtraGuide;
   const isA8NightGuide = article.slug === headphoneGuideSlug || isExtraGuide;
@@ -223,6 +225,7 @@ export function RoundupArticleView({
           .roundup-pick-card--night-a8 .roundup-pick-card__content {padding:8px;}
         }
       `}</style>}
+      {isDayGuide && <style>{`.roundup-pick-card--night-a8 .a8-product-link .a8ad a > img {max-width:100%;height:auto;object-fit:contain;} .roundup-pick-card--night-a8 .a8-product-link .a8ad a {display:block;background:#f4f4f4;} .roundup-pick-card--night-a8 .a8-product-link .a8ad {max-width:100%;}`}</style>}
       {isExtraGuide && <style>{`.roundup-pick-card--extra-a8 .a8-product-link .a8ad a > img {margin:0 auto;}`}</style>}
       {isDiscoveryGuide && <style>{`
         .roundup-page--discovery .roundup-pick-card--night-a8 .a8-product-link .a8ad {width:300px;}

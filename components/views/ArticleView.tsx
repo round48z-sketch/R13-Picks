@@ -31,6 +31,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
   const category = getArticleCategory(article);
   const related = getRelatedArticles(article, Math.max(2, base.relatedSlugs?.length ?? 0)).map((item) => localizeArticle(item, locale));
   const hero = getArticleHero(article);
+  const sonyNotice = {"ja": ["購入前のメーカーお知らせ", "ソニーは一部製造番号のWH-ULT900Nでヘッドバンド回転軸に割れが生じることがあると案内しています。該当する事象が発生した対象製造番号の製品は、2028年1月31日まで無償修理対象です（2026年12月8日更新）。購入前に製造番号・対応条件を販売元と公式案内でご確認ください。", "ソニー公式：対象製造番号と修理条件"], "en": ["Manufacturer notice before purchasing", "Sony reports that some WH-ULT900N serial numbers may develop a crack at the headband swivel. Affected serial-number units exhibiting the specified issue are eligible for free repair through January 31, 2028 (updated December 8, 2026). Check the serial number and conditions with the seller and Sony Japan before buying.", "Sony Japan: affected serial numbers and repair conditions"], "ko": ["구매 전 제조사 공지", "Sony는 일부 WH-ULT900N 제조번호 제품의 헤드밴드 회전축에 균열이 생길 수 있다고 안내했습니다. 해당 증상이 발생한 대상 제조번호 제품은 2028년 1월 31일까지 무상 수리 대상입니다(2026년 12월 8일 갱신). 구매 전 판매처와 일본 Sony 공식 안내에서 제조번호 및 조건을 확인하세요.", "Sony 일본 공식: 대상 제조번호 및 수리 조건"], "zh": ["购买前的厂商公告", "索尼提示，部分序列号的 WH-ULT900N 头带转轴可能出现裂纹。符合指定序列号且出现该问题的产品可在2028年1月31日前免费维修（2026年12月8日更新）。购买前请向销售方并参照索尼日本官方公告确认序列号及维修条件。", "索尼日本官方：涉及序列号与维修条件"]}[locale];
   const a8ProductLinkHtml =
     getA8ProductLinkHtml(article.slug) ?? getMoshimoProductLinkHtml(article.slug);
 
@@ -160,6 +161,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
           </>
         ) : null}
 
+        {article.slug === "sony-ult-wear" && <section><h2>{sonyNotice[0]}</h2><p>{sonyNotice[1]}</p><p><a href="https://www.sony.jp/headphone/info/20250123.html" target="_blank" rel="noopener noreferrer">{sonyNotice[2]}</a></p></section>}
         {article.note ? <p>{article.note}</p> : null}
 
         {!article.hideAffiliateCta ? (
