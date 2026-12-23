@@ -1,3 +1,4 @@
+import { dayGuides, dayTranslations, dayImageAds, dayPurchaseAds, daySourceLabel } from "./day-editorial-20261223";
 import { discoveryGuides, discoveryTranslations, discoveryImageAds, discoveryPurchaseAds, discoverySourceLabel } from "./discovery-editorial-20261223";
 import { extraGuides, extraTranslations, extraImageAds, extraPurchaseAds, extraSourceLabel } from "./extra-editorial-20261223";
 import type { Article, ArticleImage, RoundupPick } from "./articles";
@@ -148,6 +149,7 @@ function articleBase(slug:string, tr:T, category:Article["category"], relatedSlu
  picks:tr.picks!.map((p):RoundupPick=>({...p,image}))};
 }
 export const nightGuides:Article[]=[
+ ...dayGuides,
  ...discoveryGuides,
  ...extraGuides,
  articleBase(monitorGuideSlug,monJA,"gadget",[m24,m27,"work-gadgets-recommendations-10","laptop-stand-comparison-2"],[
@@ -162,14 +164,15 @@ export const nightGuides:Article[]=[
   {label:"e☆イヤホン｜ULT WEAR",url:"https://www.e-earphone.jp/products/448872?variant=45983369658609"}])
 ];
 export const nightTranslations:Record<Exclude<Locale,"ja">,Record<string,T>>={
- en:{...discoveryTranslations.en,...extraTranslations.en, [monitorGuideSlug]:monEN,[headphoneGuideSlug]:hpEN},
- ko:{...discoveryTranslations.ko,...extraTranslations.ko, [monitorGuideSlug]:monKO,[headphoneGuideSlug]:hpKO},
- zh:{...discoveryTranslations.zh,...extraTranslations.zh, [monitorGuideSlug]:monZH,[headphoneGuideSlug]:hpZH}
+ en:{...dayTranslations.en,...discoveryTranslations.en,...extraTranslations.en, [monitorGuideSlug]:monEN,[headphoneGuideSlug]:hpEN},
+ ko:{...dayTranslations.ko,...discoveryTranslations.ko,...extraTranslations.ko, [monitorGuideSlug]:monKO,[headphoneGuideSlug]:hpKO},
+ zh:{...dayTranslations.zh,...discoveryTranslations.zh,...extraTranslations.zh, [monitorGuideSlug]:monZH,[headphoneGuideSlug]:hpZH}
 };
 
 // Exact affiliate materials issued on 2026-12-23, for the R13 Picks website.
 // The official HTML (including impression tags) must not be edited.
 export const nightImageAds:Record<string,string> = {
+ ...dayImageAds,
  ...discoveryImageAds,
  ...extraImageAds,
  [m24]: `<a href="//af.moshimo.com/af/c/click?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Facer-direct%2Fek241ygbmix%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Facer-direct%2Fi%2F10001393%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade"><img src="//thumbnail.image.rakuten.co.jp/@0_mall/acer-direct/cabinet/hb/thum/fixed/4515777611190.jpg?_ex=300x300" alt="" style="border: none;" /></a><img src="//i.moshimo.com/af/i/impression?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616" alt="" loading="lazy" width="1" height="1" style="border: 0px;">`,
@@ -187,6 +190,7 @@ export const nightLegacyImageAds:Record<string,string> = {
 };
 
 export const nightPurchaseAds: Record<string,Record<Locale,string>> = {
+ ...dayPurchaseAds,
  ...discoveryPurchaseAds,
  ...extraPurchaseAds,
   "acer-ek241ygbmix": {
@@ -228,5 +232,5 @@ export function nightSourceLabel(url:string, locale:Locale, original:string) {
  if (url.includes("ankerjapan.com")) return "Anker Soundcore Space 2 | "+l.official;
  if (url.includes("e-earphone.jp")) return (url.includes("723108")?"Soundcore Space 2":"ULT WEAR")+" · e☆earphone | "+l.seller;
  if (url.includes("acer")) return (url.toLowerCase().includes("ek241ygbmix")?"Acer EK241YGbmix":"Acer EK271P6bi")+" | "+(url.includes("rakuten.co.jp")?"Rakuten · "+l.seller:l.official);
- return discoverySourceLabel(url,locale,extraSourceLabel(url,locale,original));
+ return daySourceLabel(url,locale,discoverySourceLabel(url,locale,extraSourceLabel(url,locale,original)));
 }
