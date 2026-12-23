@@ -1226,6 +1226,7 @@ export const articles: Article[] = [
   },
   {
     slug: "travel-usb-c-charger-recommendations-7",
+    sourceLinks: [{ label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
     title: "旅行・出張向けUSB-C充電器おすすめ7選｜小型・多ポート・ケーブル内蔵モデルを比較",
     seoTitle: "旅行・出張向けUSB-C充電器おすすめ7選｜小型・多ポート・ケーブル内蔵モデルを比較 | R13 Picks",
     description:
@@ -1274,7 +1275,7 @@ export const articles: Article[] = [
         "おすすめ用途",
       ],
       rows: [
-        ["UGREEN 55897", "65W（単一ポート使用時）", "巻き取り式USB-Cケーブル × 1、USB-C × 1、USB-A × 1", "GaN（GaNインフィニティ）", "○（約0.69m・8段階調整）", "—", "約53 × 50.4 × 50.9mm", "約200g", "ケーブル内蔵＋USB-C・USB-Aポート", "ケーブルを減らしたい出張・旅行"],
+        ["UGREEN 55897", "USB-Cポート最大65W／内蔵ケーブル最大60W", "巻き取り式USB-Cケーブル × 1、USB-C × 1、USB-A × 1", "GaN（GaNインフィニティ）", "○（約0.69m・8段階調整）", "—", "寸法は販売元に確認", "約290g", "ケーブル内蔵＋USB-C・USB-Aポート", "ケーブルを減らしたい出張・旅行"],
         ["tama's PR-APC265C", "最大65W", "巻取り式USB-Cケーブル内蔵、USB-C × 1", "GaN", "○（巻取り式）", "90°回転式", "—", "—", "AC100V〜240V対応", "ケーブルを減らしたい出張・旅行"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "折りたたみ式（90度スイング）", "約45.2 × 38.1 × 43.8mm", "約98g", "1ポートのシンプル構成・使用可能地域は日本", "国内出張・1ポートでノートPCまで"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C単ポート利用時）", "USB-C × 2、USB-A × 1", "Anker GaN II", "—", "折りたたみ式", "約38 × 29 × 66mm（プラグ部を除く）", "約130g", "3ポート・入力100-240V", "ノートPCとスマホを1台にまとめる出張"],
@@ -1291,7 +1292,7 @@ export const articles: Article[] = [
       },
       {
         title: "ケーブルを減らしたい人",
-        body: "ケーブルを別に持ち歩く本数を減らしたいなら、巻き取り式USB-Cケーブルを内蔵したケーブル内蔵 充電器が候補です。UGREEN 55897は約0.69mの内蔵ケーブルに加えてUSB-CとUSB-Aを1つずつ、tama's PR-APC265Cは内蔵ケーブルに加えてUSB-Cを1つ備えています。UGREEN 55897は約200gで、今回の7モデルの中では重めです。",
+        body: "ケーブルを別に持ち歩く本数を減らしたいなら、巻き取り式USB-Cケーブルを内蔵したケーブル内蔵 充電器が候補です。UGREEN 55897は約0.69mの内蔵ケーブルに加えてUSB-CとUSB-Aを1つずつ、tama's PR-APC265Cは内蔵ケーブルに加えてUSB-Cを1つ備えています。UGREEN 55897は約290gで、重量を確認できたモデルの中では重めです。",
         productSlugs: ["ugreen-55897-65w-retractable-charger", "tamas-pr-apc265c"],
       },
       {
@@ -1344,7 +1345,7 @@ export const articles: Article[] = [
       },
       {
         title: "サイズ・重量",
-        body: "単品記事で確認できる重量は、ELECOM EC-AC8565WHが約98g、ELECOM MPA-ACCP20WFが約100g、Anker A2667が約130g、UGREEN 55897が約200gです。tama's PR-APC265C、UGREEN 65W GaN充電器、UGREEN Nexode 65W 35530のサイズ・重量は販売ページで確認してください。小型 USB-C 充電器を探す場合は、サイズの数値とあわせて、持ち歩くケーブルを含めた全体の荷物で比べると選びやすくなります。",
+        body: "単品記事で確認できる重量は、ELECOM EC-AC8565WHが約98g、ELECOM MPA-ACCP20WFが約100g、Anker A2667が約130g、UGREEN 55897が約290gです。tama's PR-APC265C、UGREEN 65W GaN充電器、UGREEN Nexode 65W 35530のサイズ・重量は販売ページで確認してください。小型 USB-C 充電器を探す場合は、サイズの数値とあわせて、持ち歩くケーブルを含めた全体の荷物で比べると選びやすくなります。",
       },
       {
         title: "荷物を減らしやすい構成",
@@ -1369,11 +1370,11 @@ export const articles: Article[] = [
         tags: ["ケーブル内蔵", "65W", "USB-A付き"],
         features: [
           "巻き取り式USB-Cケーブル（約0.69m・8段階調整）× 1、USB-C × 1、USB-A × 1",
-          "単一ポート使用時の最大出力65W、PD 3.0 / 2.0・PPSなどに対応",
-          "約53 × 50.4 × 50.9mm、約200g",
+          "USB-Cポート最大65W／内蔵ケーブル最大60W（単独使用時）、PD 3.0 / 2.0・PPSなどに対応",
+          "寸法は販売元に確認、約290g",
         ],
         recommendedFor: ["持ち歩くケーブルの本数を減らしたい人", "内蔵ケーブルに加えてUSB-Aも使いたい人"],
-        cautions: ["複数接続時は出力が自動で分配される", "今回の7モデルの中では重め"],
+        cautions: ["複数接続時は出力が自動で分配される", "重量約290g。寸法は販売元に確認"],
         linkLabel: "詳しく見る",
         image: {
           src: "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/13868535/55897.jpg?_ex=500x500",
@@ -1539,6 +1540,7 @@ export const articles: Article[] = [
   },
   {
     slug: "usb-c-charger-recommendations-8",
+    sourceLinks: [{ label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
     title: "USB-C充電器おすすめ8選｜20W・65W・100W、1〜4ポート・ケーブル内蔵を比較",
     seoTitle: "USB-C充電器おすすめ8選｜20W・65W・100W、1〜4ポート・ケーブル内蔵を比較 | R13 Picks",
     description:
@@ -1594,7 +1596,7 @@ export const articles: Article[] = [
         ["UGREEN 65W GaN充電器", "最大65W（複数ポート使用時は配分）", "USB-C × 2、USB-A × 1", "2", "あり", "○（PD 3.0）", "○", "GaN", "—", "Quick Charge対応・折りたたみ式プラグ", "ノートPCとスマホの併用"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C単ポート利用時）", "USB-C × 2、USB-A × 1", "2", "あり", "○", "○", "Anker GaN II", "—", "PowerIQ 3.0（Gen2）・折りたたみ式プラグ・約130g", "ノートPCとスマホの併用・出張"],
         ["UGREEN Nexode 65W 35530", "合計最大65W（USB-C1 / USB-C2の単ポート時65W）", "USB-C × 3、USB-A × 1", "3", "あり", "○（PD 3.0）", "○", "GaN（GaNInfinity）", "—", "4ポート・折りたたみ式プラグ", "複数機器のまとめ充電・デスク"],
-        ["UGREEN 55897", "65W（単一ポート使用時）", "巻き取り式USB-Cケーブル × 1、USB-C × 1、USB-A × 1", "1（＋内蔵USB-Cケーブル）", "あり", "○（PD 3.0 / 2.0）", "○", "GaN（GaNインフィニティ）", "○（約0.69m）", "8段階の長さ調整・約200g", "ケーブル内蔵・出張・旅行"],
+        ["UGREEN 55897", "USB-Cポート最大65W／内蔵ケーブル最大60W", "巻き取り式USB-Cケーブル × 1、USB-C × 1、USB-A × 1", "1（＋内蔵USB-Cケーブル）", "あり", "○（PD 3.0 / 2.0）", "○", "GaN（GaNインフィニティ）", "○（約0.69m）", "8段階の長さ調整・約290g", "ケーブル内蔵・出張・旅行"],
         ["tama's PR-AP160UC3", "100W（USB PD）", "USB-C × 3、USB-A × 1", "3", "あり", "○", "○", "GaN", "—", "折りたたみ式プラグ・AC100V〜240V", "複数機器のまとめ充電・デスク"],
       ],
     },
@@ -1668,7 +1670,7 @@ export const articles: Article[] = [
       },
       {
         title: "サイズ・重量",
-        body: "単品記事で確認できる重量は、ELECOM EC-AC8565WHが約98g、ELECOM MPA-ACCP20WFが約100g、Anker A2667が約130g、ケーブルを内蔵したUGREEN 55897が約200gです。そのほかのモデルのサイズ・重量は販売ページで確認してください。バッグに入れて持ち歩くか、デスクに置いたままにするかで重視度が変わります。",
+        body: "単品記事で確認できる重量は、ELECOM EC-AC8565WHが約98g、ELECOM MPA-ACCP20WFが約100g、Anker A2667が約130g、ケーブルを内蔵したUGREEN 55897が約290gです。そのほかのモデルのサイズ・重量は販売ページで確認してください。バッグに入れて持ち歩くか、デスクに置いたままにするかで重視度が変わります。",
       },
       {
         title: "スマホ・タブレット・ノートPC、旅行・出張・デスクの用途",
@@ -1825,11 +1827,11 @@ export const articles: Article[] = [
         tags: ["65W", "ケーブル内蔵", "USB-A付き"],
         features: [
           "巻き取り式USB-Cケーブル（約0.69m・8段階調整）× 1、USB-C × 1、USB-A × 1",
-          "単一ポート使用時の最大出力65W、PD 3.0 / 2.0・PPSなどに対応",
-          "約53 × 50.4 × 50.9mm、約200g",
+          "USB-Cポート最大65W／内蔵ケーブル最大60W（単独使用時）、PD 3.0 / 2.0・PPSなどに対応",
+          "寸法は販売元に確認、約290g",
         ],
         recommendedFor: ["持ち歩くケーブルの本数を減らしたい人", "内蔵ケーブルに加えてUSB-Aも使いたい人"],
-        cautions: ["複数接続時は出力が自動で分配される", "今回の8モデルの中では重め"],
+        cautions: ["複数接続時は出力が自動で分配される", "重量約290g。寸法は販売元に確認"],
         linkLabel: "詳しく見る",
         image: {
           src: "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/13868535/55897.jpg?_ex=500x500",
@@ -1884,6 +1886,7 @@ export const articles: Article[] = [
   },
   {
     slug: "65w-usb-c-charger-recommendations-5",
+    sourceLinks: [{ label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
     title: "65W USB-C充電器おすすめ5選｜1ポート・3ポート・4ポート・ケーブル内蔵モデルを比較",
     seoTitle: "65W USB-C充電器おすすめ5選｜1ポート・3ポート・4ポート・ケーブル内蔵モデルを比較 | R13 Picks",
     description:
@@ -1936,7 +1939,7 @@ export const articles: Article[] = [
         ["UGREEN 65W GaN充電器", "最大65W（複数ポート使用時は配分）", "USB-C × 2、USB-A × 1", "GaN", "○（PD 3.0）", "○", "—", "—", "Quick Charge対応・折りたたみ式プラグ", "ノートPCとスマホの併用"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C単ポート利用時）", "USB-C × 2、USB-A × 1", "Anker GaN II", "○", "○", "—", "約38 × 29 × 66mm（プラグ部を除く） / 約130g", "PowerIQ 3.0（Gen2）・折りたたみ式プラグ", "ノートPCとスマホの併用・出張"],
         ["UGREEN Nexode 65W 35530", "合計最大65W（USB-C1 / USB-C2の単ポート時65W）", "USB-C × 3、USB-A × 1", "GaN（GaNInfinity）", "○（PD 3.0）", "○", "—", "—", "4ポート・折りたたみ式プラグ", "複数機器のまとめ充電・デスク常設"],
-        ["UGREEN 55897", "65W（単一ポート使用時）", "巻き取り式USB-Cケーブル × 1、USB-C × 1、USB-A × 1", "GaN（GaNインフィニティ）", "○（PD 3.0 / 2.0）", "○", "○（約0.69m・8段階調整）", "約53 × 50.4 × 50.9mm / 約200g", "巻き取り式USB-Cケーブル内蔵", "ケーブルを減らしたい出張・旅行"],
+        ["UGREEN 55897", "USB-Cポート最大65W／内蔵ケーブル最大60W", "巻き取り式USB-Cケーブル × 1、USB-C × 1、USB-A × 1", "GaN（GaNインフィニティ）", "○（PD 3.0 / 2.0）", "○", "○（約0.69m・8段階調整）", "寸法は販売元に確認 / 約290g", "巻き取り式USB-Cケーブル内蔵", "ケーブルを減らしたい出張・旅行"],
       ],
     },
     useCaseGroups: [
@@ -1957,7 +1960,7 @@ export const articles: Article[] = [
       },
       {
         title: "ケーブルを持ち歩きたくないなら",
-        body: "UGREEN 55897は、約0.69mの巻き取り式USB-Cケーブルを本体に内蔵し、さらにUSB-CポートとUSB-Aポートを1つずつ備えたモデルです。単一ポート使用時は最大65Wで、複数接続時は出力が自動で分配されます。持ち歩くケーブルの本数を減らしたい人向けですが、サイズは約53 × 50.4 × 50.9mm、重量は約200gと、今回の5モデルの中では大きめ・重めです。",
+        body: "UGREEN 55897は、約0.69mの巻き取り式USB-Cケーブルを本体に内蔵し、さらにUSB-CポートとUSB-Aポートを1つずつ備えたモデルです。単独使用時の最大出力はUSB-Cポートが65W、内蔵ケーブルが60Wです。複数接続時は出力が配分されます。ケーブルの本数を減らしやすい一方、重量は約290g。寸法はメーカーと販売ページで記載が異なるため、購入前に販売元へ確認してください。",
         productSlugs: ["ugreen-55897-65w-retractable-charger"],
       },
       {
@@ -2005,7 +2008,7 @@ export const articles: Article[] = [
       },
       {
         title: "折りたたみプラグとサイズ・重量",
-        body: "持ち運ぶなら、折りたたみ式プラグかどうかと、サイズ・重量を確認します。ELECOM EC-AC8565WH（約98g）、Anker A2667（約130g）、UGREEN 65W GaN充電器、UGREEN Nexode 65W 35530は折りたたみ式プラグと記載されています。UGREEN 55897はケーブルを内蔵するぶん約200gです。小型 65W 充電器を探す場合は、サイズの数値もあわせて比較してください。",
+        body: "持ち運ぶなら、折りたたみ式プラグかどうかと、サイズ・重量を確認します。ELECOM EC-AC8565WH（約98g）、Anker A2667（約130g）、UGREEN 65W GaN充電器、UGREEN Nexode 65W 35530は折りたたみ式プラグと記載されています。UGREEN 55897は日本向け公式仕様・楽天公式店ともに約290gです。小型 65W 充電器を探す場合は、サイズの数値もあわせて比較してください。",
       },
       {
         title: "ノートPC・スマホ・タブレットの用途",
@@ -2122,11 +2125,11 @@ export const articles: Article[] = [
         tags: ["ケーブル内蔵", "GaN", "PPS"],
         features: [
           "巻き取り式USB-Cケーブル（約0.69m・8段階調整）× 1、USB-C × 1、USB-A × 1",
-          "単一ポート使用時の最大出力65W、PD 3.0 / 2.0・PPSなどに対応",
-          "約53 × 50.4 × 50.9mm、約200g",
+          "USB-Cポート最大65W／内蔵ケーブル最大60W（単独使用時）、PD 3.0 / 2.0・PPSなどに対応",
+          "寸法は販売元に確認、約290g",
         ],
         recommendedFor: ["持ち歩くケーブルの本数を減らしたい人", "旅行や出張で1台にまとめたい人"],
-        cautions: ["複数接続時は出力が自動で分配される", "今回の5モデルの中では大きめ・重め"],
+        cautions: ["複数接続時は出力が自動で分配される", "重量約290g。寸法は販売元に確認"],
         linkLabel: "詳しく見る",
         image: {
           src: "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/13868535/55897.jpg?_ex=500x500",
@@ -2227,10 +2230,11 @@ export const articles: Article[] = [
   },
   {
     slug: "ugreen-55897-65w-retractable-charger",
+    sourceLinks: [{ label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
     title: "UGREEN 55897｜巻き取り式USB-Cケーブル内蔵の65W GaN充電器",
     seoTitle: "UGREEN 55897｜巻き取り式USB-Cケーブル内蔵の65W GaN充電器（USB-C・USB-A付き） | R13 Picks",
     description:
-      "UGREEN 65W 充電器「UGREEN 55897」をR13 Picksの視点で紹介。約0.69mの巻き取り式USB-Cケーブルを内蔵し、USB-CポートとUSB-Aポートも備えたUSB-C ケーブル内蔵 充電器です。単一ポート使用時は最大65W、PD 3.0・PPS対応、GaN採用。複数接続時の出力の考え方を販売ページの情報をもとに整理します。",
+      "UGREEN 65W 充電器「UGREEN 55897」をR13 Picksの視点で紹介。約0.69mの巻き取り式USB-Cケーブルを内蔵し、USB-CポートとUSB-Aポートも備えたUSB-C ケーブル内蔵 充電器です。USB-Cポート最大65W・内蔵ケーブル最大60W、PD 3.0・PPS対応、GaN採用。複数接続時の出力の考え方を販売ページの情報をもとに整理します。",
     category: "gadget",
     subCategory: "charger",
     productName: "UGREEN 55897 65W Retractable Charger",
@@ -2244,27 +2248,27 @@ export const articles: Article[] = [
     },
     excerpt: "約0.69mの巻き取り式USB-Cケーブルを内蔵し、USB-C・USB-Aポートも備えた65W GaN充電器。",
     intro:
-      "UGREEN 55897は、巻き取り式のUSB-Cケーブルを本体に内蔵した65W GaN 充電器です。販売ページの仕様では、内蔵ケーブルの長さは約0.69mで8段階の長さ調整に対応し、内蔵ケーブルに加えてUSB-CポートとUSB-Aポートを1つずつ備えています。単一ポート使用時の最大出力は65Wで、PD 3.0やPPSなどの規格に対応しています。ケーブルを別に持ち歩く本数を減らしやすい構成のため、旅行 充電器や出張 ガジェットとして検討しやすいモデルです。ただし、65Wは単一ポート使用時の最大値で、複数の機器を同時につなぐと出力は配分されます。実際の充電速度は、接続機器・ケーブル・対応規格・同時接続状況によって変わります。最新価格・在庫・対応状況は販売ページで確認してください。",
+      "UGREEN 55897は、巻き取り式のUSB-Cケーブルを本体に内蔵した65W GaN 充電器です。販売ページの仕様では、内蔵ケーブルの長さは約0.69mで8段階の長さ調整に対応し、内蔵ケーブルに加えてUSB-CポートとUSB-Aポートを1つずつ備えています。単独使用時の最大出力はUSB-Cポートが65W、内蔵ケーブルが60Wで、PD 3.0やPPSなどの規格に対応しています。ケーブルを別に持ち歩く本数を減らしやすい構成のため、旅行 充電器や出張 ガジェットとして検討しやすいモデルです。ただし、各出力は単独使用時の最大値で、複数の機器を同時につなぐと出力は配分されます。実際の充電速度は、接続機器・ケーブル・対応規格・同時接続状況によって変わります。最新価格・在庫・対応状況は販売ページで確認してください。",
     points: [
-      "単一ポート使用時の最大出力は65W",
+      "USB-Cポート最大65W／内蔵ケーブル最大60W（単独使用時）",
       "巻き取り式USB-Cケーブル × 1、USB-Cポート × 1、USB-Aポート × 1",
       "内蔵ケーブルの長さは約0.69m、8段階で長さ調整可能",
       "PD 3.0 / 2.0、QC 4.0 / 3.0、PPSなどのプロトコルに対応",
       "GaN採用（GaNインフィニティ）",
-      "サイズは約53 × 50.4 × 50.9mm、重量は約200g",
+      "重量約290g、寸法は販売元に確認",
       "PSE対応（販売ページにPSEマークの記載あり）",
       "販売店の保証は24ヶ月（最新の保証条件は販売ページで確認）",
     ],
     design:
-      "本体の上部に巻き取り式のUSB-Cケーブルを収め、側面にUSB-CポートとUSB-Aポートを配置した構成です。ケーブルは引き出して使い、使わないときは本体側に巻き取って収納します。サイズは約53 × 50.4 × 50.9mm、重量は約200gと販売ページに記載されています。ケーブルが本体と一体になっているため、バッグの中で充電器とケーブルを別々に管理する手間を減らしやすい形です。",
+      "本体の上部に巻き取り式のUSB-Cケーブルを収め、側面にUSB-CポートとUSB-Aポートを配置した構成です。ケーブルは引き出して使い、使わないときは本体側に巻き取って収納します。重量は日本向け公式仕様と楽天公式店で約290gです。寸法はメーカーが59.4 × 53 × 50.4mm、楽天公式店が53 × 50.4 × 50.9mmと異なるため、購入前に販売元に確認してください。ケーブルが本体と一体になっているため、バッグの中で充電器とケーブルを別々に管理する手間を減らしやすい形です。",
     sections: [
       {
         title: "巻き取り式USB-Cケーブルの仕様",
         body: "内蔵のUSB-Cケーブルは最大約0.69mまで引き出せ、販売ページでは8段階で長さを調整できると案内されています。デスクではコンセントから手元まで、旅行先ではベッドサイドなど、使う場所に合わせて長さを変えられる構成です。内蔵ケーブルはUSB-C端子のため、USB-C端子の機器向けです。Lightning端子の機器などを充電する場合は、USB-CポートまたはUSB-Aポートに対応ケーブルを接続して使います。",
       },
       {
-        title: "単一ポート最大65Wと複数接続時の出力",
-        body: "販売ページの仕様では、単一ポート出力は最大65Wとされています。2ポート・3ポートを同時に使うと自動で出力が分配されるため、3台すべてを65Wで同時に充電できるわけではありません。組み合わせ別の出力は販売ページの電力配分表に記載されているため、ノートPCとスマホなどを同時に充電する場合は、購入前に販売ページで確認してください。また、販売ページのQ&Aでは、C2ポートとAポートを同時に使うとC2ポートの出力が8.5Wになり急速充電に対応しなくなると案内されています。機器を抜き差しすると出力が再配分され、充電が一時的に途切れてから再開される場合があるとも記載されています。",
+        title: "USB-Cポート65W・内蔵ケーブル60Wと複数接続時の出力",
+        body: "日本向けメーカー公式仕様では、単独使用時の最大出力はUSB-Cポートが65W、内蔵ケーブルが60Wです。2ポート・3ポートを同時に使うと自動で出力が分配されるため、3台すべてを65Wで同時に充電できるわけではありません。組み合わせ別の出力は販売ページの電力配分表に記載されているため、ノートPCとスマホなどを同時に充電する場合は、購入前に販売ページで確認してください。また、販売ページのQ&Aでは、C2ポートとAポートを同時に使うとC2ポートの出力が8.5Wになり急速充電に対応しなくなると案内されています。機器を抜き差しすると出力が再配分され、充電が一時的に途切れてから再開される場合があるとも記載されています。",
       },
       {
         title: "対応規格とGaN",
@@ -2276,7 +2280,7 @@ export const articles: Article[] = [
       },
       {
         title: "購入前に確認したいポイント",
-        body: "ノートPCを65Wに近い出力で充電したい場合は、ほかのポートを同時に使わない状態で、端末側の対応電力を確認してください。USB-CポートやUSB-Aポートで使うケーブルは別途用意が必要です。端子タイプや長さを選べるケーブルを探す場合は、Case by Caseの急速充電ケーブルの記事も参考になります。保証内容、最新価格・在庫・対応状況は販売ページで確認してください。",
+        body: "ノートPCを65Wに近い出力で充電したい場合は、内蔵ケーブルではなくUSB-Cポートを単独で使い、端末と別途用意するケーブルの対応電力を確認してください。USB-CポートやUSB-Aポートで使うケーブルは別途用意が必要です。端子タイプや長さを選べるケーブルを探す場合は、Case by Caseの急速充電ケーブルの記事も参考になります。保証内容、最新価格・在庫・対応状況は販売ページで確認してください。",
       },
     ],
     recommendedFor: [
