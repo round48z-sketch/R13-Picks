@@ -230,7 +230,88 @@ const chairZH=guide("zh",{
  recommendedFor:["首次选购网面办公椅的人","想更新居家办公桌椅的人"],summary:"Lite适合重视基础功能和预算的人，Pro2适合关注更多调节选项的人。优先确认体型和桌面尺寸，然后查看具体座面版本和实时价格。"
 });
 
+export const speakerGuideSlug="edifier-mr3-vs-mr4-mkii";
+const mr3="edifier-mr3-black",mr4="edifier-mr4-mkii-black";
+const speakerJA=guide("ja",{
+ title:"デスク用モニタースピーカーの選び方｜Edifier MR3とMR4 MKIIを比較",
+ description:"Edifier MR3とMR4 MKIIの黒モデルを比較。36W・80Wの定格出力、設置寸法、入力端子、Bluetoothとルーム補正から、デスクに合うスピーカーを選ぶ。",
+ excerpt:"コンパクトな36Wモデルか、XLR入力も備えた80Wモデルか。机の広さと音源のつなぎ方から選びます。",
+ intro:"モニターの両側にスピーカーを置くと、ヘッドホンを外して動画を見たり、音楽制作を進めたりしやすくなります。今回は黒基調のデスクに合うEDIFIER MR3とMR4 MKIIを、2026年12月23日に確認した日本公式ストアの仕様・価格で比較します。実機の音質測定や試聴によるレビューではありません。冒頭写真はAI生成の設置イメージで、紹介製品の実物写真ではありません。",
+ imageAlt:"暗い木目の机に無地の黒い左右スピーカーを並べたAI生成の設置イメージ",
+ points:["左右のスピーカーを置ける幅・奥行きと、背面の配線スペースを測る。","使う音源がPC・スマートフォン・オーディオインターフェースのどれかを整理する。","定格出力は音量の余裕を考える材料。ワット数だけで音質や聴こえ方を判断しない。","近接リスニングでは左右の距離を揃え、耳の高さや壁からの距離を調整する。"],
+ comparisonTable:{title:"日本公式仕様と表示価格（ブラック）",headers:["モデル","合計定格出力","最大奥行き／幅（1台）","入力・無線","税込表示価格（12/23）"],rows:[["MR3","36W RMS","185／125.5mm","TRS・RCA・AUX、Bluetooth 5.4（SBC）","14,980円"],["MR4 MKII","80W RMS","244／140mm","XLR・TRS・RCA・AUX、Bluetooth 6.0（SBC・LDAC）","29,980円"]]},
+ sections:[
+ sec("MR3｜小さめの机で音楽と編集を楽しむ","MR3は左右合計36Wの定格出力で、公式のアクティブ側の幅・奥行きは125.5×185mm。画面の横に一組置くときのスペースを想像しやすいモデルです。TRSのバランス入力に加えRCAと3.5mm AUXがあり、オーディオインターフェースやPCの音声出力を接続できます。Bluetooth 5.4にも対応するため、スマートフォンの音源も切り替えて楽しみたい人に向きます。"),
+ sec("MR4 MKII｜入力端子と出力の余裕を重視する","MR4 MKIIは合計80W RMS、低域・高域を別々のアンプで駆動する構成です。XLRバランス入力とLDAC対応のBluetooth 6.0が加わり、使う機器や再生環境によってはMR3より接続の選択肢が広がります。幅140mm、奥行き244mmと奥行きが増えるため、机の端やモニター台に無理なく置けるか確認しましょう。旧MR4とは別の製品です。型番のMKIIまで確認してください。"),
+ sec("PCとのつなぎ方は何を優先する？","一般的なPCの3.5mm音声出力ならAUX、音楽制作でオーディオインターフェースを使うなら出力に対応したTRSまたはMR4 MKIIのXLRが候補です。Bluetoothはケーブルを減らせますが、遅延は機器や環境で変わります。映像編集や楽器演奏など音のタイミングを重視する場合は有線から検討するとよいでしょう。LDACを使うには送信側も対応が必要です。"),
+ sec("設置してから調整するという発想","どちらも背面調整とEDIFIER ConneXアプリによるルーム補正機能が案内されています。机上では壁や天板の反射も音に影響するため、左右の設置条件を揃えたうえで少しずつ位置と設定を見直しましょう。音量を上げることが目的でなければ、予算をスピーカースタンドや必要な接続ケーブルに回す選択肢もあります。表示価格には確認時のクーポン値引きを含めていません。")]
+ ,picks:[
+ pick("ja",mr3,"EDIFIER MR3（ブラック）","省スペース・36W","机の左右に置けるコンパクトな2台構成。普段の音楽や動画、簡単な編集用に。",["36W RMS（18W×2）、52Hz〜40kHz（公式）","幅125.5mm、奥行き185mm／176mm（左右各筐体）","TRS・RCA・AUX、Bluetooth 5.4／SBC","公式表示14,980円（税込、12月23日）"],["コンパクトな机を使う人","初めてモニタースピーカーを選ぶ人"],["価格・在庫は変動。XLR入力とLDACはMR4 MKIIを確認。"]),
+ pick("ja",mr4,"EDIFIER MR4 MKII（ブラック）","80W・XLR／LDAC","機器を接続する選択肢と定格出力の余裕が欲しいときに。",["80W RMS、50Hz〜40kHz（公式）","幅140mm、奥行き244mm（公式）","XLR・TRS・RCA・AUX、Bluetooth 6.0／SBC・LDAC","公式表示29,980円（税込、12月23日）"],["XLR出力の機器やLDACを使いたい人","より大きいデスクに置ける人"],["旧MR4と混同しない。必要なケーブル・設置スペースを確認。"])
+ ],recommendedFor:["PCやスマートフォンの音楽を机で聴きたい人","動画や音楽の編集用に初めて左右一組のスピーカーを選ぶ人"],
+ summary:"限られた机の奥行きと予算を優先するならMR3。XLRやLDACを使いたい場合、また出力の余裕と設置スペースを確保できるならMR4 MKIIから検討しましょう。音質の優劣ではなく、入力と寸法、価格を自分の机に照らし合わせる比較です。"
+});
+const speakerEN=guide("en",{
+ title:"Desktop studio speakers: Edifier MR3 vs MR4 MKII buying guide",
+ description:"Compare the black Edifier MR3 and MR4 MKII: rated output, footprint, analog connections, Bluetooth and room adjustment for a desktop setup.",
+ excerpt:"A compact 36 W pair or an 80 W pair with XLR inputs? Match the speakers to your desk and sources.",
+ intro:"A pair of speakers beside a display makes it possible to enjoy music, watch videos or edit without headphones. This guide compares black EDIFIER MR3 and MR4 MKII models using the official Japanese store's specifications and prices checked December 23, 2026. It is not a listening test or independent sound measurement. The opening photo is an AI-generated setup concept, not a photograph of the products.",
+ imageAlt:"AI-generated concept of generic black stereo speakers on a dark wood desk",
+ points:["Measure space for both speakers and rear cables.","List your sources: computer, phone, or an audio interface.","Rated watts are one indication of available output, not a guarantee of sound quality.","For nearfield listening, try equal distances and suitable tweeter height."],
+ comparisonTable:{title:"Japanese official specifications and displayed prices (black)",headers:["Model","Total rated output","Max depth / width per unit","Inputs and wireless","Displayed tax-included price (Dec 23)"],rows:[["MR3","36 W RMS","185 / 125.5 mm","TRS, RCA, AUX; Bluetooth 5.4 (SBC)","¥14,980"],["MR4 MKII","80 W RMS","244 / 140 mm","XLR, TRS, RCA, AUX; Bluetooth 6.0 (SBC, LDAC)","¥29,980"]]},
+ sections:[
+ sec("MR3: music and editing on a compact desk","MR3 is rated at 36 W total, with a listed active cabinet width of 125.5 mm and depth of 185 mm. This makes it easier to plan a pair on either side of a display. Balanced TRS, RCA and 3.5 mm AUX inputs suit interfaces and computer audio outputs. Bluetooth 5.4 is also available for listening from a phone."),
+ sec("MR4 MKII: more input options and output headroom","MR4 MKII is rated at 80 W total and uses independent amplification for high and low frequencies. Balanced XLR inputs and Bluetooth 6.0 with LDAC offer more ways to connect compatible sources. At 140 mm wide and 244 mm deep per cabinet, it needs more depth. Verify the MKII model name; this is not the original MR4."),
+ sec("Choose your connection for the work you do","AUX is a practical option for a computer with a 3.5 mm output. For an audio interface, match the output to TRS or the MKII's XLR input. Bluetooth reduces cabling, but latency varies; for video editing or playing instruments, examine wired options first. LDAC requires a compatible transmitting device."),
+ sec("Plan the placement, then adjust it","Both models offer rear adjustment and room compensation through EDIFIER ConneX. Reflections from walls and the desk affect what you hear, so start with symmetrical placement and adjust position and settings carefully. If loudness is not a priority, stands or necessary cables may be a better use of part of your budget. Displayed store prices exclude coupon deductions.")
+ ],picks:[
+ pick("en",mr3,"EDIFIER MR3 (black)","Compact · 36 W","A compact stereo pair for everyday listening and light editing.",["36 W RMS (18 W × 2); 52 Hz–40 kHz (manufacturer)","125.5 mm wide; 185 / 176 mm deep","TRS, RCA, AUX; Bluetooth 5.4 / SBC","Official price ¥14,980 tax included, Dec 23"],["Smaller desks","First studio-speaker pair"],["Check current stock and price; consider MKII for XLR or LDAC."]),
+ pick("en",mr4,"EDIFIER MR4 MKII (black)","80 W · XLR / LDAC","For more connection options and greater rated output.",["80 W RMS; 50 Hz–40 kHz (manufacturer)","140 mm wide, 244 mm deep","XLR, TRS, RCA, AUX; Bluetooth 6.0 / SBC and LDAC","Official price ¥29,980 tax included, Dec 23"],["Compatible XLR or LDAC sources","Desks with more cabinet space"],["Not the original MR4. Check cables and placement before ordering."])
+ ],recommendedFor:["Desktop music listeners","First-time stereo monitor buyers for video or music editing"],
+ summary:"Consider MR3 when desk depth and budget are priorities. MR4 MKII is worth considering for XLR or LDAC, or higher rated output when space permits. Choose by connections, footprint and cost rather than treating these specifications as a listening-test verdict."
+});
+const speakerKO=guide("ko",{
+ title:"데스크 모니터 스피커 선택법｜Edifier MR3와 MR4 MKII 비교",
+ description:"검은색 Edifier MR3와 MR4 MKII의 정격 출력, 설치 크기, 입력 단자, 블루투스와 룸 보정 기능을 비교합니다.",
+ excerpt:"작은 36W 스피커와 XLR 입력을 갖춘 80W 스피커 중 책상과 연결 기기에 맞춰 고르세요.",
+ intro:"모니터 양옆에 스피커를 두면 헤드폰을 벗고 음악을 듣거나 영상과 음악을 편집할 수 있습니다. 2026년 12월 23일 일본 공식 판매 페이지에서 확인한 검은색 EDIFIER MR3와 MR4 MKII의 사양과 가격을 비교합니다. 직접 청음하거나 음질을 측정한 리뷰가 아닙니다. 첫 사진은 AI로 생성한 설치 예시이며 실제 제품 사진이 아닙니다.",
+ imageAlt:"어두운 나무 책상 위에 로고 없는 검은색 스테레오 스피커를 놓은 AI 이미지",
+ points:["좌우 스피커와 뒤쪽 케이블을 위한 공간을 측정합니다.","PC, 스마트폰, 오디오 인터페이스 중 연결할 기기를 파악합니다.","정격 출력은 출력 여유를 판단할 자료이며 음질을 보장하지 않습니다.","가까운 거리에서 들을 때 좌우 거리와 트위터 높이를 조절합니다."],
+ comparisonTable:{title:"일본 공식 사양 및 표시 가격(블랙)",headers:["모델","합계 정격 출력","최대 깊이 / 폭(1대)","입력 및 무선 연결","세금 포함 가격(12/23)"],rows:[["MR3","36W RMS","185 / 125.5mm","TRS, RCA, AUX, Bluetooth 5.4(SBC)","14,980엔"],["MR4 MKII","80W RMS","244 / 140mm","XLR, TRS, RCA, AUX, Bluetooth 6.0(SBC, LDAC)","29,980엔"]]},
+ sections:[
+ sec("MR3｜작은 책상에서 음악과 편집을 즐기기","MR3의 합계 정격 출력은 36W이며, 공식 사양상 액티브 스피커는 폭 125.5mm, 깊이 185mm입니다. 모니터 양옆에 둘 공간을 계산하기 쉽습니다. 밸런스 TRS, RCA, 3.5mm AUX 입력을 갖춰 오디오 인터페이스나 PC 음성 출력과 연결할 수 있습니다. Bluetooth 5.4를 이용해 스마트폰 음악도 재생할 수 있습니다."),
+ sec("MR4 MKII｜연결 옵션과 출력 여유","MR4 MKII는 총 80W RMS이며 고역과 저역을 독립적으로 구동합니다. 밸런스 XLR 입력과 LDAC을 지원하는 Bluetooth 6.0을 통해 호환 기기의 연결 선택 폭이 넓습니다. 폭 140mm, 깊이 244mm로 더 넓은 설치 공간이 필요합니다. 기존 MR4와 다른 모델이므로 MKII 표기를 확인하세요."),
+ sec("연결 방식은 사용 목적에 맞게","3.5mm 오디오 출력이 있는 PC라면 AUX가 편리한 후보입니다. 오디오 인터페이스는 자신의 출력 단자와 TRS 또는 MR4 MKII의 XLR 입력을 맞춰 확인합니다. Bluetooth 연결의 지연은 기기와 환경에 따라 달라지므로 영상 편집이나 악기 연주에는 유선부터 검토해 보세요. LDAC은 송신 기기 역시 지원해야 합니다."),
+ sec("설치 후 소리를 조정하기","두 모델 모두 후면 조절 기능과 EDIFIER ConneX 앱의 룸 보정을 지원한다고 안내합니다. 벽과 책상 반사도 소리에 영향을 주므로 좌우 배치를 맞추고 위치와 설정을 조금씩 조정하세요. 큰 음량이 필요 없다면 스피커 받침대나 필요한 연결 케이블에 예산을 쓸 수도 있습니다. 표시 가격에는 쿠폰 할인액을 반영하지 않았습니다.")
+ ],picks:[
+ pick("ko",mr3,"EDIFIER MR3(블랙)","공간 절약 · 36W","일상 음악과 가벼운 편집용의 컴팩트한 스테레오 스피커.",["36W RMS(18W×2), 52Hz~40kHz(공식)","폭 125.5mm, 깊이 185 / 176mm","TRS, RCA, AUX, Bluetooth 5.4 / SBC","공식 표시 14,980엔(세금 포함, 12/23)"],["작은 책상 사용자","첫 모니터 스피커 구입자"],["현재 가격·재고 확인, XLR·LDAC이 필요하면 MKII 검토."]),
+ pick("ko",mr4,"EDIFIER MR4 MKII(블랙)","80W · XLR/LDAC","연결 방식과 정격 출력의 여유가 필요한 경우.",["80W RMS, 50Hz~40kHz(공식)","폭 140mm, 깊이 244mm","XLR, TRS, RCA, AUX, Bluetooth 6.0 / SBC·LDAC","공식 표시 29,980엔(세금 포함, 12/23)"],["XLR 또는 LDAC 호환 기기 사용자","설치 공간을 충분히 확보한 사람"],["기존 MR4와 구분하고 케이블·설치 공간을 확인."])
+ ],recommendedFor:["책상에서 PC와 스마트폰의 음악을 듣는 사람","영상·음악 편집용 스테레오 스피커를 처음 구입하는 사람"],
+ summary:"책상 깊이와 예산을 우선한다면 MR3를, XLR·LDAC 또는 정격 출력 여유를 원하고 공간이 충분하다면 MR4 MKII를 검토하세요. 청음 결과가 아니라 입력, 크기, 예산을 중심으로 선택하는 가이드입니다."
+});
+const speakerZH=guide("zh",{
+ title:"桌面监听音箱怎么选｜Edifier MR3 与 MR4 MKII 对比",
+ description:"对比黑色 Edifier MR3 和 MR4 MKII 的额定功率、摆放尺寸、输入接口、蓝牙与房间补偿功能。",
+ excerpt:"36W 小巧组合与支持 XLR 输入的 80W 组合，按桌面空间和音源连接方式选择。",
+ intro:"在显示器两侧摆放音箱，可以摘下耳机听音乐、看视频或进行编辑。本文根据2026年12月23日查询的日本官方商城规格与标价，对比黑色 EDIFIER MR3 和 MR4 MKII。并非实际试听或独立音质测量。开篇图片为AI生成的桌面布置示意，并非所介绍产品实拍。",
+ imageAlt:"AI生成的深色木纹桌上无标识黑色立体声音箱布置示意",
+ points:["测量左右两只音箱和后方线材所需空间。","明确音源来自电脑、手机还是音频接口。","额定功率可以用来考虑输出余量，但不能单独判断音质。","近场聆听时尽量保持左右距离相近，并调整高音单元高度。"],
+ comparisonTable:{title:"日本官方规格与显示价格（黑色款）",headers:["型号","总额定功率","单只最大深度／宽度","输入与无线连接","含税显示价（12/23）"],rows:[["MR3","36W RMS","185／125.5mm","TRS、RCA、AUX；蓝牙5.4（SBC）","14,980日元"],["MR4 MKII","80W RMS","244／140mm","XLR、TRS、RCA、AUX；蓝牙6.0（SBC、LDAC）","29,980日元"]]},
+ sections:[
+ sec("MR3｜小桌面上的音乐与编辑","MR3总额定功率为36W，官方标注有源音箱宽125.5mm、深185mm，便于规划显示器两侧的摆放位置。提供平衡TRS、RCA和3.5mm AUX输入，可连接音频接口或电脑音频输出。也支持蓝牙5.4，可用于播放手机音源。"),
+ sec("MR4 MKII｜更多输入和输出余量","MR4 MKII总额定功率为80W RMS，高、低频单元分别驱动。新增平衡XLR输入和支持LDAC的蓝牙6.0，为兼容设备提供更多连接选择。单只宽140mm、深244mm，需要更多桌面深度。它不同于初代MR4，购买时请确认MKII型号。"),
+ sec("根据实际用途选择连接","如果电脑具备3.5mm音频输出，可优先考虑AUX；使用音频接口进行制作时，可按输出匹配TRS或MR4 MKII的XLR。蓝牙可减少线材，但延迟取决于设备与环境；需要准确的声画同步或实时演奏时，先考虑有线。LDAC还要求发送端支持。"),
+ sec("先摆放，再调整","官方均提供后部调节及EDIFIER ConneX应用的房间补偿功能。墙面及桌面反射会影响听感，因此先保持左右布置相近，再逐步调整摆位和设置。如果不需要较大音量，也可以把部分预算用于底座或适合的连接线。显示价格未扣除查询时的优惠券。")
+ ],picks:[
+ pick("zh",mr3,"EDIFIER MR3（黑色）","节省空间 · 36W","适合日常音乐、视频与轻量编辑的紧凑立体声组合。",["36W RMS（18W×2），52Hz～40kHz（官方）","宽125.5mm，深185／176mm","TRS、RCA、AUX；蓝牙5.4／SBC","官方标价14,980日元（含税，12月23日）"],["桌面空间有限的人","首次购买监听音箱的人"],["请确认实时价格和库存；需要XLR或LDAC时考虑MKII。"]),
+ pick("zh",mr4,"EDIFIER MR4 MKII（黑色）","80W · XLR／LDAC","适合希望扩大连接选项及额定输出余量的用户。",["80W RMS，50Hz～40kHz（官方）","宽140mm，深244mm","XLR、TRS、RCA、AUX；蓝牙6.0／SBC、LDAC","官方标价29,980日元（含税，12月23日）"],["有XLR或LDAC兼容设备的人","可提供较大摆放空间的人"],["不要与初代MR4混淆，购买前确认连接线材及摆放空间。"])
+ ],recommendedFor:["想在桌面听电脑或手机音乐的用户","首次选购视频或音乐编辑用立体声监听音箱的用户"],
+ summary:"桌面深度和预算有限时优先考虑MR3。如果需要XLR、LDAC或更高额定输出且有足够空间，可以考虑MR4 MKII。本文从连接、尺寸和价格出发，并不将规格等同于实测音质。"
+});
+
 const urls={
+ [mr3]:"https://www.edifier.jp/products/mr3?variant=50545395433790",
+ [mr4]:"https://www.edifier.jp/products/mr4-mkii?variant=53758153457982",
  [lite]:"https://www.flexispot.jp/c7-lite.html?value=c7litegn",
  [pro2]:"https://www.flexispot.jp/c7-pro2.html?value=c7pro2b",
  [k11]:"https://www.switchbot.jp/products/switchbot-robot-vacuum-cleaner-k11?variant=45495703568559",
@@ -247,17 +328,20 @@ function base(slug:string,t:T,category:Article["category"],relatedSlugs:string[]
  return {...fields,slug,category,subCategory:category==="gadget"?"other":undefined,relatedSlugs,sourceLinks,productName:t.title,productType:t.productType!,publishedAt:"2026-12-23",image,layout:"roundup",hideAffiliateCta:true,roundupUseOfficialMoshimo:true,comparisonTableFirst:true,picks:t.picks!.map((p):RoundupPick=>({...p,image}))};
 }
 export const dayGuides:Article[]=[
+ base(speakerGuideSlug,speakerJA,"audio",["wireless-earbuds-under-10000","noise-cancelling-headphones-travel-2","desk-setup-5-picks"],[{label:"EDIFIER MR3｜公式仕様・販売",url:urls[mr3]},{label:"EDIFIER MR4 MKII｜公式仕様・販売",url:urls[mr4]}]),
  base(chairGuideSlug,chairJA,"desk",["flexispot-e7-vs-e7h","desk-setup-5-picks","laptop-stand-comparison-2"],[{label:"FlexiSpot C7 Lite｜公式仕様・販売",url:urls[lite]},{label:"FlexiSpot C7 Pro2｜公式仕様・販売",url:urls[pro2]},{label:"FlexiSpot公式｜C7 Lite座面素材別仕様",url:"https://www.flexispot.jp/blog/c7-lite-comparison"}]),
  base(robotGuideSlug,robotJA,"lifestyle",["switchbot-hub-mini-vs-hub2"],[{label:"SwitchBot K11+｜公式仕様・販売",url:urls[k11]},{label:"SwitchBot K11+ Pro｜公式仕様・販売",url:urls[k11pro]}]),
  base(deskGuideSlug,deskJA,"desk",["desk-setup-5-picks","monitor-size-24-vs-27","desk-light-clamp-vs-base-3"],[{label:"FlexiSpot E7｜公式仕様・販売",url:urls[e7]},{label:"FlexiSpot E7H｜公式仕様・販売",url:urls[e7h]}]),
  base(hubGuideSlug,hubJA,"gadget",["mini-pc-n150-vs-ryzen"],[{label:"SwitchBot ハブミニ｜公式仕様・販売",url:urls[mini]},{label:"SwitchBot ハブ2｜公式仕様・販売",url:urls[hub]},{label:"SwitchBot公式サポート｜ハブ各モデルの違い",url:support}])
 ];
 export const dayTranslations:Record<Exclude<Locale,"ja">,Record<string,T>>={
- en:{[chairGuideSlug]:chairEN,[robotGuideSlug]:robotEN,[deskGuideSlug]:deskEN,[hubGuideSlug]:hubEN},ko:{[chairGuideSlug]:chairKO,[robotGuideSlug]:robotKO,[deskGuideSlug]:deskKO,[hubGuideSlug]:hubKO},zh:{[chairGuideSlug]:chairZH,[robotGuideSlug]:robotZH,[deskGuideSlug]:deskZH,[hubGuideSlug]:hubZH}
+ en:{[speakerGuideSlug]:speakerEN,[chairGuideSlug]:chairEN,[robotGuideSlug]:robotEN,[deskGuideSlug]:deskEN,[hubGuideSlug]:hubEN},ko:{[speakerGuideSlug]:speakerKO,[chairGuideSlug]:chairKO,[robotGuideSlug]:robotKO,[deskGuideSlug]:deskKO,[hubGuideSlug]:hubKO},zh:{[speakerGuideSlug]:speakerZH,[chairGuideSlug]:chairZH,[robotGuideSlug]:robotZH,[deskGuideSlug]:deskZH,[hubGuideSlug]:hubZH}
 };
 export function daySourceLabel(url:string,locale:Locale,original:string){
  if(locale==="ja")return original;
  const l={en:["Official specifications / shop","Official hub comparison"],ko:["공식 사양 및 판매","공식 허브 비교"],zh:["官方规格与销售","官方型号对比"]}[locale];
+ if(url===urls[mr3])return "EDIFIER MR3 | "+l[0];
+ if(url===urls[mr4])return "EDIFIER MR4 MKII | "+l[0];
  if(url===urls[lite])return "FlexiSpot C7 Lite | "+l[0];
  if(url===urls[pro2])return "FlexiSpot C7 Pro2 | "+l[0];
  if(url==="https://www.flexispot.jp/blog/c7-lite-comparison")return "FlexiSpot C7 Lite | "+{en:"Official seat material comparison",ko:"공식 좌면 소재 비교",zh:"官方座面材质对比"}[locale];
@@ -273,6 +357,8 @@ export function daySourceLabel(url:string,locale:Locale,original:string){
 
 // Exact A8 product materials generated for R13 Picks on 2026-12-23.
 export const dayImageAds:Record<string,string>={
+ [mr3]:"<span class=\"a8ad 4B8wstg-g7-vECEm2W\"></span><script type=\"text/javascript\" src=\"//statics.a8.net/ad/ad.js\"></script><script type=\"text/javascript\">a8adscript('body').showAd({\"req\": {\"mat\":\"4BIXKR+CEJ6SQ+5BV8+BWGDT\",\"alt\":\"商品リンク\",\"id\":\"4B8wstg-g7-vECEm2W\"},\"goods\": {\"ejp\":\"h\"+\"ttps://www.edifier.jp/products/mr3?variant=50545395433790\",\"imu\":\"h\"+\"ttps://www.edifier.jp/cdn/shop/files/MR3_1_1.jpg?v=1788508256&width=1000\"}});</script>",
+ [mr4]:"<span class=\"a8ad 4B8wstg-g7-vECEoU0\"></span><script type=\"text/javascript\" src=\"//statics.a8.net/ad/ad.js\"></script><script type=\"text/javascript\">a8adscript('body').showAd({\"req\": {\"mat\":\"4BIXKR+CEJ6SQ+5BV8+BWGDT\",\"alt\":\"商品リンク\",\"id\":\"4B8wstg-g7-vECEoU0\"},\"goods\": {\"ejp\":\"h\"+\"ttps://www.edifier.jp/products/mr4-mkii?variant=53758153457982\",\"imu\":\"h\"+\"ttps://www.edifier.jp/cdn/shop/files/MR4MKII_1.jpg?v=1788491713&width=1000\"}});</script>",
  [lite]:"<span class=\"a8ad 4B8wrIp-g7-vEC9hiN\"></span><script type=\"text/javascript\" src=\"//statics.a8.net/ad/ad.js\"></script><script type=\"text/javascript\">a8adscript('body').showAd({\"req\": {\"mat\":\"4BIXKO+DZ3D9M+3TA8+BWGDT\",\"alt\":\"商品リンク\",\"id\":\"4B8wrIp-g7-vEC9hiN\"},\"goods\": {\"ejp\":\"h\"+\"ttps://www.flexispot.jp/c7-lite.html?value=c7litegn\",\"imu\":\"h\"+\"ttps://image.springbeetle.asia/cdn-cgi/image/dpr=1,format=webp,fit=pad/https://cnmegk4mhxmt.compat.objectstorage.ap-tokyo-1.oraclecloud.com/asia/trantor/attachments/JP/800-c7lite-511-pr-g.png\"}});</script>",
  [pro2]:"<span class=\"a8ad 4B8wrIp-g7-vEC9hQD\"></span><script type=\"text/javascript\" src=\"//statics.a8.net/ad/ad.js\"></script><script type=\"text/javascript\">a8adscript('body').showAd({\"req\": {\"mat\":\"4BIXKO+DZ3D9M+3TA8+BWGDT\",\"alt\":\"商品リンク\",\"id\":\"4B8wrIp-g7-vEC9hQD\"},\"goods\": {\"ejp\":\"h\"+\"ttps://www.flexispot.jp/c7-pro2.html?value=c7pro2b\",\"imu\":\"h\"+\"ttps://image.springbeetle.asia/cdn-cgi/image/dpr=1,format=webp,fit=pad/https://s3.springbeetle.eu/dev-de-s3-flexispot/commodity/item/1028_file_c7pro2-b-800-cd_20260203_kel4ZpNd.png\"}});</script>",
  [k11]:"<span class=\"a8ad 4B8wrIr-g7-vEC4taT\"></span><script type=\"text/javascript\" src=\"//statics.a8.net/ad/ad.js\"></script><script type=\"text/javascript\">a8adscript('body').showAd({\"req\": {\"mat\":\"4BIXKO+E0A8H6+4W9U+BWGDT\",\"alt\":\"商品リンク\",\"id\":\"4B8wrIr-g7-vEC4taT\"},\"goods\": {\"ejp\":\"h\"+\"ttps://www.switchbot.jp/products/switchbot-robot-vacuum-cleaner-k11?variant=45495703568559\",\"imu\":\"h\"+\"ttps://cdn.shopify.com/s/files/1/0522/2458/9999/files/image.psd_fa8e80c3-5242-44c4-af04-44152d94381d.webp?v=1774418815\"}});</script>",
@@ -283,6 +369,8 @@ export const dayImageAds:Record<string,string>={
  [e7h]:"<span class=\"a8ad 4B8wrIp-g7-vEBscBh\"></span><script type=\"text/javascript\" src=\"//statics.a8.net/ad/ad.js\"></script><script type=\"text/javascript\">a8adscript('body').showAd({\"req\": {\"mat\":\"4BIXKO+DZ3D9M+3TA8+BWGDT\",\"alt\":\"商品リンク\",\"id\":\"4B8wrIp-g7-vEBscBh\"},\"goods\": {\"ejp\":\"h\"+\"ttps://www.flexispot.jp/e7h.html\",\"imu\":\"h\"+\"ttps://image.springbeetle.asia/cdn-cgi/image/dpr=1,format=webp,fit=pad/https://s3.springbeetle.top/prod-center-bucket/1052x800-e7hw_20261106_wYk7btpd.png\"}});</script>"
 };
 export const dayPurchaseAds:Record<string,Record<Locale,string>>={
+ [mr3]:{"ja": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr3%3Fvariant%3D50545395433790\" rel=\"nofollow\">商品を見る</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">", "en": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr3%3Fvariant%3D50545395433790\" rel=\"nofollow\">View product</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">", "ko": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr3%3Fvariant%3D50545395433790\" rel=\"nofollow\">상품 보기</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">", "zh": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr3%3Fvariant%3D50545395433790\" rel=\"nofollow\">查看商品</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">"},
+ [mr4]:{"ja": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr4-mkii%3Fvariant%3D53758153457982\" rel=\"nofollow\">商品を見る</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">", "en": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr4-mkii%3Fvariant%3D53758153457982\" rel=\"nofollow\">View product</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">", "ko": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr4-mkii%3Fvariant%3D53758153457982\" rel=\"nofollow\">상품 보기</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www11.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">", "zh": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fmr4-mkii%3Fvariant%3D53758153457982\" rel=\"nofollow\">查看商品</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIXKR+CEJ6SQ+5BV8+BW8O2\" alt=\"\">"},
  [lite]:{"ja": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-lite.html%3Fvalue%3Dc7litegn\" rel=\"nofollow\">商品を見る</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">", "en": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-lite.html%3Fvalue%3Dc7litegn\" rel=\"nofollow\">View product</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">", "ko": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-lite.html%3Fvalue%3Dc7litegn\" rel=\"nofollow\">상품 보기</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">", "zh": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-lite.html%3Fvalue%3Dc7litegn\" rel=\"nofollow\">查看商品</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">"},
  [pro2]:{"ja": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-pro2.html%3Fvalue%3Dc7pro2b\" rel=\"nofollow\">商品を見る</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">", "en": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-pro2.html%3Fvalue%3Dc7pro2b\" rel=\"nofollow\">View product</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">", "ko": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-pro2.html%3Fvalue%3Dc7pro2b\" rel=\"nofollow\">상품 보기</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">", "zh": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.flexispot.jp%2Fc7-pro2.html%3Fvalue%3Dc7pro2b\" rel=\"nofollow\">查看商品</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www11.a8.net/0.gif?a8mat=4BIXKO+DZ3D9M+3TA8+BW8O2\" alt=\"\">"},
  [k11]:{"ja": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.switchbot.jp%2Fproducts%2Fswitchbot-robot-vacuum-cleaner-k11%3Fvariant%3D45495703568559\" rel=\"nofollow\">商品を見る</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2\" alt=\"\">", "en": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.switchbot.jp%2Fproducts%2Fswitchbot-robot-vacuum-cleaner-k11%3Fvariant%3D45495703568559\" rel=\"nofollow\">View product</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2\" alt=\"\">", "ko": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.switchbot.jp%2Fproducts%2Fswitchbot-robot-vacuum-cleaner-k11%3Fvariant%3D45495703568559\" rel=\"nofollow\">상품 보기</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2\" alt=\"\">", "zh": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.switchbot.jp%2Fproducts%2Fswitchbot-robot-vacuum-cleaner-k11%3Fvariant%3D45495703568559\" rel=\"nofollow\">查看商品</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIXKO+E0A8H6+4W9U+BW8O2\" alt=\"\">"},
