@@ -524,7 +524,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         "推荐用途",
       ],
       rows: [
-        ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式USB-C线缆 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（约0.69m·8档调节）", "—", "约53 × 50.4 × 50.9mm", "约290g", "内置线缆 + USB-C·USB-A接口", "想减少线缆的出差·旅行"],
+        ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式USB-C线缆 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（约0.69m·8档调节）", "—", "尺寸请向销售方确认", "约290g", "内置线缆 + USB-C·USB-A接口", "想减少线缆的出差·旅行"],
         ["tama's PR-APC265C", "最大65W", "内置伸缩式USB-C线缆、USB-C × 1", "GaN", "○（伸缩式）", "90°旋转式", "—", "—", "支持AC100V〜240V", "想减少线缆的出差·旅行"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "折叠式（90度摆动）", "约45.2 × 38.1 × 43.8mm", "约98g", "单接口的简洁配置·可使用地区为日本", "日本国内出差·单接口为笔记本充电"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C单接口使用时）", "USB-C × 2、USB-A × 1", "Anker GaN II", "—", "折叠式", "约38 × 29 × 66mm（不含插头部分）", "约130g", "3接口·输入100-240V", "用1台充电器兼顾笔记本和手机的出差"],
@@ -620,7 +620,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         features: [
           "伸缩式USB-C线缆（约0.69m·8档调节）× 1、USB-C × 1、USB-A × 1",
           "USB-C 接口最高 65W / 内置线缆最高 60W（单独使用），支持 PD 3.0 / 2.0、PPS 等",
-          "约53 × 50.4 × 50.9mm、约290g",
+          "尺寸请向销售方确认、约290g",
         ],
         recommendedFor: ["想减少随身线缆数量的人", "除内置线缆外也想使用USB-A的人"],
         cautions: ["多台连接时输出会自动分配", "约 290g，尺寸请向销售方确认"],
@@ -966,7 +966,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         features: [
           "伸缩式 USB-C 数据线（约 0.69m・8 档调节）× 1、USB-C × 1、USB-A × 1",
           "USB-C 接口最高 65W / 内置线缆最高 60W（单独使用），支持 PD 3.0 / 2.0、PPS 等",
-          "约 53 × 50.4 × 50.9mm，约 290g",
+          "尺寸请向销售方确认，约 290g",
         ],
         recommendedFor: ["想减少随身数据线数量的人", "在内置数据线之外还想使用 USB-A 的人"],
         cautions: ["连接多台设备时输出会自动分配", "约 290g，尺寸请向销售方确认"],
@@ -1033,7 +1033,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         ["UGREEN 65W GaN 充电器", "最大 65W（多口使用时分配）", "USB-C × 2、USB-A × 1", "GaN", "○（PD 3.0）", "○", "—", "—", "支持 Quick Charge・折叠插头", "笔记本电脑与手机并用"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C 单口使用时）", "USB-C × 2、USB-A × 1", "Anker GaN II", "○", "○", "—", "约 38 × 29 × 66mm（不含插头部分） / 约 130g", "PowerIQ 3.0（Gen2）・折叠插头", "笔记本电脑与手机并用・出差"],
         ["UGREEN Nexode 65W 35530", "合计最大 65W（USB-C1 / USB-C2 单口时 65W）", "USB-C × 3、USB-A × 1", "GaN（GaNInfinity）", "○（PD 3.0）", "○", "—", "—", "4 口・折叠插头", "多台设备集中充电・桌面常设"],
-        ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式 USB-C 数据线 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（PD 3.0 / 2.0）", "○", "○（约 0.69m・8 档调节）", "约 53 × 50.4 × 50.9mm / 约 290g", "内置伸缩式 USB-C 数据线", "想减少数据线的出差・旅行"],
+        ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式 USB-C 数据线 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（PD 3.0 / 2.0）", "○", "○（约 0.69m・8 档调节）", "尺寸请向销售方确认 / 约 290g", "内置伸缩式 USB-C 数据线", "想减少数据线的出差・旅行"],
       ],
     },
     useCaseGroups: [
@@ -1196,7 +1196,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         features: [
           "伸缩式 USB-C 数据线（约 0.69m・8 档调节）× 1、USB-C × 1、USB-A × 1",
           "USB-C 接口最高 65W / 内置线缆最高 60W（单独使用），支持 PD 3.0 / 2.0、PPS 等",
-          "约 53 × 50.4 × 50.9mm，约 290g",
+          "尺寸请向销售方确认，约 290g",
         ],
         recommendedFor: ["想减少随身数据线数量的人", "想在旅行或出差时合并为一台的人"],
         cautions: ["连接多台设备时输出会自动分配", "约 290g，尺寸请向销售方确认"],
