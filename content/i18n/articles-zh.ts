@@ -6404,7 +6404,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     excerpt:
       "吹风机、直发夹板、棒状美容仪。按用途与设计差异挑选的5款美容家电。",
     intro:
-      "选购美容家电时，种类、外观与便携性都会影响选择。本文不做价格排名，而是从吹风机、直发夹板、棒状美容仪等用途与设计切入，整理 R13 Picks 已介绍的5款产品。目标不是判定优劣，而是帮助你对照用途与人群。最新价格与库存请以各官方销售页面为准。",
+      "销售情况（2026年12月23日确认）：黑色 KINUJO Sapphire Straight Pro 在 ALBUM 已售罄，其余四款在文中所列销售方有货。价格与库存可能变动，购买前请重新确认。 选购美容家电时，种类、外观与便携性都会影响选择。本文不做价格排名，而是从吹风机、直发夹板、棒状美容仪等用途与设计切入，整理 R13 Picks 已介绍的5款产品。目标不是判定优劣，而是帮助你对照用途与人群。最新价格与库存请以各官方销售页面为准。",
     pointsTitle: "选购美容家电时的要点",
     points: [
       "种类（吹风机／直发夹板／棒状美容仪）",
@@ -6436,7 +6436,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
           "看重极简外观与便携的人",
         ],
         [
-          "KINUJO Sapphire Straight Pro",
+          "KINUJO Sapphire Straight Pro（12/23确认：已售罄）",
           "直发夹板",
           "蓝宝石板·面向专业的说明",
           "考虑黑色专业规格的人",
@@ -6512,7 +6512,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         name: "KINUJO Sapphire Straight Pro",
         tagline: "黑色专业规格。蓝宝石板直发夹板。",
         shortLabel: "专业向直发夹板",
-        priceGuide: "直发夹板",
+        priceGuide: "直发夹·显示33,000日元·已售罄（2026/12/23确认）",
         tags: ["直发夹板", "黑色", "专业向说明"],
         features: [
           "KINUJO 官方说明其为面向直发矫正作业开发的专业向机型",
@@ -6565,6 +6565,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         title: "黑色专业向直发夹板",
         productName: "KINUJO Sapphire Straight Pro",
         productSlug: "kinujo-sapphire-straight-pro",
+        body: "补货后可参考。日常造型也可考虑有货的 Re・De，但不能视为同等专业机型。",
       },
       {
         title: "大风量黑色吹风机",
@@ -8434,7 +8435,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     productType: "香水",
     excerpt: "用黑色瓶身来挑选的、不含酒精的水性香氛。",
     intro:
-      "SELF REFLECTION THE FRAGRANCE Moon to Moon 是容量 50ml 的香水。在 ALBUM ONLINE STORE 作为香水〈喷雾〉销售。销售页面将其介绍为不含酒精的水性香氛。瓶身采用以黑色为基调的设计。最新的价格与库存请在销售页面确认。",
+      "库存确认（2026年12月23日）：ALBUM ONLINE STORE 的50ml商品显示3,300日元，已售罄。补货日期未确认，购买前请查看销售页面的最新状态。 SELF REFLECTION THE FRAGRANCE Moon to Moon 是容量 50ml 的香水。在 ALBUM ONLINE STORE 作为香水〈喷雾〉销售。销售页面将其介绍为不含酒精的水性香氛。瓶身采用以黑色为基调的设计。最新的价格与库存请在销售页面确认。",
     pointsTitle: "SELF REFLECTION Moon to Moon 是什么",
     points: [
       "品牌名为 SELF REFLECTION（赛尔夫 瑞弗莱克辛）",
@@ -8479,7 +8480,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     summary:
       "SELF REFLECTION THE FRAGRANCE Moon to Moon 是一款瓶身以黑色为基调、不含酒精的水性香氛。香调方面，官方说明为被夜晚的静谧与安宁所包围的“Moon to Moon”。适合想同时参考外观与规格来挑选的人。最新的价格与库存请在销售页面确认。",
     note: "最新的价格与库存请在销售页面确认。",
-    ctaLabel: "查看商品",
+    ctaLabel: "查看库存及补货情况",
     imageAlt: "黑色 SELF REFLECTION THE FRAGRANCE Moon to Moon 瓶身",
   },
 
@@ -8491,7 +8492,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     productType: "直发夹",
     excerpt: "针对离子烫（缩毛矫正）开发的黑色专业级直发夹。",
     intro:
-      "KINUJO Sapphire Straight Pro（Sapphire Straight Pro，型号：KPS24）是 KINUJO PRO 系列的直发夹，2026 年 3 月发售。KINUJO 官方将其介绍为专为离子烫（缩毛矫正）操作而开发的专业人士用机型。采用独家技术“Sapphire Plate”，开发过程有美发师参与。机身为黑色。ALBUM ONLINE STORE 标示为 KINUJO 正规经销商。最新的价格与库存状况请确认销售页面。",
+      "库存确认（2026年12月23日）：ALBUM ONLINE STORE 的黑色款显示33,000日元，已售罄。补货日期未确认。如用于居家日常造型，也可比较当天有货的 Re・De 直发夹（12,000日元，Smooth／Moist）。这并不意味着它具备与专业离子烫机型相同的功能。请参阅下方相关文章，了解用途差别。 KINUJO Sapphire Straight Pro（Sapphire Straight Pro，型号：KPS24）是 KINUJO PRO 系列的直发夹，2026 年 3 月发售。KINUJO 官方将其介绍为专为离子烫（缩毛矫正）操作而开发的专业人士用机型。采用独家技术“Sapphire Plate”，开发过程有美发师参与。机身为黑色。ALBUM ONLINE STORE 标示为 KINUJO 正规经销商。最新的价格与库存状况请确认销售页面。",
     pointsTitle: "KINUJO Sapphire Straight Pro 是什么",
     points: [
       "商品名为 KINUJO Sapphire Straight Pro（Sapphire Straight Pro）",
@@ -8545,7 +8546,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     summary:
       "KINUJO Sapphire Straight Pro 是一款着眼于离子烫实际操作现场而开发的黑色专业用直发夹。配备独家 Sapphire Plate 与计数功能，仅限日本国内使用。关于规格与成品效果的说明请作为厂商方的陈述来确认，最新的价格与库存也请在销售页面查看。",
     note: "最新的价格与库存状况请确认销售页面。",
-    ctaLabel: "查看商品",
+    ctaLabel: "查看库存及补货情况",
     imageAlt: "黑色 KINUJO Sapphire Straight Pro 直发夹",
   },
 

@@ -5868,7 +5868,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     excerpt:
       "Dryers, straighteners, and a stick facial device. Five beauty appliances to compare by use and design.",
     intro:
-      "Beauty appliances are easier to choose when you start from type, look, and portability. This guide is not a price ranking. It organizes five products already covered on R13 Picks by use and design—dryers, straighteners, and a stick facial device. The goal is not to crown a winner, but to help you see which use case and look may suit you. Check each official product page for the latest price and stock.",
+      "Stock check (December 23, 2026): The black KINUJO Sapphire Straight Pro was sold out at ALBUM; the other four products were available at the listed retailers. Recheck prices and stock before ordering. Beauty appliances are easier to choose when you start from type, look, and portability. This guide is not a price ranking. It organizes five products already covered on R13 Picks by use and design—dryers, straighteners, and a stick facial device. The goal is not to crown a winner, but to help you see which use case and look may suit you. Check each official product page for the latest price and stock.",
     pointsTitle: "What to check when choosing beauty appliances",
     points: [
       "Type (dryer / straightener / stick facial device)",
@@ -5900,7 +5900,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
           "Anyone wanting minimal look and easy carry",
         ],
         [
-          "KINUJO Sapphire Straight Pro",
+          "KINUJO Sapphire Straight Pro (sold out, Dec 23)",
           "Straightener",
           "Sapphire plate · listed as pro-oriented",
           "Anyone considering a black pro-style iron",
@@ -5976,7 +5976,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         name: "KINUJO Sapphire Straight Pro",
         tagline: "A black pro-style straightener with sapphire plate.",
         shortLabel: "Pro-style straightener",
-        priceGuide: "Straightener",
+        priceGuide: "Straight iron · ¥33,000 displayed · sold out (Dec 23, 2026)",
         tags: ["Straightener", "Black", "Pro-oriented listing"],
         features: [
           "KINUJO lists it as a pro-oriented model developed for straightening work",
@@ -6029,6 +6029,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         title: "Black pro-style straightener",
         productName: "KINUJO Sapphire Straight Pro",
         productSlug: "kinujo-sapphire-straight-pro",
+        body: "A reference in case of restock. For everyday styling, consider the available Re・De, not as an equivalent professional iron.",
       },
       {
         title: "High-airflow black dryer",
@@ -7690,7 +7691,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     description: "An R13 Picks look at SELF REFLECTION THE Fragrance Moon to Moon 50ml. An alcohol-free water-based fragrance mist with a black-led bottle design.",
     productType: "Fragrance",
     excerpt: "An alcohol-free water-based fragrance chosen for its black bottle.",
-    intro: "SELF REFLECTION THE Fragrance Moon to Moon is a 50ml fragrance. On ALBUM ONLINE STORE it is sold as a perfume mist. The product page presents it as an alcohol-free water-based fragrance. The bottle design is led by black. Check the product page for the latest price and stock.",
+    intro: "Stock check (December 23, 2026): The 50ml listing at ALBUM ONLINE STORE showed ¥3,300 and was sold out. A restock date was not confirmed. Check the seller for the latest status before ordering. SELF REFLECTION THE Fragrance Moon to Moon is a 50ml fragrance. On ALBUM ONLINE STORE it is sold as a perfume mist. The product page presents it as an alcohol-free water-based fragrance. The bottle design is led by black. Check the product page for the latest price and stock.",
     pointsTitle: "What is SELF REFLECTION Moon to Moon",
     points: ["Brand name: SELF REFLECTION","Product name: THE Fragrance Moon to Moon","Volume: 50ml","Product type: perfume; form: mist","Presented on the product page as an alcohol-free water-based fragrance","Black-led bottle design","Sold as an authentic product on ALBUM ONLINE STORE"],
     sections: [{"title":"An alcohol-free water-based fragrance","body":"The product page presents it as an alcohol-free water-based fragrance meant to wear like part of the skin. It is described as a full-body mist blending plant oils into a water base, and official materials also note a scent of 100% natural fragrance. Usage guidance is about 2–4 presses at a time, applied lightly over the body and hair."},{"title":"A black-led bottle design","body":"The bottle design is led by black. With restrained decoration, it is a candidate when you care about how it looks on a shelf as well as the scent. The product page also addresses people who like a stylish, menswear-leaning look. Scent preference varies, so it helps to weigh both the appearance and the official scent description."},{"title":"Scent character","body":"The product page describes the “Moon to Moon” scent as inviting a mystical journey wrapped in the quiet and calm of night. Official brand information lists bergamot and cardamom in the top notes, osmanthus and ylang-ylang in the middle, and vetiver, olibanum, patchouli, and cedarwood in the base. How a scent reads differs from person to person."},{"title":"Who it may suit","body":"People who like black fragrance design. People who want scent as part of lifestyle. People interested in alcohol-free water-based fragrances. People looking for a minimal-looking perfume mist. Skin suitability varies, so check official guidance and the product page."}],
@@ -7698,7 +7699,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     recommendedFor: ["Volume: 50ml. Form: mist","Presented on the product page as an alcohol-free water-based fragrance","Official materials say alcohol-free, free of synthetic colorants, mineral oil-free, and paraben-free","Official materials list use on the body and hair","Scent impression varies by person","Check the product page for the latest price and stock"],
     summary: "SELF REFLECTION THE Fragrance Moon to Moon is an alcohol-free water-based fragrance in a black-led bottle. Official materials present the scent as “Moon to Moon,” wrapped in the quiet and calm of night. It is a candidate for people who want to weigh both look and specs. Check the product page for the latest price and stock.",
     note: "Check the product page for the latest price and stock.",
-    ctaLabel: "View product",
+    ctaLabel: "Check stock or restock status",
     imageAlt: "Black SELF REFLECTION THE Fragrance Moon to Moon bottle",
   },
   "kinujo-sapphire-straight-pro": {
@@ -7707,7 +7708,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     description: "An R13 Picks look at the KINUJO Sapphire Straight Pro (model: KPS24). A pro-spec straight iron developed for chemical straightening, with proprietary sapphire plates and a count function.",
     productType: "Straight iron",
     excerpt: "A black pro-spec straight iron developed for chemical straightening.",
-    intro: "The KINUJO Sapphire Straight Pro (model: KPS24) is a straight iron in the KINUJO PRO series. Released March 2026. KINUJO’s official materials present it as a professional model developed specifically for chemical straightening. It uses proprietary “sapphire plate” technology, and hairstylists took part in development. The body is black. ALBUM ONLINE STORE is listed as an authorized KINUJO retailer. Please check the product page for the latest price and stock.",
+    intro: "Stock check (December 23, 2026): The black model at ALBUM ONLINE STORE showed ¥33,000 and was sold out. A restock date was not confirmed. For everyday styling at home, the Re・De straightener (¥12,000; Smooth or Moist) was available at the listed retailer. It is a different type of tool, not an equivalent professional chemical-straightening iron. Compare the related articles below. The KINUJO Sapphire Straight Pro (model: KPS24) is a straight iron in the KINUJO PRO series. Released March 2026. KINUJO’s official materials present it as a professional model developed specifically for chemical straightening. It uses proprietary “sapphire plate” technology, and hairstylists took part in development. The body is black. ALBUM ONLINE STORE is listed as an authorized KINUJO retailer. Please check the product page for the latest price and stock.",
     pointsTitle: "What is the KINUJO Sapphire Straight Pro",
     points: ["Product name: KINUJO Sapphire Straight Pro","Model number: KPS24","Straight iron in the KINUJO PRO series","Released March 2026","KINUJO’s official materials present it as a pro model developed specifically for chemical straightening","Uses proprietary “sapphire plate” technology","Includes a count function, per official materials","Body color: black","Power: AC100V 50/60Hz, Japan only","Includes an instruction manual (with warranty)"],
     sections: [{"title":"A pro model developed for chemical straightening","body":"KINUJO’s official materials introduce it as a professional hair iron developed specifically for chemical straightening. The proprietary sapphire plates are described as the result of about two and a half years of development. Hairstylists took part, and official materials position it as a tool for pros born from many stylists’ voices. KINUJO PRO is also presented as salon-exclusive."},{"title":"Proprietary “sapphire plate” technology","body":"It uses KINUJO’s newly developed proprietary “sapphire plate” technology. The manufacturer presents the plates as specialized for chemical straightening. Per manufacturer testing (Niigata Industrial Research Institute, Materials Application Technology Support Center), compared with plates without sapphire plate processing, hair load resistance (tensile elongation) is described as reduced by about 50%. How finish and straightening feel will depend on the hair and service."},{"title":"About the count function","body":"KINUJO’s official materials say it includes a count function. It is described as clarifying press time with a one-second alert tone so timing and seconds can be shared during service. It is said to have been designed to help with assistant training and consistent results, and can be switched ON/OFF as needed."},{"title":"A black-led design","body":"The body color is black. Official materials describe refined beauty that blends into salon spaces and a pro-spec skeleton design attentive to light and texture. It is a candidate when you want a black beauty tool and care about how the tool looks."},{"title":"Who it may suit","body":"People interested in KINUJO’s pro series. People looking for a straight iron developed for chemical straightening. People who want black beauty appliances. People who want to weigh both design and specs. People interested in salon-minded straight irons. For home use, check official guidance and the product page."}],
@@ -7715,7 +7716,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     recommendedFor: ["Japan only (AC100V 50/60Hz). Not for overseas use","KINUJO’s official materials present it as professional and salon-exclusive","Body weight: about 224g (body only). Body size: about 283 (W) × 29 (D) × 39 (H) mm. Plate size: about 24 (W) × 100 (H) mm","Temperature: 18 steps (about 50–220°C, in 10°C increments). Cord length: about 3.0 m","Includes an instruction manual (with warranty). No cover included (official FAQ)","Not washable with water (official FAQ)","Please check the product page for the latest price and stock"],
     summary: "The KINUJO Sapphire Straight Pro is a black pro-oriented straight iron developed with chemical straightening in mind. It has proprietary sapphire plates and a count function, and is Japan-only. Treat finish and performance claims as manufacturer guidance, and confirm the latest price and stock on the product page.",
     note: "Please check the product page for the latest price and stock.",
-    ctaLabel: "View product",
+    ctaLabel: "Check stock or restock status",
     imageAlt: "Black KINUJO Sapphire Straight Pro straight iron",
   },
   "life-pocket-digital-case": {

@@ -6418,7 +6418,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     excerpt:
       "드라이어·스트레이트 아이론·스틱 미용기. 용도와 디자인 차이로 고르는 뷰티 가전 5선.",
     intro:
-      "뷰티 가전은 종류·외형·휴대성에 따라 고르는 기준이 달라집니다. 이 글에서는 가격 순위가 아니라 드라이어, 스트레이트 아이론, 스틱 미용기 등 용도와 디자인의 관점에서 R13 Picks에서 소개한 5제품을 정리합니다. 우열을 정하기보다, 어떤 용도·어떤 사람에게 맞는지 비교하기 위한 모음입니다. 최신 가격·재고는 각 공식 판매 페이지에서 확인해 주세요.",
+      "판매 상황(2026년 12월 23일 확인): KINUJO Sapphire Straight Pro 블랙은 ALBUM에서 품절, 나머지 4상품은 게재된 판매처에서 재고가 확인되었습니다. 구매 전 최신 가격과 재고를 확인하세요. 뷰티 가전은 종류·외형·휴대성에 따라 고르는 기준이 달라집니다. 이 글에서는 가격 순위가 아니라 드라이어, 스트레이트 아이론, 스틱 미용기 등 용도와 디자인의 관점에서 R13 Picks에서 소개한 5제품을 정리합니다. 우열을 정하기보다, 어떤 용도·어떤 사람에게 맞는지 비교하기 위한 모음입니다. 최신 가격·재고는 각 공식 판매 페이지에서 확인해 주세요.",
     pointsTitle: "뷰티 가전을 고를 때의 포인트",
     points: [
       "종류（드라이어／스트레이트 아이론／스틱 미용기）",
@@ -6450,7 +6450,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
           "미니멀하고 휴대도 보고 싶은 분",
         ],
         [
-          "KINUJO Sapphire Straight Pro",
+          "KINUJO Sapphire Straight Pro (12/23 확인: 품절)",
           "스트레이트 아이론",
           "사파이어 플레이트·프로용 안내",
           "검정 프로 사양을 검토하고 싶은 분",
@@ -6526,7 +6526,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         name: "KINUJO Sapphire Straight Pro",
         tagline: "검정 프로 사양. 사파이어 플레이트의 스트레이트 아이론.",
         shortLabel: "프로용 스트레이트",
-        priceGuide: "스트레이트 아이론",
+        priceGuide: "스트레이트 아이론·33,000엔 표시·품절(2026/12/23 확인)",
         tags: ["스트레이트 아이론", "블랙", "프로용 안내"],
         features: [
           "KINUJO 공식에서는 축모교정용으로 개발된 프로용 모델로 안내",
@@ -6579,6 +6579,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         title: "검정 프로용 스트레이트",
         productName: "KINUJO Sapphire Straight Pro",
         productSlug: "kinujo-sapphire-straight-pro",
+        body: "재입고 시 참고하세요. 일상 스타일링용이라면 재고가 있는 Re・De도 검토하세요(전문가 모델과 동일하지 않음).",
       },
       {
         title: "대풍량 검정 드라이어",
@@ -8437,7 +8438,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     productType: "프래그런스",
     excerpt: "블랙 보틀로 고르는, 알코올 프리 수성 프래그런스.",
     intro:
-      "SELF REFLECTION 더 프래그런스 문 투 문은 용량 50ml의 프래그런스입니다. ALBUM ONLINE STORE에서는 향수〈미스트〉로 판매되고 있습니다. 판매 페이지에서는 알코올 프리 수성 프래그런스로 안내하고 있습니다. 보틀은 블랙을 기조로 한 디자인입니다. 최신 가격·재고는 판매 페이지에서 확인해 주세요.",
+      "재고 확인(2026년 12월 23일): ALBUM ONLINE STORE의 50ml 상품은 3,300엔 표시로 품절 상태였습니다. 재입고 일정은 확인되지 않았습니다. 구매 전 판매 페이지에서 최신 상태를 확인하세요. SELF REFLECTION 더 프래그런스 문 투 문은 용량 50ml의 프래그런스입니다. ALBUM ONLINE STORE에서는 향수〈미스트〉로 판매되고 있습니다. 판매 페이지에서는 알코올 프리 수성 프래그런스로 안내하고 있습니다. 보틀은 블랙을 기조로 한 디자인입니다. 최신 가격·재고는 판매 페이지에서 확인해 주세요.",
     pointsTitle: "SELF REFLECTION 문 투 문이란",
     points: [
       "브랜드명은 SELF REFLECTION(셀프 리플렉션)",
@@ -8478,7 +8479,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     summary:
       "SELF REFLECTION 더 프래그런스 문 투 문은 블랙을 기조로 한 보틀의 알코올 프리 수성 프래그런스입니다. 향은 공식에서 밤의 고요함과 편안함에 감싸이는 '문 투 문'으로 안내하고 있습니다. 외관과 사양을 모두 보고 고르고 싶은 사람에게 어울리는 후보입니다. 최신 가격·재고는 판매 페이지에서 확인해 주세요.",
     note: "최신 가격·재고는 판매 페이지에서 확인해 주세요.",
-    ctaLabel: "상품 보기",
+    ctaLabel: "재고 및 재입고 상황 확인",
     imageAlt: "블랙 SELF REFLECTION 더 프래그런스 문 투 문 보틀",
   },
 
@@ -8490,7 +8491,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     productType: "스트레이트 아이론",
     excerpt: "축모교정용으로 개발된, 블랙의 프로 사양 스트레이트 아이론.",
     intro:
-      "KINUJO Sapphire Straight Pro(사파이어 스트레이트 프로, 모델명: KPS24)는 KINUJO PRO 시리즈의 스트레이트 아이론입니다. 2026년 3월 발매. KINUJO 공식에서는 축모교정(매직 스트레이트) 시술에 특화해 개발한 프로페셔널용 모델로 안내하고 있습니다. 독자 기술 '사파이어 플레이트'를 채용했으며, 개발에는 미용사가 참여했습니다. 본체는 블랙입니다. ALBUM ONLINE STORE는 KINUJO 정규 판매점으로 안내하고 있습니다. 최신 가격·재고 상황은 판매 페이지에서 확인해 주세요.",
+      "재고 확인(2026년 12월 23일): ALBUM ONLINE STORE의 블랙 모델은 33,000엔 표시로 품절 상태였습니다. 재입고 일정은 확인되지 않았습니다. 가정에서 일상적인 스타일링을 하려면 같은 날 재고가 확인된 Re・De 스트레이트 아이론(12,000엔, 스무스/모이스트)도 비교해 보세요. 축모교정용 전문가 모델과 동등한 기능이라는 의미는 아닙니다. 아래 관련 기사에서 용도 차이를 확인하세요. KINUJO Sapphire Straight Pro(사파이어 스트레이트 프로, 모델명: KPS24)는 KINUJO PRO 시리즈의 스트레이트 아이론입니다. 2026년 3월 발매. KINUJO 공식에서는 축모교정(매직 스트레이트) 시술에 특화해 개발한 프로페셔널용 모델로 안내하고 있습니다. 독자 기술 '사파이어 플레이트'를 채용했으며, 개발에는 미용사가 참여했습니다. 본체는 블랙입니다. ALBUM ONLINE STORE는 KINUJO 정규 판매점으로 안내하고 있습니다. 최신 가격·재고 상황은 판매 페이지에서 확인해 주세요.",
     pointsTitle: "KINUJO Sapphire Straight Pro란",
     points: [
       "제품명은 KINUJO Sapphire Straight Pro(사파이어 스트레이트 프로)",
@@ -8539,7 +8540,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     summary:
       "KINUJO Sapphire Straight Pro는 축모교정 현장을 염두에 두고 개발된 블랙의 프로용 스트레이트 아이론입니다. 독자적인 사파이어 플레이트와 카운트 기능을 갖추고 있으며, 일본 국내 전용입니다. 사양이나 마무리에 대한 안내는 제조사 측 설명으로 확인하고, 최신 가격·재고는 판매 페이지에서 확인해 주세요.",
     note: "최신 가격·재고 상황은 판매 페이지에서 확인해 주세요.",
-    ctaLabel: "상품 보기",
+    ctaLabel: "재고 및 재입고 상황 확인",
     imageAlt: "블랙 KINUJO Sapphire Straight Pro 스트레이트 아이론",
   },
 
