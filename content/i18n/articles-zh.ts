@@ -525,7 +525,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       ],
       rows: [
         ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式USB-C线缆 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（约0.69m·8档调节）", "—", "尺寸请向销售方确认", "约290g", "内置线缆 + USB-C·USB-A接口", "想减少线缆的出差·旅行"],
-        ["tama's PR-APC265C", "最大65W", "内置伸缩式USB-C线缆、USB-C × 1", "GaN", "○（伸缩式）", "90°旋转式", "—", "—", "支持AC100V〜240V", "想减少线缆的出差·旅行"],
+        ["tama's PR-APC265C", "单独最高65W／双设备合计57W", "内置伸缩式USB-C线缆、USB-C × 1", "GaN", "○（伸缩式）", "90°旋转式", "约31.5 × 50 × 67mm（不含线缆及插头）", "约135g", "支持AC100V〜240V", "想减少线缆的出差·旅行"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "折叠式（90度摆动）", "约45.2 × 38.1 × 43.8mm", "约98g", "单接口的简洁配置·可使用地区为日本", "日本国内出差·单接口为笔记本充电"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C单接口使用时）", "USB-C × 2、USB-A × 1", "Anker GaN II", "—", "折叠式", "约38 × 29 × 66mm（不含插头部分）", "约130g", "3接口·输入100-240V", "用1台充电器兼顾笔记本和手机的出差"],
         ["UGREEN 65W GaN充电器", "最大65W（多接口使用时分配）", "USB-C × 2、USB-A × 1", "GaN", "—", "折叠式", "—", "—", "3接口·输入100-240V", "用1台充电器兼顾笔记本和手机的出差"],
@@ -594,7 +594,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       },
       {
         title: "尺寸·重量",
-        body: "单品文章中可确认的重量为：ELECOM EC-AC8565WH约98g、ELECOM MPA-ACCP20WF约100g、Anker A2667约130g、UGREEN 55897约290g。tama's PR-APC265C、UGREEN 65W GaN充电器和UGREEN Nexode 65W 35530的尺寸·重量请在销售页面确认。寻找小型USB-C充电器时，除了尺寸数值，再结合包括随身线缆在内的整体行李来比较，会更容易选择。",
+        body: "单品文章中可确认的重量为：ELECOM EC-AC8565WH约98g、ELECOM MPA-ACCP20WF约100g、Anker A2667约130g、UGREEN 55897约290g。tama's PR-APC265C约135g、约31.5 × 50 × 67mm（不含线缆及AC插头）。UGREEN 65W GaN充电器和UGREEN Nexode 65W 35530的尺寸·重量请在销售页面确认。寻找小型USB-C充电器时，除了尺寸数值，再结合包括随身线缆在内的整体行李来比较，会更容易选择。",
       },
       {
         title: "便于减少行李的组合",
@@ -634,12 +634,13 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         priceGuide: "价格请在销售页面确认",
         tags: ["内置线缆", "65W", "90°旋转式插头"],
         features: [
+          "约135g / 最长约70cm",
           "内置伸缩式USB-C线缆、USB-C接口 × 1",
           "支持USB Power Delivery，最大65W，采用GaN",
           "90°旋转式AC插头，支持AC100V〜240V",
         ],
         recommendedFor: ["想把充电器和USB-C线缆一起携带的人", "想选择黑色简洁充电器的人"],
-        cautions: ["没有USB-A接口", "尺寸·重量和同时使用时的输出请在销售页面确认"],
+        cautions: ["双设备同时使用：内置线缆45W＋USB-C接口12W（合计最高57W）", "没有USB-A接口", "尺寸·重量和同时使用时的输出请在销售页面确认"],
         linkLabel: "查看详情",
       },
       {
@@ -766,7 +767,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       rows: [
         ["ELECOM MPA-ACCP20WF", "USB-C 20W / USB-A 12W（合计 32W）", "USB-C × 1、USB-A × 1", "1", "有", "○（PD 3.0）", "—", "—", "—", "可同时为 2 台充电・折叠插头・约 100g", "以手机・平板为主"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "1", "无", "○", "○", "GaN II", "—", "单口・折叠插头・约 98g", "单口简洁使用・笔记本电脑"],
-        ["tama's PR-APC265C", "最大 65W", "内置伸缩式 USB-C 数据线、USB-C × 1", "1（+内置 USB-C 数据线）", "无", "○", "—", "GaN", "○（伸缩式）", "90° 旋转式 AC 插头・AC100V～240V", "内置数据线・便携"],
+        ["tama's PR-APC265C", "单独最高65W／双设备合计57W", "内置伸缩式 USB-C 数据线、USB-C × 1", "1（+内置 USB-C 数据线）", "无", "○", "○", "GaN", "○（伸缩式）", "90° 旋转式 AC 插头・AC100V～240V", "内置数据线・便携"],
         ["UGREEN 65W GaN 充电器", "最大 65W（多口使用时分配）", "USB-C × 2、USB-A × 1", "2", "有", "○（PD 3.0）", "○", "GaN", "—", "支持 Quick Charge・折叠插头", "笔记本电脑与手机并用"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C 单口使用时）", "USB-C × 2、USB-A × 1", "2", "有", "○", "○", "Anker GaN II", "—", "PowerIQ 3.0（Gen2）・折叠插头・约 130g", "笔记本电脑与手机并用・出差"],
         ["UGREEN Nexode 65W 35530", "合计最大 65W（USB-C1 / USB-C2 单口时 65W）", "USB-C × 3、USB-A × 1", "3", "有", "○（PD 3.0）", "○", "GaN（GaNInfinity）", "—", "4 口・折叠插头", "多台设备集中充电・桌面"],
@@ -900,12 +901,13 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         priceGuide: "价格请在销售页面确认",
         tags: ["65W", "内置数据线", "GaN"],
         features: [
+          "约135g / 最长约70cm",
           "内置伸缩式 USB-C 数据线，USB-C 接口 × 1",
           "支持 USB Power Delivery，最大 65W，采用 GaN",
           "90° 旋转式 AC 插头，支持 AC100V～240V",
         ],
         recommendedFor: ["想把充电器和 USB-C 数据线一起携带的人", "想选择黑色简洁充电器的人"],
-        cautions: ["没有 USB-A 接口", "同时使用时的输出和尺寸・重量请在销售页面确认"],
+        cautions: ["双设备同时使用：内置线缆45W＋USB-C接口12W（合计最高57W）", "没有 USB-A 接口", "同时使用时的输出和尺寸・重量请在销售页面确认"],
         linkLabel: "查看详情",
       },
       {
@@ -1766,7 +1768,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         ["EWINE 系轨迹球鼠标", "轨迹球鼠标", "电脑操作", "2.4GHz / Bluetooth 5.0·3.0", "约 135.31 × 98.92 × 45.55mm", "3 台连接·5 档 DPI·7 键·静音设计", "节省空间·多台设备"],
         ["Logicool G203 LIGHTSYNC G203-BK", "有线游戏鼠标", "电脑操作·游戏", "有线（USB）", "62.15 × 38.2 × 116.6mm", "200〜8,000dpi·6 键·LIGHTSYNC RGB", "游戏·日常使用"],
         ["tama's PR-AP160UC3", "插座充电器", "充电", "USB-C 3 口 / USB-A 1 口", "请在销售页面确认", "USB PD 100W·GaN·折叠式插头", "桌面·多台设备充电"],
-        ["tama's PR-APC265C", "插座充电器", "充电", "内置收卷式 USB-C 线缆 / USB-C 1 口", "请在销售页面确认", "USB PD 最大 65W·GaN·90° 旋转式 AC 插头", "携带·出差"],
+        ["tama's PR-APC265C", "插座充电器", "充电", "内置收卷式 USB-C 线缆 / USB-C 1 口", "请在销售页面确认", "单独最高65W／双设备合计57W、GaN、90° 旋转式 AC 插头、约135g", "携带·出差"],
         ["tama's PR-WC64", "无线充电器", "充电", "Qi2 无线充电 / USB-C 直连线缆（约 1.5m）", "请在销售页面确认", "最大 15W·磁吸式·折叠支架", "桌面·手机充电"],
         ["RORRY CharmGo T1", "充电宝", "充电", "USB-C 线缆（输入/输出）", "请在销售页面确认", "10000mAh·最大 30W·带钥匙扣", "携带·外出"],
       ],
@@ -1896,12 +1898,13 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         priceGuide: "发布时确认售价在1万日元以内（最新价格请在销售页面确认）",
         tags: ["USB 充电器", "65W", "内置线缆"],
         features: [
+          "约135g / 最长约70cm",
           "内置收卷式 USB-C 线缆，另有 1 个 USB-C 接口",
           "支持 USB Power Delivery，最大 65W",
           "采用 GaN（氮化镓），90° 旋转式 AC 插头，支持 AC100V〜240V",
         ],
         recommendedFor: ["想减少分别携带充电器和 USB-C 线缆的人", "想在出差或外出时为笔记本电脑等充电的人"],
-        cautions: ["在海外使用时，根据国家或地区可能需要转换插头"],
+        cautions: ["双设备同时使用：内置线缆45W＋USB-C接口12W（合计最高57W）", "在海外使用时，根据国家或地区可能需要转换插头"],
         linkLabel: "查看详情",
       },
       {
@@ -8933,7 +8936,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     productType: "插座充电器",
     excerpt: "内置回卷式 USB-C 线缆的黑色 65W 充电器。",
     intro:
-      "多摩电子工业的 tama's PR-APC265C 是一款内置回卷式 USB-C 线缆、支持 USB Power Delivery 的充电器。具备最大 65W、采用 GaN（氮化镓）、USB-C 接口与 90° 旋转式 AC 插头。厂商说明其用途为笔记本电脑、智能手机、平板、游戏机等的充电。以黑色为基调的简约外观，能减少把充电器与 USB-C 线缆分开携带的负担。最新资讯请在销售页面确认。",
+      "多摩电子工业的 tama's PR-APC265C 是一款内置回卷式 USB-C 线缆、支持 USB Power Delivery 的充电器。具备最大 65W、采用 GaN（氮化镓）、USB-C 接口与 90° 旋转式 AC 插头。厂商说明其用途为笔记本电脑、智能手机、平板、游戏机等的充电。以黑色为基调的简约外观，能减少把充电器与 USB-C 线缆分开携带的负担。最新资讯请在销售页面确认。厂商标注的重量约135g，内置线缆最长约70cm。单独使用时线缆和接口均可达65W；同时使用时内置线缆45W、USB-C接口12W，合计最高57W。",
     pointsTitle: "PR-APC265C 的特点",
     points: [
       "支持 USB Power Delivery，最大 65W",

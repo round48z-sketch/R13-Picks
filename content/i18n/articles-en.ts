@@ -525,7 +525,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       ],
       rows: [
         ["UGREEN 55897", "USB-C port up to 65W / built-in cable up to 60W", "Retractable USB-C cable × 1, USB-C × 1, USB-A × 1", "GaN (GaN Infinity)", "○ (approx. 0.69m, 8-step adjustment)", "—", "Check dimensions with seller", "Approx. 290g", "Built-in cable plus USB-C and USB-A ports", "Trips where you want fewer cables"],
-        ["tama's PR-APC265C", "Up to 65W", "Built-in retractable USB-C cable, USB-C × 1", "GaN", "○ (retractable)", "90° rotating", "—", "—", "AC100V–240V", "Trips where you want fewer cables"],
+        ["tama's PR-APC265C", "65W alone / 57W total with two devices", "Built-in retractable USB-C cable, USB-C × 1", "GaN", "○ (retractable)", "90° rotating", "Approx. 31.5 × 50 × 67mm (excluding cable and plug)", "Approx. 135g", "AC100V–240V", "Trips where you want fewer cables"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "Foldable (90° swing)", "Approx. 45.2 × 38.1 × 43.8mm", "Approx. 98g", "Simple single port; usable region: Japan", "Domestic trips, single-port laptop charging"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W (single USB-C port use)", "USB-C × 2, USB-A × 1", "Anker GaN II", "—", "Foldable", "Approx. 38 × 29 × 66mm (excluding plug)", "Approx. 130g", "3 ports, input 100–240V", "Trips combining a laptop and phone in one charger"],
         ["UGREEN 65W GaN Charger", "Up to 65W (shared when using multiple ports)", "USB-C × 2, USB-A × 1", "GaN", "—", "Foldable", "—", "—", "3 ports, input 100–240V", "Trips combining a laptop and phone in one charger"],
@@ -594,7 +594,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       },
       {
         title: "Size and weight",
-        body: "Weights confirmed in the product articles are approx. 98g for the ELECOM EC-AC8565WH, approx. 100g for the ELECOM MPA-ACCP20WF, approx. 130g for the Anker A2667, and approx. 290g for the UGREEN 55897. Check the sales page for the size and weight of tama's PR-APC265C, the UGREEN 65W GaN Charger, and the UGREEN Nexode 65W 35530. When looking for a compact USB-C charger, comparing your total luggage, including the cables you carry, alongside the size figures makes choosing easier.",
+        body: "Weights confirmed in the product articles are approx. 98g for the ELECOM EC-AC8565WH, approx. 100g for the ELECOM MPA-ACCP20WF, approx. 130g for the Anker A2667, and approx. 290g for the UGREEN 55897. The tama's PR-APC265C is approximately 135g and 31.5 × 50 × 67mm (excluding cable and plug). Check the sales pages for the size and weight of the UGREEN 65W GaN Charger and the UGREEN Nexode 65W 35530. When looking for a compact USB-C charger, comparing your total luggage, including the cables you carry, alongside the size figures makes choosing easier.",
       },
       {
         title: "Setups that make it easier to carry less",
@@ -634,12 +634,13 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         priceGuide: "Check price on the store page",
         tags: ["Built-in cable", "65W", "90° rotating plug"],
         features: [
+          "Approx. 135g / up to approx. 70cm",
           "Built-in retractable USB-C cable, USB-C port × 1",
           "USB Power Delivery support, up to 65W, uses GaN",
           "90° rotating AC plug, AC100V–240V",
         ],
         recommendedFor: ["People who want to carry a charger and USB-C cable as one", "People who prefer a simple black charger"],
-        cautions: ["No USB-A port", "Check size, weight, and output during simultaneous use on the sales page"],
+        cautions: ["With two devices: built-in cable 45W + USB-C port 12W (57W total max)", "No USB-A port", "Check size, weight, and output during simultaneous use on the sales page"],
         linkLabel: "Read more",
       },
       {
@@ -766,7 +767,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       rows: [
         ["ELECOM MPA-ACCP20WF", "USB-C 20W / USB-A 12W (32W total)", "USB-C × 1, USB-A × 1", "1", "Yes", "○ (PD 3.0)", "—", "—", "—", "Charges 2 devices at once, foldable plug, approx. 100g", "Phones and tablets"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "1", "No", "○", "○", "GaN II", "—", "Single port, foldable plug, approx. 98g", "Simple single-port use, laptops"],
-        ["tama's PR-APC265C", "Up to 65W", "Built-in retractable USB-C cable, USB-C × 1", "1 (+ built-in USB-C cable)", "No", "○", "—", "GaN", "○ (retractable)", "90° rotating AC plug, AC100V–240V", "Built-in cable, portability"],
+        ["tama's PR-APC265C", "65W alone / 57W total with two devices", "Built-in retractable USB-C cable, USB-C × 1", "1 (+ built-in USB-C cable)", "No", "○", "○", "GaN", "○ (retractable)", "90° rotating AC plug, AC100V–240V", "Built-in cable, portability"],
         ["UGREEN 65W GaN Charger", "Up to 65W (shared when using multiple ports)", "USB-C × 2, USB-A × 1", "2", "Yes", "○ (PD 3.0)", "○", "GaN", "—", "Quick Charge support, foldable plug", "Laptop plus phone"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W (single USB-C port use)", "USB-C × 2, USB-A × 1", "2", "Yes", "○", "○", "Anker GaN II", "—", "PowerIQ 3.0 (Gen2), foldable plug, approx. 130g", "Laptop plus phone, business trips"],
         ["UGREEN Nexode 65W 35530", "Up to 65W total (65W on USB-C1 / USB-C2 single-port use)", "USB-C × 3, USB-A × 1", "3", "Yes", "○ (PD 3.0)", "○", "GaN (GaNInfinity)", "—", "4 ports, foldable plug", "Charging many devices, desk"],
@@ -900,12 +901,13 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         priceGuide: "Check price on the store page",
         tags: ["65W", "Built-in cable", "GaN"],
         features: [
+          "Approx. 135g / up to approx. 70cm",
           "Built-in retractable USB-C cable, USB-C port × 1",
           "USB Power Delivery support, up to 65W, GaN",
           "90° rotating AC plug, AC100V–240V",
         ],
         recommendedFor: ["People who want to carry the charger and USB-C cable together", "People who want a simple black charger"],
-        cautions: ["No USB-A port", "Check output during simultaneous use and size/weight on the sales page"],
+        cautions: ["With two devices: built-in cable 45W + USB-C port 12W (57W total max)", "No USB-A port", "Check output during simultaneous use and size/weight on the sales page"],
         linkLabel: "Read more",
       },
       {
@@ -1766,7 +1768,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         ["EWINE-type Trackball Mouse", "Trackball mouse", "PC operation", "2.4GHz / Bluetooth 5.0 & 3.0", "Approx. 135.31 × 98.92 × 45.55mm", "3-device connection, 5-level DPI, 7 buttons, quiet design", "Space saving / multiple devices"],
         ["Logicool G203 LIGHTSYNC G203-BK", "Wired gaming mouse", "PC operation / gaming", "Wired (USB)", "62.15 × 38.2 × 116.6mm", "200–8,000dpi, 6 buttons, LIGHTSYNC RGB", "Gaming / everyday"],
         ["tama's PR-AP160UC3", "Wall charger", "Charging", "3 USB-C ports / 1 USB-A port", "Check the sales page", "USB PD 100W, GaN, foldable plug", "Desk / multi-device charging"],
-        ["tama's PR-APC265C", "Wall charger", "Charging", "Built-in retractable USB-C cable / 1 USB-C port", "Check the sales page", "USB PD up to 65W, GaN, 90° rotating AC plug", "Portability / business trips"],
+        ["tama's PR-APC265C", "Wall charger", "Charging", "Built-in retractable USB-C cable / 1 USB-C port", "Check the sales page", "65W alone / 57W total with two devices / GaN / 90° rotating AC plug / approx. 135g", "Portability / business trips"],
         ["tama's PR-WC64", "Wireless charger", "Charging", "Qi2 wireless charging / attached USB-C cable (approx. 1.5m)", "Check the sales page", "Up to 15W, magnetic, foldable stand", "Desk / smartphone charging"],
         ["RORRY CharmGo T1", "Portable battery", "Charging", "USB-C cable (input/output)", "Check the sales page", "10000mAh, up to 30W, keyring", "Portability / on the go"],
       ],
@@ -1896,12 +1898,13 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         priceGuide: "Confirmed under ¥10,000 at the time of writing (check the sales page for the latest price)",
         tags: ["USB charger", "65W", "Built-in cable"],
         features: [
+          "Approx. 135g / up to approx. 70cm",
           "Built-in retractable USB-C cable, plus 1 USB-C port",
           "USB Power Delivery, up to 65W",
           "GaN (gallium nitride), 90° rotating AC plug, AC100V–240V",
         ],
         recommendedFor: ["People who want to stop carrying a charger and USB-C cable separately", "People who charge a laptop on business trips or on the go"],
-        cautions: ["A plug adapter may be needed overseas depending on the country or region"],
+        cautions: ["With two devices: built-in cable 45W + USB-C port 12W (57W total max)", "A plug adapter may be needed overseas depending on the country or region"],
         linkLabel: "See details",
       },
       {
@@ -7828,7 +7831,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
     description: "A look at Tama Electric Industrial's tama's PR-APC265C from the R13 Picks perspective. A charger with a retractable USB-C cable, USB Power Delivery up to 65W, and GaN.",
     productType: "Wall charger",
     excerpt: "Black 65W charger with a built-in retractable USB-C cable.",
-    intro: "Tama Electric Industrial's tama's PR-APC265C is a USB Power Delivery charger with a built-in retractable USB-C cable. It offers up to 65W, GaN (gallium nitride), a USB-C port, and a 90° rotating AC plug. The manufacturer lists uses such as charging notebooks, smartphones, tablets, and game consoles. The black-based, simple look helps you carry fewer separate chargers and USB-C cables. Check the product page for the latest information.",
+    intro: "Tama Electric Industrial's tama's PR-APC265C is a USB Power Delivery charger with a built-in retractable USB-C cable. It offers up to 65W, GaN (gallium nitride), a USB-C port, and a 90° rotating AC plug. The manufacturer lists uses such as charging notebooks, smartphones, tablets, and game consoles. The black-based, simple look helps you carry fewer separate chargers and USB-C cables. Check the product page for the latest information. Manufacturer specifications: approximately 135g and a retractable cable up to 70cm. Either USB-C connection delivers up to 65W alone; when both are used, the built-in cable delivers 45W and the port 12W (57W total maximum).",
     pointsTitle: "PR-APC265C highlights",
     points: ["USB Power Delivery support, up to 65W","Built-in retractable USB-C cable","GaN (gallium nitride)","One USB-C port","Black color available","Overcurrent and overvoltage protection","90° rotating AC plug","AC 100V–240V support"],
     sections: [{"title":"About the retractable USB-C cable","body":"A retractable USB-C cable is built into the body. That reduces carrying a separate charger and USB-C cable. It also has one USB-C port."},{"title":"About 65W PD support","body":"It supports USB Power Delivery with up to 65W output. The manufacturer lists uses such as charging notebooks, smartphones, tablets, and game consoles. Compatible devices and charging speed depend on the connected device's specifications."},{"title":"GaN and body design","body":"It uses GaN (gallium nitride). Colors include black and white; this article covers the black model. The look is simple with little decoration, so it fits R13 Picks' black-based tool selection."},{"title":"90° rotating plug and portability","body":"The AC plug rotates 90°. Power input supports AC 100V–240V. For overseas use, a travel adapter may be required depending on the country or region."}],
