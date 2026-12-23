@@ -166,15 +166,15 @@ export const affiliateLinks: Record<string, string> = {
   "tamas-tbs86k":
     "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I4KA+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Ftbs86k%2F",
   "edifier-w280nb-pro":
-    "https://px.a8.net/svt/ejp?a8mat=4BC6AV+2PN4RE+5BV8+HUD03&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fw280nb-pro",
+    "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fw280nb-pro",
   "edifier-comfo-q":
-    "https://px.a8.net/svt/ejp?a8mat=4BC6AV+2PN4RE+5BV8+HUD03&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fcomfo-q",
+    "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fcomfo-q",
   "edifier-x5-pro-2025":
-    "https://px.a8.net/svt/ejp?a8mat=4BC6AV+2PN4RE+5BV8+HUD03&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fedifier-x5-pro-2025",
+    "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fedifier-x5-pro-2025",
   "edifier-x2-pro":
-    "https://px.a8.net/svt/ejp?a8mat=4BC6AV+2PN4RE+5BV8+HUD03&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fx2-pro",
+    "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fx2-pro",
   "edifier-evobuds":
-    "https://px.a8.net/svt/ejp?a8mat=4BC6AV+2PN4RE+5BV8+HUD03&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fevobuds",
+    "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fevobuds",
   "itoki-czr-147bac-1w9":
     "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVTY2+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-desks%2Fitoki%2F326211%2F1140588%2F",
   "kokuyo-invent-tkg-d127e6am10n":
