@@ -1226,7 +1226,7 @@ export const articles: Article[] = [
   },
   {
     slug: "travel-usb-c-charger-recommendations-7",
-    sourceLinks: [{ label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
+    sourceLinks: [{ label: "多摩電子工業公式仕様（PR-APC265CK・CW）", url: "https://tamadenco.co.jp/pr-apc265/" }, { label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
     title: "旅行・出張向けUSB-C充電器おすすめ7選｜小型・多ポート・ケーブル内蔵モデルを比較",
     seoTitle: "旅行・出張向けUSB-C充電器おすすめ7選｜小型・多ポート・ケーブル内蔵モデルを比較 | R13 Picks",
     description:
@@ -1276,7 +1276,7 @@ export const articles: Article[] = [
       ],
       rows: [
         ["UGREEN 55897", "USB-Cポート最大65W／内蔵ケーブル最大60W", "巻き取り式USB-Cケーブル × 1、USB-C × 1、USB-A × 1", "GaN（GaNインフィニティ）", "○（約0.69m・8段階調整）", "—", "寸法は販売元に確認", "約290g", "ケーブル内蔵＋USB-C・USB-Aポート", "ケーブルを減らしたい出張・旅行"],
-        ["tama's PR-APC265C", "最大65W", "巻取り式USB-Cケーブル内蔵、USB-C × 1", "GaN", "○（巻取り式）", "90°回転式", "—", "—", "AC100V〜240V対応", "ケーブルを減らしたい出張・旅行"],
+        ["tama's PR-APC265C", "単独最大65W／2台同時合計57W", "巻取り式USB-Cケーブル内蔵、USB-C × 1", "GaN", "○（巻取り式）", "90°回転式", "約31.5 × 50 × 67mm（ケーブル・プラグ除く）", "約135g", "AC100V〜240V対応", "ケーブルを減らしたい出張・旅行"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "折りたたみ式（90度スイング）", "約45.2 × 38.1 × 43.8mm", "約98g", "1ポートのシンプル構成・使用可能地域は日本", "国内出張・1ポートでノートPCまで"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C単ポート利用時）", "USB-C × 2、USB-A × 1", "Anker GaN II", "—", "折りたたみ式", "約38 × 29 × 66mm（プラグ部を除く）", "約130g", "3ポート・入力100-240V", "ノートPCとスマホを1台にまとめる出張"],
         ["UGREEN 65W GaN充電器", "最大65W（複数ポート使用時は配分）", "USB-C × 2、USB-A × 1", "GaN", "—", "折りたたみ式", "—", "—", "3ポート・入力100-240V", "ノートPCとスマホを1台にまとめる出張"],
@@ -1345,7 +1345,7 @@ export const articles: Article[] = [
       },
       {
         title: "サイズ・重量",
-        body: "単品記事で確認できる重量は、ELECOM EC-AC8565WHが約98g、ELECOM MPA-ACCP20WFが約100g、Anker A2667が約130g、UGREEN 55897が約290gです。tama's PR-APC265C、UGREEN 65W GaN充電器、UGREEN Nexode 65W 35530のサイズ・重量は販売ページで確認してください。小型 USB-C 充電器を探す場合は、サイズの数値とあわせて、持ち歩くケーブルを含めた全体の荷物で比べると選びやすくなります。",
+        body: "単品記事で確認できる重量は、ELECOM EC-AC8565WHが約98g、ELECOM MPA-ACCP20WFが約100g、Anker A2667が約130g、UGREEN 55897が約290gです。tama's PR-APC265Cは約135g、約31.5 × 50 × 67mm（ケーブル・ACプラグ除く）です。UGREEN 65W GaN充電器とUGREEN Nexode 65W 35530のサイズ・重量は販売ページで確認してください。小型 USB-C 充電器を探す場合は、サイズの数値とあわせて、持ち歩くケーブルを含めた全体の荷物で比べると選びやすくなります。",
       },
       {
         title: "荷物を減らしやすい構成",
@@ -1391,12 +1391,13 @@ export const articles: Article[] = [
         priceGuide: "価格は販売ページで確認",
         tags: ["ケーブル内蔵", "65W", "90°回転式プラグ"],
         features: [
+          "約135g / 最長約70cm",
           "巻取り式USB-Cケーブル内蔵、USB-Cポート × 1",
           "USB Power Delivery対応、最大65W、GaN採用",
           "90°回転式ACプラグ、AC100V〜240V対応",
         ],
         recommendedFor: ["充電器とUSB-Cケーブルをまとめて持ち歩きたい人", "黒くシンプルな充電器を選びたい人"],
-        cautions: ["USB-Aポートはない", "サイズ・重量や同時使用時の出力は販売ページで確認"],
+        cautions: ["2台同時使用時は内蔵ケーブル45W＋USB-Cポート12W（合計最大57W）", "USB-Aポートはない", "サイズ・重量や同時使用時の出力は販売ページで確認"],
         linkLabel: "詳しく見る",
         image: {
           src: "/images/articles/tamas-pr-apc265c.jpg",
@@ -1540,7 +1541,7 @@ export const articles: Article[] = [
   },
   {
     slug: "usb-c-charger-recommendations-8",
-    sourceLinks: [{ label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
+    sourceLinks: [{ label: "多摩電子工業公式仕様（PR-APC265CK・CW）", url: "https://tamadenco.co.jp/pr-apc265/" }, { label: "UGREEN 55897 | UGREEN Japan", url: "https://www.ugreen.jp/products/ugreen-nexode-65w-charger-with-retractable-usb-c-cable" }, { label: "UGREEN 55897 | Rakuten official store", url: "https://item.rakuten.co.jp/ugreen-gear/55897/" }],
     title: "USB-C充電器おすすめ8選｜20W・65W・100W、1〜4ポート・ケーブル内蔵を比較",
     seoTitle: "USB-C充電器おすすめ8選｜20W・65W・100W、1〜4ポート・ケーブル内蔵を比較 | R13 Picks",
     description:
@@ -1592,7 +1593,7 @@ export const articles: Article[] = [
       rows: [
         ["ELECOM MPA-ACCP20WF", "USB-C 20W / USB-A 12W（合計32W）", "USB-C × 1、USB-A × 1", "1", "あり", "○（PD 3.0）", "—", "—", "—", "2台同時充電・折りたたみ式プラグ・約100g", "スマホ・タブレット中心"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "1", "なし", "○", "○", "GaN II", "—", "1ポート・折りたたみ式プラグ・約98g", "1ポートでシンプルに・ノートPC"],
-        ["tama's PR-APC265C", "最大65W", "巻取り式USB-Cケーブル内蔵、USB-C × 1", "1（＋内蔵USB-Cケーブル）", "なし", "○", "—", "GaN", "○（巻取り式）", "90°回転式ACプラグ・AC100V〜240V", "ケーブル内蔵・持ち運び"],
+        ["tama's PR-APC265C", "単独最大65W／2台同時合計57W", "巻取り式USB-Cケーブル内蔵、USB-C × 1", "1（＋内蔵USB-Cケーブル）", "なし", "○", "○", "GaN", "○（巻取り式）", "90°回転式ACプラグ・AC100V〜240V", "ケーブル内蔵・持ち運び"],
         ["UGREEN 65W GaN充電器", "最大65W（複数ポート使用時は配分）", "USB-C × 2、USB-A × 1", "2", "あり", "○（PD 3.0）", "○", "GaN", "—", "Quick Charge対応・折りたたみ式プラグ", "ノートPCとスマホの併用"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C単ポート利用時）", "USB-C × 2、USB-A × 1", "2", "あり", "○", "○", "Anker GaN II", "—", "PowerIQ 3.0（Gen2）・折りたたみ式プラグ・約130g", "ノートPCとスマホの併用・出張"],
         ["UGREEN Nexode 65W 35530", "合計最大65W（USB-C1 / USB-C2の単ポート時65W）", "USB-C × 3、USB-A × 1", "3", "あり", "○（PD 3.0）", "○", "GaN（GaNInfinity）", "—", "4ポート・折りたたみ式プラグ", "複数機器のまとめ充電・デスク"],
@@ -1738,12 +1739,13 @@ export const articles: Article[] = [
         priceGuide: "価格は販売ページで確認",
         tags: ["65W", "ケーブル内蔵", "GaN"],
         features: [
+          "約135g / 最長約70cm",
           "巻取り式USB-Cケーブル内蔵、USB-Cポート × 1",
           "USB Power Delivery対応、最大65W、GaN採用",
           "90°回転式ACプラグ、AC100V〜240V対応",
         ],
         recommendedFor: ["充電器とUSB-Cケーブルをまとめて持ち歩きたい人", "黒くシンプルな充電器を選びたい人"],
-        cautions: ["USB-Aポートはない", "同時使用時の出力やサイズ・重量は販売ページで確認"],
+        cautions: ["2台同時使用時は内蔵ケーブル45W＋USB-Cポート12W（合計最大57W）", "USB-Aポートはない", "同時使用時の出力やサイズ・重量は販売ページで確認"],
         linkLabel: "詳しく見る",
         image: {
           src: "/images/articles/tamas-pr-apc265c.jpg",
@@ -3168,7 +3170,7 @@ export const articles: Article[] = [
         ["EWINE系 トラックボールマウス", "トラックボールマウス", "PC操作", "2.4GHz / Bluetooth 5.0・3.0", "約135.31 × 98.92 × 45.55mm", "3台接続・5段階DPI・7ボタン・静音設計", "省スペース・複数機器"],
         ["Logicool G203 LIGHTSYNC G203-BK", "有線ゲーミングマウス", "PC操作・ゲーム", "有線（USB）", "62.15 × 38.2 × 116.6mm", "200〜8,000dpi・6ボタン・LIGHTSYNC RGB", "ゲーム・普段使い"],
         ["tama's PR-AP160UC3", "コンセント充電器", "充電", "USB-C 3ポート / USB-A 1ポート", "販売ページで確認", "USB PD 100W・GaN・折りたたみ式プラグ", "デスク周り・複数機器の充電"],
-        ["tama's PR-APC265C", "コンセント充電器", "充電", "巻取り式USB-Cケーブル内蔵 / USB-C 1ポート", "販売ページで確認", "USB PD最大65W・GaN・90°回転式ACプラグ", "持ち運び・出張"],
+        ["tama's PR-APC265C", "コンセント充電器", "充電", "巻取り式USB-Cケーブル内蔵 / USB-C 1ポート", "販売ページで確認", "単独最大65W／2台同時合計57W・GaN・90°回転式ACプラグ・約135g", "持ち運び・出張"],
         ["tama's PR-WC64", "ワイヤレス充電器", "充電", "Qi2ワイヤレス充電 / USB-C直結ケーブル（約1.5m）", "販売ページで確認", "最大15W・マグネット式・折りたたみスタンド", "デスク周り・スマホ充電"],
         ["RORRY CharmGo T1", "モバイルバッテリー", "充電", "USB-Cケーブル（入出力）", "販売ページで確認", "10000mAh・最大30W・キーホルダー付き", "持ち運び・外出先"],
       ],
@@ -3340,12 +3342,13 @@ export const articles: Article[] = [
         priceGuide: "掲載時点で1万円以下で販売を確認（最新価格は販売ページで確認）",
         tags: ["USB充電器", "65W", "ケーブル内蔵"],
         features: [
+          "約135g / 最長約70cm",
           "巻取り式USB-Cケーブル内蔵、USB-Cポート1ポート",
           "USB Power Delivery対応、最大65W",
           "GaN（窒化ガリウム）採用、90°回転式ACプラグ、AC100V〜240V対応",
         ],
         recommendedFor: ["充電器とUSB-Cケーブルを別々に持ち歩く構成を減らしたい人", "出張や外出先でノートPCなどを充電したい人"],
-        cautions: ["海外で使う場合は、国や地域によって変換プラグが必要なことがある"],
+        cautions: ["2台同時使用時は内蔵ケーブル45W＋USB-Cポート12W（合計最大57W）", "海外で使う場合は、国や地域によって変換プラグが必要なことがある"],
         linkLabel: "詳しく見る",
         image: {
           src: "/images/articles/tamas-pr-apc265c.jpg",
@@ -3503,6 +3506,7 @@ export const articles: Article[] = [
     hideAffiliateCta: true,
     layout: "roundup",
     relatedSlugs: ["mouse-recommendations-10", "silent-mouse-recommendations-5"],
+    sourceLinks: [{ label: "多摩電子工業公式仕様（PR-APC265CK・CW）", url: "https://tamadenco.co.jp/pr-apc265/" }],
   },
   {
     slug: "black-watch-recommendations-6",
@@ -13141,7 +13145,7 @@ export const articles: Article[] = [
     },
     excerpt: "巻取り式USB-Cケーブルを内蔵した、黒の65W充電器。",
     intro:
-      "多摩電子工業の tama's PR-APC265C は、巻取り式USB-Cケーブルを内蔵したUSB Power Delivery対応の充電器です。最大65W、GaN（窒化ガリウム）採用、USB-Cポート、90°回転式ACプラグを備えています。メーカーではノートPC、スマートフォン、タブレット、ゲーム機などの充電用途として案内しています。黒基調のシンプルな見た目で、充電器とUSB-Cケーブルを別々に持ち歩く構成を減らせる製品です。最新情報は販売ページで確認してください。",
+      "多摩電子工業の tama's PR-APC265C は、巻取り式USB-Cケーブルを内蔵したUSB Power Delivery対応の充電器です。最大65W、GaN（窒化ガリウム）採用、USB-Cポート、90°回転式ACプラグを備えています。メーカーではノートPC、スマートフォン、タブレット、ゲーム機などの充電用途として案内しています。黒基調のシンプルな見た目で、充電器とUSB-Cケーブルを別々に持ち歩く構成を減らせる製品です。最新情報は販売ページで確認してください。メーカー公表値は約135g、最長約70cmの内蔵ケーブルです。単独使用時はケーブル・ポートともに最大65W、2台同時使用時は内蔵ケーブル45W＋USB-Cポート12W（合計最大57W）となります。",
     pointsTitle: "PR-APC265Cの特徴",
     points: [
       "USB Power Delivery対応、最大65W",
@@ -13183,6 +13187,7 @@ export const articles: Article[] = [
     note: "最新情報は販売ページで確認してください。",
     ctaLabel: "商品を見る",
     featured: true,
+    sourceLinks: [{ label: "多摩電子工業公式仕様（PR-APC265CK・CW）", url: "https://tamadenco.co.jp/pr-apc265/" }],
   },
   {
     slug: "gtplayer-ch488",
