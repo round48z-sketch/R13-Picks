@@ -9107,7 +9107,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     productType: "钱包",
     excerpt: "厚度约 7mm、容易以黑色统一的薄型钱包。",
     intro:
-      "LIFE POCKET Slim Wallet 是一款厚度约 7mm 的薄型钱包。尺寸约 H9.3 × W10.8 × D0.7cm，重量约 57g，外观容易搭配黑色系的小物。材质为 Saffiano 皮革（牛皮），并具备 YKK 拉链与支持 MAMORIO CARD。由于价格与库存可能变动，最新的价格与库存状况请确认商品页面。",
+      "库存确认（2026年12月23日）：官方商城的黑色钱包单品为6,050日元，有货；钱包与 MAMORIO CARD 套装已售罄。兼容不代表随附防丢标签。购买前请重新确认价格、库存及套装内容。 LIFE POCKET Slim Wallet 是一款厚度约 7mm 的薄型钱包。尺寸约 H9.3 × W10.8 × D0.7cm，重量约 57g，外观容易搭配黑色系的小物。材质为 Saffiano 皮革（牛皮），并具备 YKK 拉链与支持 MAMORIO CARD。由于价格与库存可能变动，最新的价格与库存状况请确认商品页面。",
     points: [
       "厚度约 7mm 的薄型设计",
       "尺寸约 H9.3 × W10.8 × D0.7cm",
