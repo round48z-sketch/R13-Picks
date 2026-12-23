@@ -9351,11 +9351,11 @@ export const articles: Article[] = [
         tagline: "黒基調のメッシュで、デスク空間に合わせやすいワークチェア。",
         shortLabel: "COFO チェア",
         priceGuide: "オフィスチェア",
-        tags: ["オフィスチェア", "プロメッシュ", "ヘッドレスト"],
+        tags: ["オフィスチェア", "メッシュ", "ヘッドレスト"],
         features: [
-          "ボディ・脚カラーにブラックあり。背・座はプロメッシュ（販売ページ案内）",
+          "ボディ・脚カラーにブラックあり。背・座はメッシュ",
           "ヘッドレスト付き、可動肘付き、ハンガー付き",
-          "重量は20kg。キャスターはPU（ポリウレタン）",
+          "キャスターはPU。重量・座面高は販売店とメーカーの掲載仕様が異なるため、購入前に確認",
         ],
         recommendedFor: [
           "黒基調のデスク環境にメッシュ系チェアを合わせたい人",
@@ -9461,6 +9461,7 @@ export const articles: Article[] = [
     featured: true,
     hideAffiliateCta: true,
     layout: "roundup",
+    sourceLinks: [{ label: "COFO Chair Lite | COFO", url: "https://cofo.jp/collections/chair/products/cofo-chair-lite" }, { label: "COFO Chair Lite | Kagg.jp", url: "https://www.kagg.jp/office-chairs/cofo/370000/1378398/" }],
   },
   {
     slug: "beauty-appliances-5-picks",
@@ -12173,7 +12174,7 @@ export const articles: Article[] = [
       "ヘッドレスト付き、可動肘付き（販売ページ案内）",
       "ハンガー付き（販売ページ案内）",
       "キャスターはPU（ポリウレタン）（販売ページ案内）",
-      "重量は20kg（販売ページ案内）",
+      "重量・座面高は掲載元によって異なる（下記参照）",
     ],
     sections: [
       {
@@ -12182,7 +12183,7 @@ export const articles: Article[] = [
       },
       {
         title: "作業用チェアとして確認できるポイント",
-        body: "ヘッドレスト付き、可動肘付きの構成が販売ページで案内されており、デスク作業向けのオフィスチェアとして検討しやすいモデルです。背と座にプロメッシュを採用している点も確認できます。サイズは幅660mm、奥行680mm、高さ1150〜1260mm、座高480〜560mmなどと案内されています。詳細仕様は販売ページで確認してください。",
+        body: "ヘッドレスト付き、可動肘付きの構成が販売ページで案内されており、デスク作業向けのオフィスチェアとして検討しやすいモデルです。背と座にプロメッシュを採用している点も確認できます。2026年12月23日確認時、リンク先のKagg.jpは重量20kg・座面高48〜56cmと記載しています。一方、COFO公式の現行Liteは20.5kg・座面高45〜53cmで、3Dアームレスト、座面前後調整、ランバーサポート付きと案内しています。掲載仕様が一致しておらず、販売店から届く製品と現行公式モデルが同じ仕様かは確認できません。購入前に販売店へ型番・座面高・調整機能を確認してください。",
       },
     ],
     recommendedTitle: "取り入れたい人のイメージ",
@@ -12198,6 +12199,7 @@ export const articles: Article[] = [
     note: "最新の価格・在庫は販売ページで確認してください。チェアとデスクの組み合わせを見たい場合は、「デスク環境を整えるおすすめ5選」も参考にしてください。",
     ctaLabel: "商品を見る",
     featured: true,
+    sourceLinks: [{ label: "COFO Chair Lite | COFO", url: "https://cofo.jp/collections/chair/products/cofo-chair-lite" }, { label: "COFO Chair Lite | Kagg.jp", url: "https://www.kagg.jp/office-chairs/cofo/370000/1378398/" }],
   },
   {
     slug: "okamura-sylphy-c685xr-fmp1",
