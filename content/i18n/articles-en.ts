@@ -5767,11 +5767,11 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         tagline: "A black-based mesh work chair that fits desk spaces.",
         shortLabel: "COFO chair",
         priceGuide: "Office chair",
-        tags: ["Office chair", "Promesh", "Headrest"],
+        tags: ["Office chair", "Mesh", "Headrest"],
         features: [
-          "Black body and leg colors available; back and seat listed as promesh",
+          "Black body and leg colors available; mesh back and seat",
           "Headrest, adjustable arms, and hanger included",
-          "Weight listed as 20kg; casters are PU (polyurethane)",
+          "PU casters; weight and seat height differ between the retailer and manufacturer listings, so verify before buying",
         ],
         recommendedFor: [
           "Anyone pairing a mesh chair with a black-based desk setup",
@@ -7530,7 +7530,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       "Headrest included, adjustable arms included (per product page)",
       "Hanger included (per product page)",
       "Casters: PU (polyurethane) (per product page)",
-      "Weight: 20 kg (per product page)",
+      "Weight and seat height differ across listings (see below)",
     ],
     sections: [
       {
@@ -7539,7 +7539,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       },
       {
         title: "Points you can confirm as a task chair",
-        body: "The product page lists a headrest and adjustable arms, making it easy to consider as a desk-oriented office chair. You can also confirm promesh on both the back and seat. Listed sizes include width 660 mm, depth 680 mm, height 1150–1260 mm, and seat height 480–560 mm. Check the product page for full specifications.",
+        body: "The product page lists a headrest and adjustable arms, making it easy to consider as a desk-oriented office chair. You can also confirm promesh on both the back and seat. Checked on December 23, 2026: the linked Kagg.jp listing states 20 kg and a 48–56 cm seat height. COFO’s current Lite listing instead specifies 20.5 kg and 45–53 cm, with 3D armrests, seat-depth adjustment and lumbar support. The listings disagree; we could not confirm that the retailer ships the same specification. Confirm the model code, seat height and adjustment features with the retailer before ordering.",
       },
     ],
     recommendedTitle: "Who may want to bring it in",

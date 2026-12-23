@@ -6303,11 +6303,11 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         tagline: "黑色基调网布、容易搭配桌面空间的工作椅。",
         shortLabel: "COFO 椅",
         priceGuide: "办公椅",
-        tags: ["办公椅", "ProMesh", "头枕"],
+        tags: ["办公椅", "网布", "头枕"],
         features: [
-          "机身与椅脚有黑色可选；靠背与座面为 ProMesh（销售页面说明）",
+          "机身与椅脚可选黑色；靠背与座面为网布",
           "附头枕、可调扶手、衣架",
-          "重量 20kg；脚轮为 PU（聚氨酯）",
+          "PU脚轮；销售商与厂商公布的重量和座高不一致，购买前请确认",
         ],
         recommendedFor: [
           "想在黑色基调桌面搭配网布椅的人",
@@ -8057,7 +8057,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       "附头枕、附可调扶手（销售页面说明）",
       "附衣架（销售页面说明）",
       "脚轮为 PU（聚氨酯）（销售页面说明）",
-      "重量为 20kg（销售页面说明）",
+      "不同来源的重量和座高标注不一致（见下文）",
     ],
     sections: [
       {
@@ -8066,7 +8066,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       },
       {
         title: "作为作业用椅可确认的要点",
-        body: "销售页面说明附头枕与可调扶手，容易作为桌面作业向的办公椅来考虑。也可确认靠背与座面采用 ProMesh。尺寸说明包括宽 660mm、深 680mm、高 1150〜1260mm、座高 480〜560mm 等。详细规格请在销售页面确认。",
+        body: "销售页面说明附头枕与可调扶手，容易作为桌面作业向的办公椅来考虑。也可确认靠背与座面采用 ProMesh。截至2026年12月23日，所链接的Kagg.jp销售页面标明重量20kg、座高48–56cm；COFO官网的现款Lite则标明20.5kg、座高45–53cm，并配3D扶手、座深调节和腰托。两处规格不一致，尚未确认销售商实际发货的产品与现款官网型号规格相同。购买前请向销售商确认型号、座高和调节功能。",
       },
     ],
     recommendedTitle: "适合想引入的人",
