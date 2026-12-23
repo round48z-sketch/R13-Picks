@@ -162,7 +162,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
         ) : null}
 
         {article.slug === "sony-ult-wear" && <section><h2>{sonyNotice[0]}</h2><p>{sonyNotice[1]}</p><p><a href="https://www.sony.jp/headphone/info/20250123.html" target="_blank" rel="noopener noreferrer">{sonyNotice[2]}</a></p></section>}
-        {["ugreen-55897-65w-retractable-charger", "cofo-chair-lite"].includes(article.slug) && article.sourceLinks?.length ? <section><h2>{{ja:"確認した公式仕様・販売ページ",en:"Official specifications and seller",ko:"공식 사양 및 판매 페이지",zh:"官方规格及销售页面"}[locale]}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></section> : null}
+        {["ugreen-55897-65w-retractable-charger", "cofo-chair-lite", "tamas-pr-apc265c"].includes(article.slug) && article.sourceLinks?.length ? <section><h2>{{ja:"確認した公式仕様・販売ページ",en:"Official specifications and seller",ko:"공식 사양 및 판매 페이지",zh:"官方规格及销售页面"}[locale]}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></section> : null}
         {article.note ? <p>{article.note}</p> : null}
 
         {!article.hideAffiliateCta ? (
