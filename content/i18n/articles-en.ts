@@ -524,7 +524,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         "Best for",
       ],
       rows: [
-        ["UGREEN 55897", "65W (single-port use)", "Retractable USB-C cable × 1, USB-C × 1, USB-A × 1", "GaN (GaN Infinity)", "○ (approx. 0.69m, 8-step adjustment)", "—", "Approx. 53 × 50.4 × 50.9mm", "Approx. 200g", "Built-in cable plus USB-C and USB-A ports", "Trips where you want fewer cables"],
+        ["UGREEN 55897", "USB-C port up to 65W / built-in cable up to 60W", "Retractable USB-C cable × 1, USB-C × 1, USB-A × 1", "GaN (GaN Infinity)", "○ (approx. 0.69m, 8-step adjustment)", "—", "Check dimensions with seller", "Approx. 290g", "Built-in cable plus USB-C and USB-A ports", "Trips where you want fewer cables"],
         ["tama's PR-APC265C", "Up to 65W", "Built-in retractable USB-C cable, USB-C × 1", "GaN", "○ (retractable)", "90° rotating", "—", "—", "AC100V–240V", "Trips where you want fewer cables"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "Foldable (90° swing)", "Approx. 45.2 × 38.1 × 43.8mm", "Approx. 98g", "Simple single port; usable region: Japan", "Domestic trips, single-port laptop charging"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W (single USB-C port use)", "USB-C × 2, USB-A × 1", "Anker GaN II", "—", "Foldable", "Approx. 38 × 29 × 66mm (excluding plug)", "Approx. 130g", "3 ports, input 100–240V", "Trips combining a laptop and phone in one charger"],
@@ -541,7 +541,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       },
       {
         title: "If you want fewer cables",
-        body: "To reduce the number of separate cables you carry, chargers with a built-in retractable USB-C cable are candidates. The UGREEN 55897 has an approx. 0.69m built-in cable plus one USB-C and one USB-A port, and tama's PR-APC265C has a built-in cable plus one USB-C port. At approx. 200g, the UGREEN 55897 is on the heavier side among these 7 models.",
+        body: "To reduce the number of separate cables you carry, chargers with a built-in retractable USB-C cable are candidates. The UGREEN 55897 has an approx. 0.69m built-in cable plus one USB-C and one USB-A port, and tama's PR-APC265C has a built-in cable plus one USB-C port. At around 290g, the UGREEN 55897 is heavier than the models with confirmed weights in this guide.",
         productSlugs: ["ugreen-55897-65w-retractable-charger", "tamas-pr-apc265c"],
       },
       {
@@ -594,7 +594,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       },
       {
         title: "Size and weight",
-        body: "Weights confirmed in the product articles are approx. 98g for the ELECOM EC-AC8565WH, approx. 100g for the ELECOM MPA-ACCP20WF, approx. 130g for the Anker A2667, and approx. 200g for the UGREEN 55897. Check the sales page for the size and weight of tama's PR-APC265C, the UGREEN 65W GaN Charger, and the UGREEN Nexode 65W 35530. When looking for a compact USB-C charger, comparing your total luggage, including the cables you carry, alongside the size figures makes choosing easier.",
+        body: "Weights confirmed in the product articles are approx. 98g for the ELECOM EC-AC8565WH, approx. 100g for the ELECOM MPA-ACCP20WF, approx. 130g for the Anker A2667, and approx. 290g for the UGREEN 55897. Check the sales page for the size and weight of tama's PR-APC265C, the UGREEN 65W GaN Charger, and the UGREEN Nexode 65W 35530. When looking for a compact USB-C charger, comparing your total luggage, including the cables you carry, alongside the size figures makes choosing easier.",
       },
       {
         title: "Setups that make it easier to carry less",
@@ -619,11 +619,11 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         tags: ["Built-in cable", "65W", "With USB-A"],
         features: [
           "Retractable USB-C cable (approx. 0.69m, 8-step adjustment) × 1, USB-C × 1, USB-A × 1",
-          "Max output 65W in single-port use, supports PD 3.0 / 2.0, PPS, and more",
-          "Approx. 53 × 50.4 × 50.9mm, approx. 200g",
+          "USB-C port up to 65W / built-in cable up to 60W when used alone; supports PD 3.0 / 2.0 and PPS",
+          "Check dimensions with seller; approx. 290g",
         ],
         recommendedFor: ["People who want to carry fewer cables", "People who want USB-A in addition to the built-in cable"],
-        cautions: ["Output is automatically shared when multiple devices are connected", "On the heavier side among these 7 models"],
+        cautions: ["Output is automatically shared when multiple devices are connected", "Around 290g; confirm dimensions with the seller"],
         linkLabel: "Read more",
       },
       {
@@ -770,7 +770,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         ["UGREEN 65W GaN Charger", "Up to 65W (shared when using multiple ports)", "USB-C × 2, USB-A × 1", "2", "Yes", "○ (PD 3.0)", "○", "GaN", "—", "Quick Charge support, foldable plug", "Laptop plus phone"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W (single USB-C port use)", "USB-C × 2, USB-A × 1", "2", "Yes", "○", "○", "Anker GaN II", "—", "PowerIQ 3.0 (Gen2), foldable plug, approx. 130g", "Laptop plus phone, business trips"],
         ["UGREEN Nexode 65W 35530", "Up to 65W total (65W on USB-C1 / USB-C2 single-port use)", "USB-C × 3, USB-A × 1", "3", "Yes", "○ (PD 3.0)", "○", "GaN (GaNInfinity)", "—", "4 ports, foldable plug", "Charging many devices, desk"],
-        ["UGREEN 55897", "65W (single-port use)", "Retractable USB-C cable × 1, USB-C × 1, USB-A × 1", "1 (+ built-in USB-C cable)", "Yes", "○ (PD 3.0 / 2.0)", "○", "GaN (GaN Infinity)", "○ (approx. 0.69m)", "8-step length adjustment, approx. 200g", "Built-in cable, business trips and travel"],
+        ["UGREEN 55897", "USB-C port up to 65W / built-in cable up to 60W", "Retractable USB-C cable × 1, USB-C × 1, USB-A × 1", "1 (+ built-in USB-C cable)", "Yes", "○ (PD 3.0 / 2.0)", "○", "GaN (GaN Infinity)", "○ (approx. 0.69m)", "8-step length adjustment, approx. 290g", "Built-in cable, business trips and travel"],
         ["tama's PR-AP160UC3", "100W (USB PD)", "USB-C × 3, USB-A × 1", "3", "Yes", "○", "○", "GaN", "—", "Foldable plug, AC100V–240V", "Charging many devices, desk"],
       ],
     },
@@ -844,7 +844,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       },
       {
         title: "Size and weight",
-        body: "Weights confirmed in the product articles are approx. 98g for the ELECOM EC-AC8565WH, approx. 100g for the ELECOM MPA-ACCP20WF, approx. 130g for the Anker A2667, and approx. 200g for the UGREEN 55897 with its built-in cable. Check the sales page for the size and weight of the other models. How much this matters depends on whether you carry it in a bag or leave it on your desk.",
+        body: "Weights confirmed in the product articles are approx. 98g for the ELECOM EC-AC8565WH, approx. 100g for the ELECOM MPA-ACCP20WF, approx. 130g for the Anker A2667, and approx. 290g for the UGREEN 55897 with its built-in cable. Check the sales page for the size and weight of the other models. How much this matters depends on whether you carry it in a bag or leave it on your desk.",
       },
       {
         title: "Phones, tablets, laptops, travel, business trips, and desks",
@@ -965,11 +965,11 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         tags: ["65W", "Built-in cable", "With USB-A"],
         features: [
           "Retractable USB-C cable (approx. 0.69m, 8-step adjustment) × 1, USB-C × 1, USB-A × 1",
-          "Up to 65W in single-port use; supports PD 3.0 / 2.0, PPS, and more",
-          "Approx. 53 × 50.4 × 50.9mm, approx. 200g",
+          "USB-C port up to 65W / built-in cable up to 60W when used alone; supports PD 3.0 / 2.0 and PPS",
+          "Check dimensions with seller; approx. 290g",
         ],
         recommendedFor: ["People who want to carry fewer cables", "People who want USB-A in addition to a built-in cable"],
-        cautions: ["Output is automatically shared when multiple devices are connected", "On the heavier side among these 8 models"],
+        cautions: ["Output is automatically shared when multiple devices are connected", "Around 290g; confirm dimensions with the seller"],
         linkLabel: "Read more",
       },
       {
@@ -1033,7 +1033,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         ["UGREEN 65W GaN Charger", "Up to 65W (shared when using multiple ports)", "USB-C × 2, USB-A × 1", "GaN", "○ (PD 3.0)", "○", "—", "—", "Quick Charge support, foldable plug", "Laptop plus phone"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W (single USB-C port use)", "USB-C × 2, USB-A × 1", "Anker GaN II", "○", "○", "—", "Approx. 38 × 29 × 66mm (excl. plug) / approx. 130g", "PowerIQ 3.0 (Gen2), foldable plug", "Laptop plus phone, business trips"],
         ["UGREEN Nexode 65W 35530", "Up to 65W total (65W on USB-C1 / USB-C2 single-port use)", "USB-C × 3, USB-A × 1", "GaN (GaNInfinity)", "○ (PD 3.0)", "○", "—", "—", "4 ports, foldable plug", "Charging many devices, permanent desk setup"],
-        ["UGREEN 55897", "65W (single-port use)", "Retractable USB-C cable × 1, USB-C × 1, USB-A × 1", "GaN (GaN Infinity)", "○ (PD 3.0 / 2.0)", "○", "○ (approx. 0.69m, 8-step adjustment)", "Approx. 53 × 50.4 × 50.9mm / approx. 200g", "Built-in retractable USB-C cable", "Business trips and travel with fewer cables"],
+        ["UGREEN 55897", "USB-C port up to 65W / built-in cable up to 60W", "Retractable USB-C cable × 1, USB-C × 1, USB-A × 1", "GaN (GaN Infinity)", "○ (PD 3.0 / 2.0)", "○", "○ (approx. 0.69m, 8-step adjustment)", "Check dimensions with seller / approx. 290g", "Built-in retractable USB-C cable", "Business trips and travel with fewer cables"],
       ],
     },
     useCaseGroups: [
@@ -1054,7 +1054,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       },
       {
         title: "If you don't want to carry a cable",
-        body: "The UGREEN 55897 has an approx. 0.69m retractable USB-C cable built into the body, plus one USB-C port and one USB-A port. Maximum output is 65W in single-port use, and output is automatically shared when multiple devices are connected. It suits people who want to carry fewer cables, but at approx. 53 × 50.4 × 50.9mm and approx. 200g, it is the larger and heavier of these 5 models.",
+        body: "The UGREEN 55897 has an approx. 0.69m retractable USB-C cable built into the body, plus one USB-C port and one USB-A port. Used alone, the USB-C port supplies up to 65W and the built-in cable up to 60W. Power is shared when multiple devices are connected. It helps reduce separate cables, but weighs around 290g. The manufacturer and retailer list different dimensions; confirm them with the seller before buying.",
         productSlugs: ["ugreen-55897-65w-retractable-charger"],
       },
       {
@@ -1102,7 +1102,7 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
       },
       {
         title: "Foldable plug and size / weight",
-        body: "If you carry it, check whether the plug folds and the size and weight. The ELECOM EC-AC8565WH (approx. 98g), Anker A2667 (approx. 130g), UGREEN 65W GaN Charger, and UGREEN Nexode 65W 35530 are listed with foldable plugs. The UGREEN 55897 is approx. 200g because of its built-in cable. When looking for a compact 65W charger, compare the size figures too.",
+        body: "If you carry it, check whether the plug folds and the size and weight. The ELECOM EC-AC8565WH (approx. 98g), Anker A2667 (approx. 130g), UGREEN 65W GaN Charger, and UGREEN Nexode 65W 35530 are listed with foldable plugs. Both the Japanese manufacturer page and the official Rakuten store list the UGREEN 55897 at around 290g. When looking for a compact 65W charger, compare the size figures too.",
       },
       {
         title: "Laptop, phone, and tablet use",
@@ -1195,11 +1195,11 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
         tags: ["Built-in cable", "GaN", "PPS"],
         features: [
           "Retractable USB-C cable (approx. 0.69m, 8-step adjustment) × 1, USB-C × 1, USB-A × 1",
-          "Up to 65W in single-port use; supports PD 3.0 / 2.0, PPS, and more",
-          "Approx. 53 × 50.4 × 50.9mm, approx. 200g",
+          "USB-C port up to 65W / built-in cable up to 60W when used alone; supports PD 3.0 / 2.0 and PPS",
+          "Check dimensions with seller; approx. 290g",
         ],
         recommendedFor: ["People who want to carry fewer cables", "People who want one charger for travel and business trips"],
-        cautions: ["Output is automatically shared when multiple devices are connected", "The larger and heavier of these 5 models"],
+        cautions: ["Output is automatically shared when multiple devices are connected", "Around 290g; confirm dimensions with the seller"],
         linkLabel: "Read more",
       },
     ],
@@ -1241,18 +1241,18 @@ export const articleTranslationsEn: Record<string, ArticleTranslation> = {
   "ugreen-55897-65w-retractable-charger": {
     title: "UGREEN 55897｜A 65W GaN charger with a built-in retractable USB-C cable",
     seoTitle: "UGREEN 55897｜65W GaN charger with built-in retractable USB-C cable (plus USB-C and USB-A) | R13 Picks",
-    description: "An R13 Picks look at the UGREEN 65W charger \"UGREEN 55897\". A charger with a built-in retractable USB-C cable of about 0.69m, plus a USB-C port and a USB-A port. Up to 65W from a single port, PD 3.0 / PPS support, and GaN. Based on the sales page, we outline how output works when multiple devices are connected.",
+    description: "An R13 Picks look at the UGREEN 65W charger \"UGREEN 55897\". A charger with a built-in retractable USB-C cable of about 0.69m, plus a USB-C port and a USB-A port. USB-C port up to 65W / built-in cable up to 60W when used alone, PD 3.0 / PPS support, and GaN. Based on the sales page, we outline how output works when multiple devices are connected.",
     productType: "USB fast charger",
     excerpt: "A 65W GaN charger with a built-in retractable USB-C cable of about 0.69m, plus USB-C and USB-A ports.",
-    intro: "The UGREEN 55897 is a 65W GaN charger with a retractable USB-C cable built into the body. According to the sales page specs, the built-in cable is about 0.69m long and adjustable in 8 steps, and in addition to the built-in cable it has one USB-C port and one USB-A port. Maximum output from a single port is 65W, and it supports standards such as PD 3.0 and PPS. Because it makes it easier to carry fewer separate cables, it is a model worth considering as a travel charger or business-trip gadget. However, 65W is the single-port maximum; when multiple devices are connected at once, output is shared. Actual charging speed varies depending on the connected devices, cables, supported standards, and simultaneous connections. Check the sales page for the latest pricing, stock, and compatibility.",
-    points: ["Up to 65W from a single port","Retractable USB-C cable × 1, USB-C port × 1, USB-A port × 1","Built-in cable length about 0.69m, adjustable in 8 steps","Supports protocols including PD 3.0 / 2.0, QC 4.0 / 3.0, and PPS","Uses GaN (GaNInfinity)","Size about 53 × 50.4 × 50.9mm, weight about 200g","PSE compliant (the PSE mark is listed on the sales page)","24-month seller warranty (check the sales page for the latest terms)"],
-    design: "The retractable USB-C cable is housed in the top of the body, with a USB-C port and a USB-A port on the side. You pull the cable out to use it and retract it into the body when not in use. The sales page lists the size as about 53 × 50.4 × 50.9mm and the weight as about 200g. Because the cable is integrated with the body, it makes it easier to avoid managing a charger and cable separately in your bag.",
+    intro: "The UGREEN 55897 is a 65W GaN charger with a retractable USB-C cable built into the body. According to the sales page specs, the built-in cable is about 0.69m long and adjustable in 8 steps, and in addition to the built-in cable it has one USB-C port and one USB-A port. Used alone, the USB-C port supplies up to 65W and the built-in cable up to 60W, and it supports standards such as PD 3.0 and PPS. Because it makes it easier to carry fewer separate cables, it is a model worth considering as a travel charger or business-trip gadget. However, these are the maximum outputs when used individually; when multiple devices are connected at once, output is shared. Actual charging speed varies depending on the connected devices, cables, supported standards, and simultaneous connections. Check the sales page for the latest pricing, stock, and compatibility.",
+    points: ["USB-C port up to 65W / built-in cable up to 60W when used alone","Retractable USB-C cable × 1, USB-C port × 1, USB-A port × 1","Built-in cable length about 0.69m, adjustable in 8 steps","Supports protocols including PD 3.0 / 2.0, QC 4.0 / 3.0, and PPS","Uses GaN (GaNInfinity)","Weight around 290g; check dimensions with the seller","PSE compliant (the PSE mark is listed on the sales page)","24-month seller warranty (check the sales page for the latest terms)"],
+    design: "The retractable USB-C cable is housed in the top of the body, with a USB-C port and a USB-A port on the side. You pull the cable out to use it and retract it into the body when not in use. The Japanese manufacturer page and official Rakuten store both list a weight of around 290g. Their dimensions differ (59.4 × 53 × 50.4mm and 53 × 50.4 × 50.9mm respectively), so confirm dimensions with the seller before buying. Because the cable is integrated with the body, it makes it easier to avoid managing a charger and cable separately in your bag.",
     sections: [
       { title: "Retractable USB-C cable specs", body: "The built-in USB-C cable extends up to about 0.69m, and the sales page states that its length can be adjusted in 8 steps. You can change the length to suit where you use it—from an outlet to your hand at a desk, or to a bedside while traveling. The built-in cable has a USB-C connector, so it is for USB-C devices. To charge devices with other connectors such as Lightning, connect a compatible cable to the USB-C port or USB-A port." },
-      { title: "Single-port 65W vs. output with multiple connections", body: "According to the sales page specs, single-port output is up to 65W. When 2 or 3 ports are used at once, output is distributed automatically, so not all 3 devices can be charged at 65W simultaneously. Output for each combination is listed in the power distribution table on the sales page, so if you plan to charge a laptop and a phone at the same time, check the sales page before buying. The sales page Q&A also notes that when the C2 port and A port are used at the same time, the C2 port's output becomes 8.5W and no longer supports fast charging. It also notes that plugging in or unplugging a device redistributes output, and charging may briefly stop before resuming." },
+      { title: "65W USB-C port, 60W built-in cable and shared output", body: "According to the Japanese manufacturer specifications, the USB-C port supplies up to 65W and the built-in cable up to 60W when used alone. When 2 or 3 ports are used at once, output is distributed automatically, so not all 3 devices can be charged at 65W simultaneously. Output for each combination is listed in the power distribution table on the sales page, so if you plan to charge a laptop and a phone at the same time, check the sales page before buying. The sales page Q&A also notes that when the C2 port and A port are used at the same time, the C2 port's output becomes 8.5W and no longer supports fast charging. It also notes that plugging in or unplugging a device redistributes output, and charging may briefly stop before resuming." },
       { title: "Supported standards and GaN", body: "Supported protocols listed include PD 3.0 / 2.0, QC 4.0 / 3.0, PPS, AFC, FCP, SCP, APPLE 5V2.4A, and BC1.2. The chip is described as GaNInfinity. The sales page lists MacBook Pro / MacBook Air, iPhone, Galaxy, iPad, and others as example devices, but it will not necessarily charge a laptop such as a MacBook at full speed; whether fast charging works depends on the device's supported standards, the cable, and simultaneous connections." },
       { title: "Choosing by use: built-in cable, port count, or phone-focused", body: "If portability matters and you want to carry fewer separate cables, a built-in-cable type like this retractable charger is an option. If port count matters and you want to connect up to 4 devices, there is the 4-port UGREEN Nexode 65W 35530 featured on R13 Picks. To compare standard 65W 3-port setups as a laptop charger, the UGREEN 65W GaN charger and the Anker PowerPort III 3-Port 65W Pod may also help. If you do not charge a laptop and mainly charge phones, a 20W-class charger such as the ELECOM MPA-ACCP20WF is another choice. The point is not which is better, but choosing according to the devices you want to charge and how you carry them." },
-      { title: "Points to check before buying", body: "If you want to charge a laptop at close to 65W, do so without using the other ports at the same time, and confirm the power your device supports. Cables for the USB-C port and USB-A port need to be prepared separately. If you are looking for a cable with selectable connector types and lengths, the article on Case by Case's fast charging cable may help. Check the sales page for warranty details and the latest pricing, stock, and compatibility." },
+      { title: "Points to check before buying", body: "If you want to charge a laptop at close to 65W, use the separate USB-C port alone, not the built-in cable, and confirm the power ratings of your device and separate cable. Cables for the USB-C port and USB-A port need to be prepared separately. If you are looking for a cable with selectable connector types and lengths, the article on Case by Case's fast charging cable may help. Check the sales page for warranty details and the latest pricing, stock, and compatibility." },
     ],
     recommendedFor: ["Anyone who wants a charger with a built-in USB-C cable to carry fewer cables","Anyone who wants one charger for multiple devices as a travel charger or business-trip gadget","Anyone looking for a 65W-class charger that can also serve as a MacBook charger","Anyone who wants to tidy up cables around their desk with a work gadget","Anyone who wants to charge both USB-C and USB-A devices"],
     scenes: ["Business trips and travel","Desk work at home or in the office","Bedside at hotels or lodgings","Laptop work at cafés or coworking spaces"],

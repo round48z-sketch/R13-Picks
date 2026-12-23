@@ -524,7 +524,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         "推荐用途",
       ],
       rows: [
-        ["UGREEN 55897", "65W（单接口使用时）", "伸缩式USB-C线缆 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（约0.69m·8档调节）", "—", "约53 × 50.4 × 50.9mm", "约200g", "内置线缆 + USB-C·USB-A接口", "想减少线缆的出差·旅行"],
+        ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式USB-C线缆 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（约0.69m·8档调节）", "—", "约53 × 50.4 × 50.9mm", "约290g", "内置线缆 + USB-C·USB-A接口", "想减少线缆的出差·旅行"],
         ["tama's PR-APC265C", "最大65W", "内置伸缩式USB-C线缆、USB-C × 1", "GaN", "○（伸缩式）", "90°旋转式", "—", "—", "支持AC100V〜240V", "想减少线缆的出差·旅行"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "折叠式（90度摆动）", "约45.2 × 38.1 × 43.8mm", "约98g", "单接口的简洁配置·可使用地区为日本", "日本国内出差·单接口为笔记本充电"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C单接口使用时）", "USB-C × 2、USB-A × 1", "Anker GaN II", "—", "折叠式", "约38 × 29 × 66mm（不含插头部分）", "约130g", "3接口·输入100-240V", "用1台充电器兼顾笔记本和手机的出差"],
@@ -541,7 +541,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       },
       {
         title: "想减少线缆的人",
-        body: "如果想减少另外携带的线缆数量，内置伸缩式USB-C线缆的内置线缆充电器是候选。UGREEN 55897在约0.69m的内置线缆之外还配有USB-C和USB-A各1个，tama's PR-APC265C在内置线缆之外配有1个USB-C。UGREEN 55897约200g，在这7款中偏重。",
+        body: "如果想减少另外携带的线缆数量，内置伸缩式USB-C线缆的内置线缆充电器是候选。UGREEN 55897在约0.69m的内置线缆之外还配有USB-C和USB-A各1个，tama's PR-APC265C在内置线缆之外配有1个USB-C。UGREEN 55897约290g，在已确认重量的几款产品中偏重。",
         productSlugs: ["ugreen-55897-65w-retractable-charger", "tamas-pr-apc265c"],
       },
       {
@@ -594,7 +594,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       },
       {
         title: "尺寸·重量",
-        body: "单品文章中可确认的重量为：ELECOM EC-AC8565WH约98g、ELECOM MPA-ACCP20WF约100g、Anker A2667约130g、UGREEN 55897约200g。tama's PR-APC265C、UGREEN 65W GaN充电器和UGREEN Nexode 65W 35530的尺寸·重量请在销售页面确认。寻找小型USB-C充电器时，除了尺寸数值，再结合包括随身线缆在内的整体行李来比较，会更容易选择。",
+        body: "单品文章中可确认的重量为：ELECOM EC-AC8565WH约98g、ELECOM MPA-ACCP20WF约100g、Anker A2667约130g、UGREEN 55897约290g。tama's PR-APC265C、UGREEN 65W GaN充电器和UGREEN Nexode 65W 35530的尺寸·重量请在销售页面确认。寻找小型USB-C充电器时，除了尺寸数值，再结合包括随身线缆在内的整体行李来比较，会更容易选择。",
       },
       {
         title: "便于减少行李的组合",
@@ -619,11 +619,11 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         tags: ["内置线缆", "65W", "带USB-A"],
         features: [
           "伸缩式USB-C线缆（约0.69m·8档调节）× 1、USB-C × 1、USB-A × 1",
-          "单接口使用时最大输出65W，支持PD 3.0 / 2.0·PPS等",
-          "约53 × 50.4 × 50.9mm、约200g",
+          "USB-C 接口最高 65W / 内置线缆最高 60W（单独使用），支持 PD 3.0 / 2.0、PPS 等",
+          "约53 × 50.4 × 50.9mm、约290g",
         ],
         recommendedFor: ["想减少随身线缆数量的人", "除内置线缆外也想使用USB-A的人"],
-        cautions: ["多台连接时输出会自动分配", "在这7款中偏重"],
+        cautions: ["多台连接时输出会自动分配", "约 290g，尺寸请向销售方确认"],
         linkLabel: "查看详情",
       },
       {
@@ -770,7 +770,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         ["UGREEN 65W GaN 充电器", "最大 65W（多口使用时分配）", "USB-C × 2、USB-A × 1", "2", "有", "○（PD 3.0）", "○", "GaN", "—", "支持 Quick Charge・折叠插头", "笔记本电脑与手机并用"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C 单口使用时）", "USB-C × 2、USB-A × 1", "2", "有", "○", "○", "Anker GaN II", "—", "PowerIQ 3.0（Gen2）・折叠插头・约 130g", "笔记本电脑与手机并用・出差"],
         ["UGREEN Nexode 65W 35530", "合计最大 65W（USB-C1 / USB-C2 单口时 65W）", "USB-C × 3、USB-A × 1", "3", "有", "○（PD 3.0）", "○", "GaN（GaNInfinity）", "—", "4 口・折叠插头", "多台设备集中充电・桌面"],
-        ["UGREEN 55897", "65W（单口使用时）", "伸缩式 USB-C 数据线 × 1、USB-C × 1、USB-A × 1", "1（+内置 USB-C 数据线）", "有", "○（PD 3.0 / 2.0）", "○", "GaN（GaN Infinity）", "○（约 0.69m）", "8 档长度调节・约 200g", "内置数据线・出差・旅行"],
+        ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式 USB-C 数据线 × 1、USB-C × 1、USB-A × 1", "1（+内置 USB-C 数据线）", "有", "○（PD 3.0 / 2.0）", "○", "GaN（GaN Infinity）", "○（约 0.69m）", "8 档长度调节・约 290g", "内置数据线・出差・旅行"],
         ["tama's PR-AP160UC3", "100W（USB PD）", "USB-C × 3、USB-A × 1", "3", "有", "○", "○", "GaN", "—", "折叠插头・AC100V～240V", "多台设备集中充电・桌面"],
       ],
     },
@@ -844,7 +844,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       },
       {
         title: "尺寸・重量",
-        body: "单品文章中可确认的重量为：ELECOM EC-AC8565WH 约 98g、ELECOM MPA-ACCP20WF 约 100g、Anker A2667 约 130g、内置数据线的 UGREEN 55897 约 200g。其他型号的尺寸・重量请在销售页面确认。是放进包里携带还是一直放在桌面上，重视程度会有所不同。",
+        body: "单品文章中可确认的重量为：ELECOM EC-AC8565WH 约 98g、ELECOM MPA-ACCP20WF 约 100g、Anker A2667 约 130g、内置数据线的 UGREEN 55897 约 290g。其他型号的尺寸・重量请在销售页面确认。是放进包里携带还是一直放在桌面上，重视程度会有所不同。",
       },
       {
         title: "手机・平板・笔记本电脑，旅行・出差・桌面的用途",
@@ -965,11 +965,11 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         tags: ["65W", "内置数据线", "带 USB-A"],
         features: [
           "伸缩式 USB-C 数据线（约 0.69m・8 档调节）× 1、USB-C × 1、USB-A × 1",
-          "单口使用时最大输出 65W，支持 PD 3.0 / 2.0・PPS 等",
-          "约 53 × 50.4 × 50.9mm，约 200g",
+          "USB-C 接口最高 65W / 内置线缆最高 60W（单独使用），支持 PD 3.0 / 2.0、PPS 等",
+          "约 53 × 50.4 × 50.9mm，约 290g",
         ],
         recommendedFor: ["想减少随身数据线数量的人", "在内置数据线之外还想使用 USB-A 的人"],
-        cautions: ["连接多台设备时输出会自动分配", "在这 8 款中偏重"],
+        cautions: ["连接多台设备时输出会自动分配", "约 290g，尺寸请向销售方确认"],
         linkLabel: "查看详情",
       },
       {
@@ -1033,7 +1033,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         ["UGREEN 65W GaN 充电器", "最大 65W（多口使用时分配）", "USB-C × 2、USB-A × 1", "GaN", "○（PD 3.0）", "○", "—", "—", "支持 Quick Charge・折叠插头", "笔记本电脑与手机并用"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W（USB-C 单口使用时）", "USB-C × 2、USB-A × 1", "Anker GaN II", "○", "○", "—", "约 38 × 29 × 66mm（不含插头部分） / 约 130g", "PowerIQ 3.0（Gen2）・折叠插头", "笔记本电脑与手机并用・出差"],
         ["UGREEN Nexode 65W 35530", "合计最大 65W（USB-C1 / USB-C2 单口时 65W）", "USB-C × 3、USB-A × 1", "GaN（GaNInfinity）", "○（PD 3.0）", "○", "—", "—", "4 口・折叠插头", "多台设备集中充电・桌面常设"],
-        ["UGREEN 55897", "65W（单口使用时）", "伸缩式 USB-C 数据线 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（PD 3.0 / 2.0）", "○", "○（约 0.69m・8 档调节）", "约 53 × 50.4 × 50.9mm / 约 200g", "内置伸缩式 USB-C 数据线", "想减少数据线的出差・旅行"],
+        ["UGREEN 55897", "USB-C 接口最高 65W / 内置线缆最高 60W", "伸缩式 USB-C 数据线 × 1、USB-C × 1、USB-A × 1", "GaN（GaN Infinity）", "○（PD 3.0 / 2.0）", "○", "○（约 0.69m・8 档调节）", "约 53 × 50.4 × 50.9mm / 约 290g", "内置伸缩式 USB-C 数据线", "想减少数据线的出差・旅行"],
       ],
     },
     useCaseGroups: [
@@ -1054,7 +1054,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       },
       {
         title: "不想携带数据线时",
-        body: "UGREEN 55897 在机身内置约 0.69m 的伸缩式 USB-C 数据线，另有 USB-C 和 USB-A 接口各 1 个。单口使用时最大 65W，连接多台设备时输出会自动分配。适合想减少随身数据线的人，但尺寸约 53 × 50.4 × 50.9mm、重量约 200g，在这 5 款中偏大偏重。",
+        body: "UGREEN 55897 在机身内置约 0.69m 的伸缩式 USB-C 数据线，另有 USB-C 和 USB-A 接口各 1 个。单独使用时，USB-C 接口最高 65W，内置线缆最高 60W；连接多台设备时会分配功率。适合想减少随身线缆的人，但重量约 290g。厂商和销售方标注的尺寸不同，购买前请向销售方确认。",
         productSlugs: ["ugreen-55897-65w-retractable-charger"],
       },
       {
@@ -1102,7 +1102,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
       },
       {
         title: "折叠插头与尺寸・重量",
-        body: "如需携带，请确认插头是否可折叠以及尺寸和重量。ELECOM EC-AC8565WH（约 98g）、Anker A2667（约 130g）、UGREEN 65W GaN 充电器、UGREEN Nexode 65W 35530 均标注为折叠插头。UGREEN 55897 因内置数据线，重量约 200g。寻找小型 65W 充电器时，请一并比较尺寸数值。",
+        body: "如需携带，请确认插头是否可折叠以及尺寸和重量。ELECOM EC-AC8565WH（约 98g）、Anker A2667（约 130g）、UGREEN 65W GaN 充电器、UGREEN Nexode 65W 35530 均标注为折叠插头。日本厂商官网和乐天官方店均标注 UGREEN 55897 重量约 290g。寻找小型 65W 充电器时，请一并比较尺寸数值。",
       },
       {
         title: "笔记本电脑・手机・平板的用途",
@@ -1195,11 +1195,11 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
         tags: ["内置数据线", "GaN", "PPS"],
         features: [
           "伸缩式 USB-C 数据线（约 0.69m・8 档调节）× 1、USB-C × 1、USB-A × 1",
-          "单口使用时最大输出 65W，支持 PD 3.0 / 2.0・PPS 等",
-          "约 53 × 50.4 × 50.9mm，约 200g",
+          "USB-C 接口最高 65W / 内置线缆最高 60W（单独使用），支持 PD 3.0 / 2.0、PPS 等",
+          "约 53 × 50.4 × 50.9mm，约 290g",
         ],
         recommendedFor: ["想减少随身数据线数量的人", "想在旅行或出差时合并为一台的人"],
-        cautions: ["连接多台设备时输出会自动分配", "在这 5 款中偏大偏重"],
+        cautions: ["连接多台设备时输出会自动分配", "约 290g，尺寸请向销售方确认"],
         linkLabel: "查看详情",
       },
     ],
@@ -1241,18 +1241,18 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
   "ugreen-55897-65w-retractable-charger": {
     title: "UGREEN 55897｜内置伸缩式USB-C数据线的65W GaN充电器",
     seoTitle: "UGREEN 55897｜内置伸缩式USB-C数据线的65W GaN充电器（附USB-C・USB-A接口） | R13 Picks",
-    description: "从R13 Picks的视角介绍UGREEN 65W充电器“UGREEN 55897”。内置约0.69m的伸缩式USB-C数据线，另配USB-C接口和USB-A接口的内置USB-C数据线充电器。单口使用时最大65W，支持PD 3.0・PPS，采用GaN。根据销售页面的信息，整理连接多台设备时输出的思路。",
+    description: "从R13 Picks的视角介绍UGREEN 65W充电器“UGREEN 55897”。内置约0.69m的伸缩式USB-C数据线，另配USB-C接口和USB-A接口的内置USB-C数据线充电器。USB-C 接口最高 65W、内置线缆最高 60W，支持PD 3.0・PPS，采用GaN。根据销售页面的信息，整理连接多台设备时输出的思路。",
     productType: "USB快充充电器",
     excerpt: "内置约0.69m伸缩式USB-C数据线，并配备USB-C・USB-A接口的65W GaN充电器。",
-    intro: "UGREEN 55897是一款在机身内置伸缩式USB-C数据线的65W GaN充电器。根据销售页面的规格，内置数据线长约0.69m，支持8档长度调节；除内置数据线外，还各配备1个USB-C接口和1个USB-A接口。单口使用时最大输出为65W，支持PD 3.0和PPS等规格。由于便于减少另外携带的数据线数量，适合作为旅行充电器或出差小工具来考虑。不过，65W是单口使用时的最大值，同时连接多台设备时输出会被分配。实际充电速度会因连接设备・数据线・支持规格・同时连接情况而变化。最新价格・库存・兼容情况请在销售页面确认。",
-    points: ["单口使用时最大输出65W","伸缩式USB-C数据线 × 1、USB-C接口 × 1、USB-A接口 × 1","内置数据线长约0.69m，可8档调节长度","支持PD 3.0 / 2.0、QC 4.0 / 3.0、PPS等协议","采用GaN（GaNInfinity）","尺寸约53 × 50.4 × 50.9mm，重量约200g","符合PSE（销售页面标注有PSE标志）","店铺保修24个月（最新保修条件请在销售页面确认）"],
-    design: "机身上部收纳伸缩式USB-C数据线，侧面配置USB-C接口和USB-A接口。使用时拉出数据线，不用时收回机身。销售页面标注尺寸约53 × 50.4 × 50.9mm，重量约200g。由于数据线与机身一体，可以减少在包里分别管理充电器和数据线的麻烦。",
+    intro: "UGREEN 55897是一款在机身内置伸缩式USB-C数据线的65W GaN充电器。根据销售页面的规格，内置数据线长约0.69m，支持8档长度调节；除内置数据线外，还各配备1个USB-C接口和1个USB-A接口。单独使用时 USB-C 接口最高 65W，内置线缆最高 60W，支持PD 3.0和PPS等规格。由于便于减少另外携带的数据线数量，适合作为旅行充电器或出差小工具来考虑。不过，上述功率均为各自单独使用时的最大值，同时连接多台设备时输出会被分配。实际充电速度会因连接设备・数据线・支持规格・同时连接情况而变化。最新价格・库存・兼容情况请在销售页面确认。",
+    points: ["USB-C 接口最高 65W / 内置线缆最高 60W（单独使用）","伸缩式USB-C数据线 × 1、USB-C接口 × 1、USB-A接口 × 1","内置数据线长约0.69m，可8档调节长度","支持PD 3.0 / 2.0、QC 4.0 / 3.0、PPS等协议","采用GaN（GaNInfinity）","重量约 290g，尺寸请向销售方确认","符合PSE（销售页面标注有PSE标志）","店铺保修24个月（最新保修条件请在销售页面确认）"],
+    design: "机身上部收纳伸缩式USB-C数据线，侧面配置USB-C接口和USB-A接口。使用时拉出数据线，不用时收回机身。日本厂商官网与乐天官方店均标注重量约 290g。尺寸分别为 59.4 × 53 × 50.4mm 与 53 × 50.4 × 50.9mm，购买前请向销售方确认。由于数据线与机身一体，可以减少在包里分别管理充电器和数据线的麻烦。",
     sections: [
       { title: "伸缩式USB-C数据线的规格", body: "内置USB-C数据线最长可拉出约0.69m，销售页面说明可8档调节长度。在桌面可从插座连到手边，在旅途中可连到床边等，能根据使用场所改变长度。内置数据线为USB-C接头，适用于USB-C接口的设备。为Lightning接口等设备充电时，请在USB-C接口或USB-A接口上连接相应的数据线使用。" },
-      { title: "单口最大65W与多设备连接时的输出", body: "根据销售页面的规格，单口输出最大为65W。同时使用2口・3口时会自动分配输出，因此并不能以65W同时为3台设备充电。各组合的输出记载于销售页面的功率分配表中，如需同时为笔记本电脑和手机等充电，请在购买前于销售页面确认。此外，销售页面的问答中说明，同时使用C2接口和A接口时，C2接口的输出会变为8.5W，不再支持快充。还说明插拔设备时输出会重新分配，充电可能会短暂中断后再恢复。" },
+      { title: "USB-C 接口 65W、内置线缆 60W 与多设备连接时的输出", body: "根据日本厂商官方规格，单独使用时 USB-C 接口最高 65W，内置线缆最高 60W。同时使用2口・3口时会自动分配输出，因此并不能以65W同时为3台设备充电。各组合的输出记载于销售页面的功率分配表中，如需同时为笔记本电脑和手机等充电，请在购买前于销售页面确认。此外，销售页面的问答中说明，同时使用C2接口和A接口时，C2接口的输出会变为8.5W，不再支持快充。还说明插拔设备时输出会重新分配，充电可能会短暂中断后再恢复。" },
       { title: "支持的规格与GaN", body: "标注支持的协议包括PD 3.0 / 2.0、QC 4.0 / 3.0、PPS、AFC、FCP、SCP、APPLE 5V2.4A、BC1.2。芯片标注为GaNInfinity。销售页面列举了MacBook Pro / MacBook Air、iPhone、Galaxy、iPad等作为兼容设备示例，但并不保证能以全速为MacBook等笔记本电脑充电，能否快充取决于设备本身支持的规格、数据线以及同时连接情况。" },
       { title: "按用途选择：内置数据线・接口数量・以手机为主", body: "如果重视便携、想减少另外携带的数据线，这类伸缩式充电器等内置数据线的类型是可以考虑的选择。如果重视接口数量、想最多连接4台设备，R13 Picks介绍过的UGREEN Nexode 65W 35530这类4口型号可供选择。如果想比较作为笔记本电脑充电器的65W・3口常见配置，也可以参考UGREEN 65W GaN充电器和Anker PowerPort III 3-Port 65W Pod。如果不为笔记本电脑充电、以手机为主，也可以选择ELECOM MPA-ACCP20WF这类20W级充电器。关键不在于哪个更好，而在于根据想充电的设备和携带方式来选择。" },
-      { title: "购买前需要确认的要点", body: "如果想以接近65W的功率为笔记本电脑充电，请在不同时使用其他接口的状态下，确认设备本身支持的功率。USB-C接口和USB-A接口所用的数据线需要另行准备。如果在寻找可选择接口类型和长度的数据线，也可以参考Case by Case快充数据线的文章。保修内容以及最新价格・库存・兼容情况请在销售页面确认。" },
+      { title: "购买前需要确认的要点", body: "如果想以接近65W的功率为笔记本电脑充电，请单独使用独立 USB-C 接口而非内置线缆，并确认设备与另配线缆支持的功率。USB-C接口和USB-A接口所用的数据线需要另行准备。如果在寻找可选择接口类型和长度的数据线，也可以参考Case by Case快充数据线的文章。保修内容以及最新价格・库存・兼容情况请在销售页面确认。" },
     ],
     recommendedFor: ["想用内置USB-C数据线的充电器减少随身数据线数量的人","想用一台旅行充电器或出差小工具为多台设备充电的人","正在寻找也可用作MacBook充电器的65W级充电器的人","想用工作用小工具让桌面周围的数据线更整洁的人","想同时为USB-C设备和USB-A设备充电的人"],
     scenes: ["出差・旅行","在家或办公室的桌面工作","酒店或住宿地的床边","在咖啡馆或共享办公空间使用笔记本电脑"],
