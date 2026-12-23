@@ -218,7 +218,7 @@ export const affiliateLinks: Record<string, string> = {
   "rorry-charmgo-t1":
     "https://px.a8.net/svt/ejp?a8mat=4BAFPE+61WOYI+5W80+BW0YB&a8ejpredirect=https%3A%2F%2Frorryjapan.com%2Fproducts%2Frorry-charmgo-t1-10000mah-30w-power-bank%3Fvariant%3D47185055842496",
   "life-pocket-slim-wallet":
-    "https://store.life-pocket.jp/products/wl005?a8=adkgodm_Sc4JyBkGbD.K1nrE2B8vUlkJJDUJmn5EIJjGUeGS.eWGCdslSlwEpKwGCYmcUJjGUeGSoYNBLKNUSeWJjdNXLdCYUQk4W7bHWc.4-nbTFds_SnIYhYkUXnw4-2Axxs00000022041001&utm_source=Pinterest&utm_medium=organic",
+    "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H40IY+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fwl005%3Fvariant%3D41584058630296",
   "sony-ult-wear":
     "https://px.a8.net/svt/ejp?a8mat=4BA2HB+8P63AI+55QO+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.e-earphone.jp%2Fproducts%2F448872%3Fvariant%3D45983369658609",
   "final-ze3000-sv":
@@ -226,7 +226,7 @@ export const affiliateLinks: Record<string, string> = {
   "audio-technica-ath-sq1tw2nc":
     "https://px.a8.net/svt/ejp?a8mat=4BA2HB+8P63AI+55QO+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.e-earphone.jp%2Fproducts%2F697885%3Fvariant%3D47811586294001",
   "brillamico-lily-46mm-black-silver":
-    "https://brillamico.jp/products/lily-46mm-black-x-silver-%E9%9D%A9%E3%83%99%E3%83%AB%E3%83%88?a8=lvjryv9iBgdKGi15efOi4j1EfLFa1g-rjf1K9TYXNK3L1zLBOzVLwvDqBq2XIR2Lwo9g1K3L1zLByoMESRM1BzVK3vMcSvwo1hjdV6mAJTW-46j-tvDiBTNoWoj1cT2dnp4xxs00000019504001&utm_source=Pinterest&utm_medium=organic",
+    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flily-46mm-black-x-silver-%25E9%259D%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588",
   "denon-ah-c830ncw":
     "https://px.a8.net/svt/ejp?a8mat=4BA2HB+8P63AI+55QO+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.e-earphone.jp%2Fproducts%2F203172%3Fvariant%3D45983215026417",
   "anker-soundcore-space-2":
