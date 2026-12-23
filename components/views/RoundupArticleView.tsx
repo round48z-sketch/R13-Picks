@@ -9,7 +9,7 @@ import { RelatedArticles } from "@/components/RelatedArticles";
 import type { Article } from "@/content/articles";
 import { getA8ProductLinkHtml } from "@/content/a8-product-links";
 import { monitorGuideSlug, headphoneGuideSlug, nightImageAds, nightPurchaseAds, nightSourceLabel } from "@/content/night-editorial-20261223";
-import { deskGuideSlug, hubGuideSlug, robotGuideSlug } from "@/content/day-editorial-20261223";
+import { deskGuideSlug, hubGuideSlug, robotGuideSlug, chairGuideSlug } from "@/content/day-editorial-20261223";
 import { miniGuideSlug, panGuideSlug } from "@/content/discovery-editorial-20261223";
 import { walletGuideSlug, dryerGuideSlug } from "@/content/extra-editorial-20261223";
 import { getPilotMoshimoMaterial } from "@/content/pilot-moshimo-rakuten-materials";
@@ -37,7 +37,7 @@ export function RoundupArticleView({
   const ui = getUi(locale);
   const picks = article.picks ?? [];
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
-  const isDayGuide = article.slug === deskGuideSlug || article.slug === hubGuideSlug || article.slug === robotGuideSlug;
+  const isDayGuide = article.slug === deskGuideSlug || article.slug === hubGuideSlug || article.slug === robotGuideSlug || article.slug === chairGuideSlug;
   const isDiscoveryGuide = article.slug === miniGuideSlug || article.slug === panGuideSlug || isDayGuide;
   const isExtraGuide = article.slug === walletGuideSlug || article.slug === dryerGuideSlug || isDiscoveryGuide;
   const isNightGuide = article.slug === monitorGuideSlug || article.slug === headphoneGuideSlug || isExtraGuide;
