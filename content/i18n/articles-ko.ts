@@ -1,7 +1,9 @@
+import { trialTranslations } from "../trial-editorial-20261225";
 import { nightTranslations } from "../night-editorial-20261223";
 import type { ArticleTranslation } from "@/content/i18n/article-types";
 
 export const articleTranslationsKo: Record<string, ArticleTranslation> = {
+  ...trialTranslations.ko,
   ...nightTranslations.ko,
   "laptop-stand-comparison-2": {
     "title": "노트북 스탠드 고르는 법｜회전 기능과 하중으로 비교하는 2종",
