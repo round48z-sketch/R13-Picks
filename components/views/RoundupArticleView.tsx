@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { TrialProductAd } from "./TrialProductAd";
+import { trialGuideSlugs, trialSourceLabel } from "@/content/trial-editorial-20261225";
 import Link from "next/link";
 import { RoundupMoshimoPurchase } from "./RoundupMoshimoPurchase";
 import { MoshimoOfficialMaterial } from "@/components/MoshimoOfficialMaterial";
@@ -38,10 +40,11 @@ export function RoundupArticleView({
   const picks = article.picks ?? [];
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
   const isDayGuide = article.slug === deskGuideSlug || article.slug === hubGuideSlug || article.slug === robotGuideSlug || article.slug === chairGuideSlug || article.slug === speakerGuideSlug;
-  const isDiscoveryGuide = article.slug === miniGuideSlug || article.slug === panGuideSlug || isDayGuide;
+  const isTrialGuide = trialGuideSlugs.some(slug => slug === article.slug);
+  const isDiscoveryGuide = article.slug === miniGuideSlug || article.slug === panGuideSlug || isDayGuide || isTrialGuide;
   const isExtraGuide = article.slug === walletGuideSlug || article.slug === dryerGuideSlug || isDiscoveryGuide;
   const isNightGuide = article.slug === monitorGuideSlug || article.slug === headphoneGuideSlug || isExtraGuide;
-  const isA8NightGuide = article.slug === headphoneGuideSlug || isExtraGuide;
+  const isA8NightGuide = !isTrialGuide && (article.slug === headphoneGuideSlug || isExtraGuide);
   // Scope the direct purchase button to the explicitly approved guides.
   const directPurchase = officialMaterials && (
     article.slug === "laptop-stand-comparison-2" ||
@@ -227,6 +230,11 @@ export function RoundupArticleView({
       `}</style>}
       {isDayGuide && <style>{`.roundup-pick-card--night-a8 .a8-product-link .a8ad a > img {max-width:100%;height:auto;object-fit:contain;} .roundup-pick-card--night-a8 .a8-product-link .a8ad a {display:block;background:#f4f4f4;} .roundup-pick-card--night-a8 .a8-product-link .a8ad {max-width:100%;}`}</style>}
       {isExtraGuide && <style>{`.roundup-pick-card--extra-a8 .a8-product-link .a8ad a > img {margin:0 auto;}`}</style>}
+      {isTrialGuide && <style>{`
+        .trial-inert-purchase {width:100%;}
+        .trial-inert-purchase button {min-height:52px; width:100%; background:#f3f3f3; color:#111; border:1px solid #f3f3f3; opacity:.8; cursor:not-allowed;}
+        .trial-inert-photo img {max-width:100%;height:auto;}
+      `}</style>}
       {isDiscoveryGuide && <style>{`
         .roundup-page--discovery .roundup-pick-card--night-a8 .a8-product-link .a8ad {width:300px;}
         .roundup-page--discovery [id^="guide-detail-"], .roundup-page--discovery [id^="guide-pick-"] {scroll-margin-top:80px;}
@@ -358,10 +366,11 @@ export function RoundupArticleView({
             <h2 id="roundup-picks-heading">{article.picksTitle ?? ui.readMore}</h2>
             {picks.map((pick) => {
               const a8Html = getA8ProductLinkHtml(pick.slug);
-              const officialHtml = officialMaterials ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
+              const officialHtml = officialMaterials && !isTrialGuide ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
+              const trialTracking = { articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale };
               return (
                 <article key={pick.slug} id={isDiscoveryGuide ? `guide-pick-${pick.slug}` : undefined} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
-                  {officialMaterials && officialHtml ? (
+                  {isTrialGuide ? <div className="roundup-pick-card__official-photo"><TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="photo" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /></div> : officialMaterials && officialHtml ? (
                     <div className="roundup-pick-card__official-photo">
                       {isA8NightGuide ? (
                         <div className="roundup-official-ad" aria-label={a8Label}>
@@ -436,7 +445,7 @@ export function RoundupArticleView({
                       >
                         {pick.linkLabel ?? ui.readMore}
                       </Link>
-                      {directPurchase && officialHtml && (
+                      {isTrialGuide ? <TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="purchase" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /> : directPurchase && officialHtml && (
                         <RoundupMoshimoPurchase slug={pick.slug} locale={locale} officialHtml={isNightGuide ? nightPurchaseAds[pick.slug]?.[locale] : undefined} tracking={{
                           articleSlug: article.slug, articleTitle: article.title, productName: pick.name,
                           category: article.category, language: locale,
@@ -502,7 +511,7 @@ export function RoundupArticleView({
         ) : null}
 
         {article.sourceLinks && article.sourceLinks.length > 0 && (
-          <section><h2>{sourceLabel}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} rel="noopener noreferrer" target="_blank">{isNightGuide ? nightSourceLabel(source.url, locale, source.label) : source.label}</a></li>)}</ul></section>
+          <section><h2>{sourceLabel}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} rel="noopener noreferrer" target="_blank">{isTrialGuide ? trialSourceLabel(source.url, locale, source.label) : isNightGuide ? nightSourceLabel(source.url, locale, source.label) : source.label}</a></li>)}</ul></section>
         )}
         <AdSlot size="rectangle" />
       </div>
