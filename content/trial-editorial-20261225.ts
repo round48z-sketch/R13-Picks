@@ -4,7 +4,8 @@ import type { ArticleTranslation } from "./i18n/article-types";
 import type { Locale } from "./i18n/config";
 export const trialGuideSlugs = [
   "switchbot-co2-meter-vs-meter-plus",
-  "anker-332-vs-nano-dual-display-usb-c-hub"
+  "anker-332-vs-nano-dual-display-usb-c-hub",
+  "switchbot-motion-sensor-vs-pro"
 ] as const;
 export const trialGuides: Article[] = [
   {
@@ -402,6 +403,221 @@ export const trialGuides: Article[] = [
       }
     ],
     "subCategory": "usb-hub-accessories"
+  },
+  {
+    "title": "座っていると照明が消える？ SwitchBot人感センサーとProの選び方",
+    "seoTitle": "座っていると照明が消える？ SwitchBot人感センサーとProの選び方 | R13 Picks",
+    "description": "PIR人感センサーとミリ波対応Proの違いを、廊下と書斎の照明自動化、ハブ、設置条件、1,500円の価格差で比較。",
+    "productType": "比較・選び方",
+    "excerpt": "照明が消える判断に何を使う？ 1,500円の価格差を部屋の使い方から考えます。",
+    "intro": "玄関や廊下では、人が通ったら照明をつける仕組みが便利です。一方、読書やデスクワーク中に動きが少なくなると、動体検知型のセンサーでは在室状態を十分に判断できないことがあります。SwitchBotの標準モデルとProは、照明をつけるきっかけだけでなく、消す判断にも違いがあります。メーカーの公式情報・サポートで2026年12月25日に確認した比較であり、実機の精度や節電量を測定した記事ではありません。冒頭はAI生成の生活イメージで製品実物ではありません。",
+    "pointsTitle": "購入前のチェックリスト",
+    "points": [
+      "玄関・廊下の通過検知か、静かな在室判定かを決める。",
+      "照明機器・ハブとの対応を確認する。",
+      "実際の部屋で誤検知と消灯のタイミングを調整する。"
+    ],
+    "sectionsTitle": "使う部屋から選ぶ",
+    "sections": [
+      {
+        "title": "01｜玄関と廊下なら、まず標準モデル",
+        "body": "人が通過する場所ではPIR（受動赤外線）による動体検知で十分な場合があります。長時間動かずに過ごす部屋では、単なる動きの有無と人の存在は同じではありません。標準モデルを選ぶときは、照明を消す条件や時間を確認し、使う場面に無理がないか考えましょう。"
+      },
+      {
+        "title": "02｜書斎や読書スペースならPro",
+        "body": "ProはPIRにミリ波レーダーを組み合わせ、静止に近い人も検知することを目的にしています。メーカーサポートによると適切な設置条件で静止者を5m以内で検知できる場合があります。最大動体検知範囲と静止状態の判定は別物で、設置場所や動く物体により誤検知は起こり得ます。Proでも常に正確な在室判定を保証するわけではありません。"
+      },
+      {
+        "title": "03｜自動で消す設定が使い心地を左右する",
+        "body": "Proの未検出判定タイマーは5秒〜3分の設定に対応。メーカーは通常の利用で15秒や30秒を推奨し、短すぎると人がいるのに未検出と判断されやすくなる場合があると説明しています。最初は余裕を持った時間で照明を使い、在室時の消灯や退室後の消え残りを観察して調整する方が合理的です。センサーだけで通常のスイッチ操作をできなくする構成は避けましょう。"
+      },
+      {
+        "title": "04｜ハブ、設置場所、電池を含めて考える",
+        "body": "スマートフォンへの外出先からの通知には両モデルとも対応ハブが必要です。Proは対応SwitchBot Bluetooth機器1台と直接連携できますが、機器や複数台連携、外出先の操作では条件が異なります。ProはIPX5ですが屋外使用・水没は不可。カーテン、植物、ファンなどの動く物体から離し、レイアウト変更時は感度調整を行うのがメーカーの案内です。両モデルとも単4アルカリ電池2本。Proの約2年はメーカーの試験条件による値で、実際の寿命は変わります。"
+      },
+      {
+        "title": "05｜価格差1,500円に価値がある場面",
+        "body": "公式店の通常表示価格は標準3,480円、Pro4,980円。通過検知中心なら標準の方が費用を抑えられます。静かな在室時間まで扱いたい部屋ならProの追加機能に価値があります。新規の自動化では、照明そのものの対応機器、ハブ、電池、設置に必要な物の合計で比較します。どちらも防犯や見守りを保証する装置として単独で依存しないでください。"
+      }
+    ],
+    "overviewTitle": "紹介モデル",
+    "comparisonTable": {
+      "title": "2モデルの比較（メーカー通常表示・税込）",
+      "headers": [
+        "項目",
+        "人感センサー",
+        "人感センサーPro"
+      ],
+      "rows": [
+        [
+          "公式通常価格",
+          "3,480円",
+          "4,980円"
+        ],
+        [
+          "検知方式",
+          "PIR・明暗",
+          "PIR＋ミリ波・明暗"
+        ],
+        [
+          "想定場面",
+          "玄関・廊下など通過中心",
+          "書斎・読書スペースなど静かな在室"
+        ],
+        [
+          "電源",
+          "単4アルカリ電池×2",
+          "単4アルカリ電池×2"
+        ],
+        [
+          "外出先への通知",
+          "対応ハブが必要",
+          "対応ハブが必要"
+        ],
+        [
+          "屋外・水回り",
+          "屋内の乾いた場所",
+          "IPX5（屋外・水没不可）"
+        ]
+      ]
+    },
+    "picksTitle": "商品別の特徴",
+    "pickFeaturesLabel": "主な仕様・メリット",
+    "pickRecommendedLabel": "向いている人",
+    "pickCautionLabel": "向いていない人・注意点",
+    "picks": [
+      {
+        "slug": "switchbot-motion-sensor-new",
+        "name": "SwitchBot 人感センサー",
+        "shortLabel": "通過検知から始める",
+        "tagline": "人が通る場所の照明自動化をシンプルに始められるモデル。",
+        "priceGuide": "3,480円",
+        "tags": [
+          "通過検知から始める"
+        ],
+        "features": [
+          "PIRによる動体検知と明暗センサー",
+          "単4アルカリ電池2本",
+          "対応ハブと照明機器を組み合わせて自動化"
+        ],
+        "recommendedFor": [
+          "玄関や廊下など、短い滞在が中心の場所",
+          "まず少額で自動化を試したい人"
+        ],
+        "cautions": [
+          "読書や作業など静かな在室時間の判定には向きにくい",
+          "外出先からの通知には対応ハブが別途必要",
+          "本機のみで防犯を保証するものではない"
+        ],
+        "linkLabel": "詳しく見る",
+        "image": {
+          "src": "/images/articles/switchbot-motion-sensor-vs-pro.jpg",
+          "alt": "照明がついた暗い書斎と架空の人感センサーのAI生成イメージ",
+          "width": 1672,
+          "height": 941
+        }
+      },
+      {
+        "slug": "switchbot-presence-sensor-new",
+        "name": "SwitchBot 人感センサーPro",
+        "shortLabel": "静かな在室も扱いたい",
+        "tagline": "動きが少ない場合の在室判定を補うミリ波対応モデル。",
+        "priceGuide": "4,980円",
+        "tags": [
+          "静かな在室も扱いたい"
+        ],
+        "features": [
+          "PIR・ミリ波・明暗センサー",
+          "適切な設置条件で静止者の検知にも対応",
+          "未検出タイマー調整・対応機器1台との直接連携"
+        ],
+        "recommendedFor": [
+          "デスクワークや読書中の照明が消える問題を減らしたい人",
+          "ハブ連携を含めてスマート照明を調整したい人"
+        ],
+        "cautions": [
+          "感度や設置条件によって誤検知があり得る",
+          "IPX5でも屋外使用・水没は不可",
+          "外出先からの通知には対応ハブが必要"
+        ],
+        "linkLabel": "詳しく見る",
+        "image": {
+          "src": "/images/articles/switchbot-motion-sensor-vs-pro.jpg",
+          "alt": "照明がついた暗い書斎と架空の人感センサーのAI生成イメージ",
+          "width": 1672,
+          "height": 941
+        }
+      }
+    ],
+    "recommendedTitle": "この記事が役立つ人",
+    "recommendedFor": [
+      "通過時の照明自動化を始めたい人",
+      "在宅作業や読書時に消灯してしまう問題を減らしたい人"
+    ],
+    "summary": "通過検知なら標準モデル、静かな在室時間も判断したい部屋ならPro。価格だけでなく照明機器やハブを含む総額、設置環境、消灯条件で選びましょう。",
+    "note": "価格は2026/12/25 02時台の日本公式店通常表示・税込。キャンペーン、在庫、送料、別売品は販売元で再確認。",
+    "ctaLabel": "詳しく見る",
+    "slug": "switchbot-motion-sensor-vs-pro",
+    "category": "lifestyle",
+    "productName": "座っていると照明が消える？ SwitchBot人感センサーとProの選び方",
+    "publishedAt": "2026-12-25",
+    "image": {
+      "src": "/images/articles/switchbot-motion-sensor-vs-pro.jpg",
+      "alt": "照明がついた暗い書斎と架空の人感センサーのAI生成イメージ",
+      "width": 1672,
+      "height": 941
+    },
+    "layout": "roundup",
+    "hideAffiliateCta": true,
+    "roundupUseOfficialMoshimo": true,
+    "comparisonTableFirst": true,
+    "relatedSlugs": [
+      "switchbot-co2-meter-vs-meter-plus",
+      "switchbot-hub-mini-vs-hub2",
+      "desk-setup-5-picks"
+    ],
+    "sourceLinks": [
+      {
+        "url": "https://www.switchbot.jp/products/switchbot-motion-sensor",
+        "label": "標準モデルの公式製品情報"
+      },
+      {
+        "url": "https://www.switchbot.jp/products/switchbot-presence-sensor",
+        "label": "Proの公式製品情報"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/35613669345815-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AF%E3%81%98%E3%81%A3%E3%81%A8%E7%AB%8B%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E4%BA%BA%E3%82%92-%E4%BA%BA%E7%89%A9%E6%A4%9C%E5%87%BA-%E3%81%AB%E5%88%A4%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99%E3%81%8B",
+        "label": "Proの静止者検知の条件"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/35589869028887-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E6%9C%AA%E6%A4%9C%E5%87%BA%E5%88%A4%E5%AE%9A%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%A8%E3%81%AF%E3%81%AA%E3%82%93%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B",
+        "label": "未検出判定タイマー"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/35160513200663-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%82%92%E5%B1%8B%E5%A4%96%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B",
+        "label": "屋外使用不可"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/35160522322199-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%82%92%E3%83%88%E3%82%A4%E3%83%AC%E3%81%AB%E8%A8%AD%E7%BD%AE%E3%81%97%E3%81%A6%E3%81%84%E3%81%84%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B",
+        "label": "水回り・カメラ非搭載に関する公式案内"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/13509445596439-%E5%8B%95%E4%BD%93%E6%A4%9C%E7%9F%A5%E3%82%92%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AB-%E5%8D%B3%E6%99%82%E3%81%AB%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%B8%E9%80%9A%E7%9F%A5%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E5%8D%98%E5%93%81%E3%81%A7%E5%AE%9F%E7%8F%BE%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B",
+        "label": "標準モデルの通知条件"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/35160677886743-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E9%80%9A%E7%9F%A5%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95",
+        "label": "Proの通知条件"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/46065558891287-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E9%9B%BB%E6%B1%A0%E3%81%AF%E3%81%A9%E3%81%AE%E3%81%8F%E3%82%89%E3%81%84%E6%8C%81%E3%81%A1%E3%81%BE%E3%81%99%E3%81%8B",
+        "label": "Proの電池寿命の試験条件"
+      },
+      {
+        "url": "https://support.switch-bot.com/hc/ja/articles/35589886593943-%E3%81%84%E3%81%A4%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E6%84%9F%E5%BA%A6%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4%E3%82%92%E4%BD%BF%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B",
+        "label": "Proの感度調整"
+      }
+    ]
   }
 ];
 export const trialTranslations: Record<Exclude<Locale,"ja">,Record<string,ArticleTranslation>> = {
@@ -697,6 +913,149 @@ export const trialTranslations: Record<Exclude<Locale,"ja">,Record<string,Articl
       "summary": "Choose the 332 when portability and basic connectivity fit your workflow. Consider the Nano for card readers, faster rated data connections or two HDMI ports. Host display support and power constraints matter more than the port count.",
       "note": "Regular prices from Anker Japan on December 25, 2026 JST, including tax; shipping excluded. Limited-time Rakuten sale prices are excluded. Check the seller for the current price, color and stock.",
       "ctaLabel": "Read more"
+    },
+    "switchbot-motion-sensor-vs-pro": {
+      "title": "Lights switching off while you sit? SwitchBot Motion Sensor vs Pro",
+      "seoTitle": "Lights switching off while you sit? SwitchBot Motion Sensor vs Pro | R13 Picks",
+      "description": "Compare PIR and mmWave presence sensing, room use, hub requirements, installation and the ¥1,500 difference between SwitchBot sensors.",
+      "productType": "Comparison guide",
+      "excerpt": "What tells your lights when to turn off? Consider the ¥1,500 difference by how you use each room.",
+      "intro": "In an entryway or hallway, turning lights on when someone passes makes sense. At a desk or reading chair, however, a person can be present without much movement. SwitchBot’s Motion Sensor and Motion Sensor Pro differ in what they can detect when it is time to turn the light off. This editorial comparison is based on Japanese manufacturer and support documents checked on December 25, 2026. We have not measured detection accuracy or energy savings. The opening picture is an AI-generated lifestyle illustration, not a photograph of the actual product.",
+      "pointsTitle": "Before buying",
+      "points": [
+        "Decide whether you need passageway motion or quiet occupancy detection.",
+        "Check compatible lighting and hub equipment.",
+        "Allow time to tune false readings and the shutoff delay in the actual room."
+      ],
+      "sectionsTitle": "Start with the room, not the price",
+      "sections": [
+        {
+          "title": "01 | Motion detection for hallways",
+          "body": "A passive infrared (PIR) sensor may be adequate where users mainly walk through. In rooms where people remain still, movement is not the same as presence. Before choosing the standard model, consider the shutoff condition and how long people actually stay in the area."
+        },
+        {
+          "title": "02 | Presence sensing for a study",
+          "body": "The Pro combines PIR with millimeter-wave radar to detect people with little movement. SwitchBot support says it can detect a stationary person within 5 m under suitable installation conditions. This is not the same as the maximum motion detection range; location and moving objects can cause false readings. It does not guarantee perfect occupancy detection."
+        },
+        {
+          "title": "03 | Set a practical shutoff delay",
+          "body": "The Pro allows a no-presence timer of 5 seconds to 3 minutes. The manufacturer recommends 15 or 30 seconds for ordinary use and notes that a delay that is too short can lead to incorrect absence detection. Begin with a generous delay, observe whether lights switch off while a room is occupied, and adjust. Keep normal manual lighting controls available."
+        },
+        {
+          "title": "04 | Account for the hub, placement and batteries",
+          "body": "Both models need a compatible hub for notifications away from home. The Pro can link directly to one compatible Bluetooth SwitchBot device, but multi-device and remote scenarios have additional requirements. The Pro is IPX5 rated, not intended for outdoor installation or immersion. Avoid moving curtains, plants and fans and recalibrate sensitivity after changing the room layout. Both use two AAA alkaline batteries; the Pro's approximately two-year rating reflects lab conditions and actual life varies."
+        },
+        {
+          "title": "05 | When is the extra ¥1,500 worthwhile?",
+          "body": "The Japanese official store listed the standard unit at ¥3,480 and the Pro at ¥4,980. Standard is a lower-cost option for passing traffic; Pro is worth considering for spaces with quiet occupants. Compare total cost including compatible lighting, hub, batteries and installation supplies. Neither sensor should be relied upon alone to guarantee security or caregiving."
+        }
+      ],
+      "overviewTitle": "Models compared",
+      "comparisonTable": {
+        "title": "Two models compared (manufacturer regular price, tax included)",
+        "headers": [
+          "Feature",
+          "Motion Sensor",
+          "Motion Sensor Pro"
+        ],
+        "rows": [
+          [
+            "Regular price, tax included",
+            "¥3,480",
+            "¥4,980"
+          ],
+          [
+            "Detection",
+            "PIR and light",
+            "PIR + mmWave and light"
+          ],
+          [
+            "Best scenario",
+            "Entryways and corridors",
+            "Study or reading area"
+          ],
+          [
+            "Power",
+            "2 × AAA alkaline",
+            "2 × AAA alkaline"
+          ],
+          [
+            "Remote notification",
+            "Compatible hub required",
+            "Compatible hub required"
+          ],
+          [
+            "Location",
+            "Dry indoor area",
+            "IPX5; no outdoor use or immersion"
+          ]
+        ]
+      },
+      "picksTitle": "Individual models",
+      "pickFeaturesLabel": "Key specifications and benefits",
+      "pickRecommendedLabel": "Who it suits",
+      "pickCautionLabel": "Limitations and considerations",
+      "picks": [
+        {
+          "slug": "switchbot-motion-sensor-new",
+          "name": "SwitchBot Motion Sensor",
+          "shortLabel": "Start with moving traffic",
+          "tagline": "A straightforward option for automating lights in areas people pass through.",
+          "priceGuide": "¥3,480",
+          "tags": [
+            "Start with moving traffic"
+          ],
+          "features": [
+            "PIR motion and ambient light detection",
+            "Two AAA alkaline batteries",
+            "Automation with compatible hub and lighting"
+          ],
+          "recommendedFor": [
+            "Entryways and corridors",
+            "Starting inexpensively"
+          ],
+          "cautions": [
+            "Less suitable for judging quiet occupancy",
+            "Compatible hub required for remote notifications",
+            "Does not guarantee security on its own"
+          ],
+          "linkLabel": "Read more"
+        },
+        {
+          "slug": "switchbot-presence-sensor-new",
+          "name": "SwitchBot Motion Sensor Pro",
+          "shortLabel": "Account for quiet occupancy",
+          "tagline": "Radar-assisted detection for rooms where a person may remain still.",
+          "priceGuide": "¥4,980",
+          "tags": [
+            "Account for quiet occupancy"
+          ],
+          "features": [
+            "PIR, mmWave and light sensors",
+            "Can detect stationary people under suitable conditions",
+            "Adjustable absence timer and direct link to one compatible device"
+          ],
+          "recommendedFor": [
+            "Desk work or reading",
+            "Fine-tuning smart lighting"
+          ],
+          "cautions": [
+            "False readings depend on placement and sensitivity",
+            "IPX5 does not mean outdoor or submerged use",
+            "Compatible hub required for remote notifications"
+          ],
+          "linkLabel": "Read more"
+        }
+      ],
+      "recommendedTitle": "Who this guide is for",
+      "recommendedFor": [
+        "People starting automatic lighting in passageways",
+        "People who want fewer interruptions during desk work or reading"
+      ],
+      "summary": "Choose standard for motion in passageways and consider Pro for quiet occupancy. Compare total setup cost, placement and the shutoff condition.",
+      "note": "Japanese official store regular tax-inclusive prices checked December 25, 2026, around 02:00 JST. Check offers, inventory, shipping and additional equipment before buying.",
+      "ctaLabel": "Read more",
+      "imageAlt": "AI concept of a lit dark study and a fictional occupancy sensor"
     }
   },
   "ko": {
@@ -991,6 +1350,149 @@ export const trialTranslations: Record<Exclude<Locale,"ja">,Record<string,Articl
       "summary": "필수 단자와 휴대성을 우선하면 332, 카드 슬롯과 더 빠른 데이터 단자 또는 HDMI 2개가 필요하면 Nano를 살펴보세요. 포트 수보다 PC의 화면 출력 조건과 충전 요구 사항이 우선입니다.",
       "note": "2026년 12월 25일 일본 공식 일반 표시 가격(세금 포함, 배송 별도)입니다. 라쿠텐 기간 한정 할인가는 본문에 쓰지 않았으며 현재 가격·재고·색상은 판매 페이지에서 확인하세요.",
       "ctaLabel": "자세히 보기"
+    },
+    "switchbot-motion-sensor-vs-pro": {
+      "title": "가만히 앉으면 조명이 꺼질까? SwitchBot 인체감지 센서와 Pro 비교",
+      "seoTitle": "가만히 앉으면 조명이 꺼질까? SwitchBot 인체감지 센서와 Pro 비교 | R13 Picks",
+      "description": "PIR과 밀리미터파 감지의 차이, 복도와 서재, 허브 및 설치 조건을 고려해 1,500엔의 가격 차이를 비교합니다.",
+      "productType": "비교·선택 가이드",
+      "excerpt": "조명이 꺼지는 조건은 무엇일까? 공간의 사용 방식에 따라 1,500엔의 가격 차이를 생각해 봅니다.",
+      "intro": "현관이나 복도에서는 사람이 지나갈 때 조명을 켜면 편리합니다. 하지만 책을 읽거나 책상에서 일할 때는 움직임이 적어도 여전히 방에 사람이 있습니다. SwitchBot 일반 인체감지 센서와 Pro는 조명을 끌 시점을 판단하는 방식에서도 차이가 납니다. 2026년 12월 25일 일본 제조사 제품 정보와 지원 문서를 확인한 편집 비교입니다. 실제 감지 정확도나 절전량을 측정하지 않았으며 첫 사진은 실물 제품 사진이 아닌 AI 생성 사용 이미지입니다.",
+      "pointsTitle": "구매 전 체크리스트",
+      "points": [
+        "통행 감지와 조용한 재실 감지 중 필요한 것을 확인하세요.",
+        "조명과 허브의 호환성을 확인하세요.",
+        "실제 공간에서 오감지와 소등 시간을 조정하세요."
+      ],
+      "sectionsTitle": "사용할 공간에 맞춰 선택하기",
+      "sections": [
+        {
+          "title": "01 | 현관과 복도에는 일반 모델",
+          "body": "사람이 주로 지나가는 곳에서는 PIR(수동 적외선) 움직임 감지가 충분할 수 있습니다. 오래 가만히 머무는 공간에서는 움직임이 없다는 사실이 사람이 없다는 뜻은 아닙니다. 일반 모델을 고를 때는 조명이 꺼지는 조건과 실제 체류 시간을 함께 고려하세요."
+        },
+        {
+          "title": "02 | 서재와 독서 공간에는 Pro",
+          "body": "Pro는 PIR과 밀리미터파 레이더를 함께 사용해 움직임이 적은 사람도 감지하도록 설계됐습니다. 제조사 지원 문서에 따르면 적절한 설치 조건에서 5m 이내의 정지 인물을 감지할 수 있습니다. 최대 움직임 감지 거리와 정지 인물 인식은 서로 다르며, 설치 위치나 움직이는 물체로 인해 오감지가 발생할 수 있습니다."
+        },
+        {
+          "title": "03 | 조명이 꺼지는 시간을 조절하기",
+          "body": "Pro의 미감지 판정 타이머는 5초부터 3분까지 설정할 수 있습니다. 제조사는 일반적으로 15초나 30초를 권장하며, 너무 짧으면 사람이 있는데도 미감지로 판단할 수 있다고 안내합니다. 처음에는 여유 있는 시간으로 설정한 뒤 실제 사용 중 조명이 꺼지거나 오래 켜지는 상황을 확인해 조절하세요. 평소의 수동 스위치도 이용할 수 있도록 두는 것이 좋습니다."
+        },
+        {
+          "title": "04 | 허브, 설치 장소, 배터리까지 확인",
+          "body": "두 모델 모두 외출 중 스마트폰 알림을 받으려면 호환 허브가 필요합니다. Pro는 호환 SwitchBot 블루투스 기기 한 대와 직접 연결할 수 있지만 여러 기기나 원격 기능의 조건은 다릅니다. Pro는 IPX5 등급이지만 실외 사용 및 침수는 불가합니다. 움직이는 커튼·식물·선풍기를 피해 설치하고 구조를 바꾼 뒤 감도를 조정하는 것이 좋습니다. 두 모델 모두 AAA 알칼리 건전지 2개를 사용합니다. Pro의 약 2년 수명은 제조사 시험 조건에 따른 수치로 실제 사용 환경에 따라 달라집니다."
+        },
+        {
+          "title": "05 | 1,500엔을 더 지불할 가치가 있는 경우",
+          "body": "일본 공식 판매처 정가는 일반 3,480엔, Pro 4,980엔입니다. 통행 중심이라면 일반 모델이 경제적입니다. 움직임이 적은 시간까지 재실 판단에 포함하고 싶다면 Pro의 기능을 검토할 만합니다. 조명, 허브, 배터리, 설치 용품까지 총비용을 따져 보세요. 두 모델 모두 단독으로 방범이나 돌봄의 안전을 보장하지는 않습니다."
+        }
+      ],
+      "overviewTitle": "비교 모델",
+      "comparisonTable": {
+        "title": "두 모델 비교 (제조사 세금 포함 정가)",
+        "headers": [
+          "항목",
+          "인체감지 센서",
+          "인체감지 센서 Pro"
+        ],
+        "rows": [
+          [
+            "공식 정가(세금 포함)",
+            "3,480엔",
+            "4,980엔"
+          ],
+          [
+            "감지 방식",
+            "PIR·밝기",
+            "PIR+밀리미터파·밝기"
+          ],
+          [
+            "추천 공간",
+            "현관·복도",
+            "서재·독서 공간"
+          ],
+          [
+            "전원",
+            "AAA 알칼리 2개",
+            "AAA 알칼리 2개"
+          ],
+          [
+            "원격 알림",
+            "호환 허브 필요",
+            "호환 허브 필요"
+          ],
+          [
+            "설치 조건",
+            "건조한 실내",
+            "IPX5, 실외·침수 불가"
+          ]
+        ]
+      },
+      "picksTitle": "제품별 특징",
+      "pickFeaturesLabel": "주요 사양과 장점",
+      "pickRecommendedLabel": "추천 대상",
+      "pickCautionLabel": "한계와 주의점",
+      "picks": [
+        {
+          "slug": "switchbot-motion-sensor-new",
+          "name": "SwitchBot 인체감지 센서",
+          "shortLabel": "통행 감지부터 시작",
+          "tagline": "사람이 지나가는 곳의 조명 자동화를 시작하기 좋은 모델.",
+          "priceGuide": "3,480엔",
+          "tags": [
+            "통행 감지부터 시작"
+          ],
+          "features": [
+            "PIR 움직임 및 밝기 감지",
+            "AAA 알칼리 건전지 2개",
+            "호환 허브와 조명을 이용한 자동화"
+          ],
+          "recommendedFor": [
+            "현관이나 복도",
+            "부담 없이 자동화를 시험하려는 사람"
+          ],
+          "cautions": [
+            "움직임이 적은 재실 판정에는 제한",
+            "원격 알림은 호환 허브 필요",
+            "단독으로 방범을 보장하지 않음"
+          ],
+          "linkLabel": "자세히 보기"
+        },
+        {
+          "slug": "switchbot-presence-sensor-new",
+          "name": "SwitchBot 인체감지 센서 Pro",
+          "shortLabel": "정적인 재실 상태도 감지",
+          "tagline": "움직임이 적은 사람의 재실 판정을 보완하는 레이더 지원 모델.",
+          "priceGuide": "4,980엔",
+          "tags": [
+            "정적인 재실 상태도 감지"
+          ],
+          "features": [
+            "PIR·밀리미터파·밝기 센서",
+            "적절한 조건에서 정지 인물 감지",
+            "미감지 타이머와 호환 기기 1대 직접 연결"
+          ],
+          "recommendedFor": [
+            "독서나 책상 작업 중 조명이 꺼지는 문제를 줄이고 싶은 사람",
+            "스마트 조명을 세밀하게 조절하려는 사람"
+          ],
+          "cautions": [
+            "설치 위치나 감도에 따라 오감지 가능",
+            "IPX5라도 실외 사용·침수 불가",
+            "원격 알림은 호환 허브 필요"
+          ],
+          "linkLabel": "자세히 보기"
+        }
+      ],
+      "recommendedTitle": "이 글이 도움이 되는 분",
+      "recommendedFor": [
+        "복도와 현관 조명 자동화를 시작하려는 분",
+        "책상 작업이나 독서 중 조명이 꺼지는 문제를 줄이려는 분"
+      ],
+      "summary": "통행 감지는 일반 모델, 정적인 재실 판정도 필요하다면 Pro를 검토하세요. 설치 환경과 조명·허브를 포함한 총비용, 소등 조건을 비교하는 것이 중요합니다.",
+      "note": "2026년 12월 25일 02시경 일본 공식 판매처의 세금 포함 정가 기준. 할인, 재고, 배송비 및 추가 기기는 구매 전 확인하세요.",
+      "ctaLabel": "자세히 보기",
+      "imageAlt": "조명이 켜진 어두운 서재와 가상의 재실 감지 센서 AI 이미지"
     }
   },
   "zh": {
@@ -1285,6 +1787,149 @@ export const trialTranslations: Record<Exclude<Locale,"ja">,Record<string,Articl
       "summary": "基础连接、便携性优先选332；需要读卡、更高数据速率上限或双HDMI时考虑Nano。电脑的显示输出条件及供电需求比接口数量更重要。",
       "note": "2026年12月25日（日本时间）核对的日本官网普通含税标价，不含运费。本文不采用乐天限时折扣价。实时价格、颜色与库存请以销售页面为准。",
       "ctaLabel": "查看详情"
+    },
+    "switchbot-motion-sensor-vs-pro": {
+      "title": "静坐时灯会突然熄灭？SwitchBot 人体感应器与 Pro 选购比较",
+      "seoTitle": "静坐时灯会突然熄灭？SwitchBot 人体感应器与 Pro 选购比较 | R13 Picks",
+      "description": "比较 PIR 与毫米波感应，结合玄关、走廊和书房场景、网关与安装条件，分析 1,500 日元价差。",
+      "productType": "比较与选购",
+      "excerpt": "照明何时关闭？从空间的实际使用场景来判断 1,500 日元价差是否值得。",
+      "intro": "在人经过玄关或走廊时自动开灯很方便。但阅读或办公的人可能长时间动作很少，单靠移动判断是否有人并不总是合适。SwitchBot 普通人体感应器与 Pro 的差别，也体现在何时关灯。本文依据 2026 年 12 月 25 日查阅的日本官方产品和支持资料撰写，未做实机精度或节电量测试。首图为 AI 生成的使用场景示意，并非产品实拍。",
+      "pointsTitle": "购买前检查清单",
+      "points": [
+        "确认需要通行感应还是安静在室判断。",
+        "核对照明设备及网关兼容性。",
+        "在实际房间调节误判和关灯延时。"
+      ],
+      "sectionsTitle": "按使用空间选择",
+      "sections": [
+        {
+          "title": "01｜玄关和走廊先考虑普通款",
+          "body": "在人主要经过的区域，PIR（被动红外）移动检测可能已足够。在长时间静坐的房间中，没有移动不等于没有人。选择普通款时，应先考虑关灯判定条件及日常停留时间。"
+        },
+        {
+          "title": "02｜书房和阅读区考虑 Pro",
+          "body": "Pro 将 PIR 与毫米波雷达结合，用于检测动作较少的人。官方支持资料说明，在合适安装条件下，可检测 5 米范围内静止的人。最大移动检测距离与静止人员判定并不是同一概念，安装位置和移动物体均可能导致误判，也不能保证每次都正确识别在室状态。"
+        },
+        {
+          "title": "03｜关灯延时影响实际体验",
+          "body": "Pro 的未检测判定计时器可设为 5 秒至 3 分钟。官方建议普通场景使用 15 秒或 30 秒，并指出过短的延时可能误判房间无人。初次使用宜留出余量，再观察人在室时是否关灯、离室后是否持续亮灯，并调整设置。保留常规手动开关。"
+        },
+        {
+          "title": "04｜网关、安装位置与电池都要考虑",
+          "body": "两款产品要在外出时接收手机通知，均需兼容网关。Pro 可直接连接一台兼容 SwitchBot 蓝牙设备，但多设备及远程联动条件不同。Pro 达到 IPX5，不能用于室外或浸水；应避开移动的窗帘、植物和风扇，房间布局变化后重新调整灵敏度。两款均使用两节 AAA 碱性电池。Pro 约两年的续航基于官方实验条件，实际电池寿命可能不同。"
+        },
+        {
+          "title": "05｜什么时候值得多花 1,500 日元",
+          "body": "日本官方商店常规显示价为普通款 3,480 日元、Pro 4,980 日元。以通行为主，普通款更经济；想兼顾安静在室的时段，则可考虑 Pro。应比较灯具、网关、电池和安装用品的总成本。两款都不应被单独依赖来保证安防或看护安全。"
+        }
+      ],
+      "overviewTitle": "比较型号",
+      "comparisonTable": {
+        "title": "两款型号对比（官方常规含税价）",
+        "headers": [
+          "比较项",
+          "人体感应器",
+          "人体感应器 Pro"
+        ],
+        "rows": [
+          [
+            "官方常规含税价",
+            "3,480 日元",
+            "4,980 日元"
+          ],
+          [
+            "检测方式",
+            "PIR、明暗",
+            "PIR + 毫米波、明暗"
+          ],
+          [
+            "适用场景",
+            "玄关、走廊",
+            "书房、阅读区"
+          ],
+          [
+            "供电",
+            "2 节 AAA 碱性电池",
+            "2 节 AAA 碱性电池"
+          ],
+          [
+            "远程通知",
+            "需兼容网关",
+            "需兼容网关"
+          ],
+          [
+            "使用环境",
+            "干燥室内",
+            "IPX5，不可室外使用或浸水"
+          ]
+        ]
+      },
+      "picksTitle": "单款产品特点",
+      "pickFeaturesLabel": "主要规格与优点",
+      "pickRecommendedLabel": "适合人群",
+      "pickCautionLabel": "不适合人群与注意事项",
+      "picks": [
+        {
+          "slug": "switchbot-motion-sensor-new",
+          "name": "SwitchBot 人体感应器",
+          "shortLabel": "从通行检测入手",
+          "tagline": "适合在人经过的空间开始尝试自动照明。",
+          "priceGuide": "3,480 日元",
+          "tags": [
+            "从通行检测入手"
+          ],
+          "features": [
+            "PIR 移动与环境明暗检测",
+            "两节 AAA 碱性电池",
+            "与兼容网关及照明设备联动"
+          ],
+          "recommendedFor": [
+            "玄关与走廊",
+            "希望低成本尝试自动化的人"
+          ],
+          "cautions": [
+            "对动作很少的在室状态判定有限",
+            "远程通知需兼容网关",
+            "无法单独保证安防"
+          ],
+          "linkLabel": "查看详情"
+        },
+        {
+          "slug": "switchbot-presence-sensor-new",
+          "name": "SwitchBot 人体感应器 Pro",
+          "shortLabel": "兼顾安静在室",
+          "tagline": "毫米波辅助判断动作很少的人员在室状态。",
+          "priceGuide": "4,980 日元",
+          "tags": [
+            "兼顾安静在室"
+          ],
+          "features": [
+            "PIR、毫米波与明暗传感器",
+            "合适条件下支持静止人员检测",
+            "可调未检测延时，可直连一台兼容设备"
+          ],
+          "recommendedFor": [
+            "希望减少阅读或办公时误关灯的人",
+            "想细致调整智能照明的人"
+          ],
+          "cautions": [
+            "安装位置和灵敏度可能影响误判",
+            "IPX5 不代表可以室外使用或浸水",
+            "远程通知需兼容网关"
+          ],
+          "linkLabel": "查看详情"
+        }
+      ],
+      "recommendedTitle": "本文适合谁",
+      "recommendedFor": [
+        "想开始走廊或玄关自动照明的人",
+        "想减少阅读或办公时误关灯的人"
+      ],
+      "summary": "通行检测可以先选普通款，如果还希望判断安静在室的时段，可考虑 Pro。应比较总成本、安装环境以及关灯条件。",
+      "note": "价格为日本官方店 2026 年 12 月 25 日 02 时左右常规含税标价。下单前请确认活动、库存、运费及额外配件。",
+      "ctaLabel": "查看详情",
+      "imageAlt": "照明开启的深色书房与虚构在室传感器的 AI 场景示意"
     }
   }
 };
@@ -1348,6 +1993,66 @@ const trialSources: Record<string,Record<Locale,string>> = {
     "en": "Anker Direct on Rakuten | A210B",
     "ko": "Anker Direct 라쿠텐점 | A210B",
     "zh": "Anker Direct 乐天店｜A210B"
+  },
+  "https://www.switchbot.jp/products/switchbot-motion-sensor": {
+    "ja": "標準モデルの公式製品情報",
+    "en": "Standard model | official Japanese product information",
+    "ko": "일반 모델 | 일본 공식 제품 정보",
+    "zh": "普通款｜日本官网产品信息"
+  },
+  "https://www.switchbot.jp/products/switchbot-presence-sensor": {
+    "ja": "Proの公式製品情報",
+    "en": "Pro | official Japanese product information",
+    "ko": "Pro | 일본 공식 제품 정보",
+    "zh": "Pro｜日本官网产品信息"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/35613669345815-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AF%E3%81%98%E3%81%A3%E3%81%A8%E7%AB%8B%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E4%BA%BA%E3%82%92-%E4%BA%BA%E7%89%A9%E6%A4%9C%E5%87%BA-%E3%81%AB%E5%88%A4%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99%E3%81%8B": {
+    "ja": "Proの静止者検知の条件",
+    "en": "Stationary-person detection",
+    "ko": "정지 인물 감지 조건",
+    "zh": "静止人员检测条件"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/35589869028887-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E6%9C%AA%E6%A4%9C%E5%87%BA%E5%88%A4%E5%AE%9A%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%A8%E3%81%AF%E3%81%AA%E3%82%93%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B": {
+    "ja": "未検出判定タイマー",
+    "en": "Absence detection timer",
+    "ko": "미감지 판정 타이머",
+    "zh": "未检测判定计时器"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/35160513200663-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%82%92%E5%B1%8B%E5%A4%96%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B": {
+    "ja": "屋外使用不可",
+    "en": "Outdoor installation limitations",
+    "ko": "실외 설치 제한",
+    "zh": "室外安装限制"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/35160522322199-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%82%92%E3%83%88%E3%82%A4%E3%83%AC%E3%81%AB%E8%A8%AD%E7%BD%AE%E3%81%97%E3%81%A6%E3%81%84%E3%81%84%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B": {
+    "ja": "水回り・カメラ非搭載に関する公式案内",
+    "en": "Water exposure and no camera",
+    "ko": "물에 대한 주의 및 카메라 미탑재",
+    "zh": "水接触注意事项及无摄像头"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/13509445596439-%E5%8B%95%E4%BD%93%E6%A4%9C%E7%9F%A5%E3%82%92%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AB-%E5%8D%B3%E6%99%82%E3%81%AB%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%B8%E9%80%9A%E7%9F%A5%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E5%8D%98%E5%93%81%E3%81%A7%E5%AE%9F%E7%8F%BE%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B": {
+    "ja": "標準モデルの通知条件",
+    "en": "Standard model notification requirements",
+    "ko": "일반 모델 알림 조건",
+    "zh": "普通款通知条件"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/35160677886743-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E9%80%9A%E7%9F%A5%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95": {
+    "ja": "Proの通知条件",
+    "en": "Pro notification requirements",
+    "ko": "Pro 알림 조건",
+    "zh": "Pro 通知条件"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/46065558891287-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E9%9B%BB%E6%B1%A0%E3%81%AF%E3%81%A9%E3%81%AE%E3%81%8F%E3%82%89%E3%81%84%E6%8C%81%E3%81%A1%E3%81%BE%E3%81%99%E3%81%8B": {
+    "ja": "Proの電池寿命の試験条件",
+    "en": "Pro battery test conditions",
+    "ko": "Pro 배터리 시험 조건",
+    "zh": "Pro 电池测试条件"
+  },
+  "https://support.switch-bot.com/hc/ja/articles/35589886593943-%E3%81%84%E3%81%A4%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89-%E4%BA%BA%E6%84%9F%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCPro%E3%81%AE%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E6%84%9F%E5%BA%A6%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4%E3%82%92%E4%BD%BF%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B": {
+    "ja": "Proの感度調整",
+    "en": "Pro sensitivity calibration",
+    "ko": "Pro 감도 조정",
+    "zh": "Pro 灵敏度调节"
   }
 };
 export function trialSourceLabel(url:string,locale:Locale,original:string){return trialSources[url]?.[locale]??original;}
