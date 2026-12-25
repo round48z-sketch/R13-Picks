@@ -527,7 +527,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
       ],
       rows: [
         ["UGREEN 55897", "USB-C 포트 최대 65W / 내장 케이블 최대 60W", "되감기식 USB-C 케이블 × 1, USB-C × 1, USB-A × 1", "GaN(GaN Infinity)", "○(약 0.69m·8단계 조절)", "—", "크기는 판매처에 확인", "약 290g", "케이블 내장 + USB-C·USB-A 포트", "케이블을 줄이고 싶은 출장·여행"],
-        ["tama's PR-APC265C", "최대 65W", "되감기식 USB-C 케이블 내장, USB-C × 1", "GaN", "○(되감기식)", "90° 회전식", "—", "—", "AC100V~240V 대응", "케이블을 줄이고 싶은 출장·여행"],
+        ["tama's PR-APC265C", "단독 최대 65W / 2대 동시 합계 57W", "되감기식 USB-C 케이블 내장, USB-C × 1", "GaN", "○(되감기식)", "90° 회전식", "약 31.5 × 50 × 67mm (케이블·플러그 제외)", "약 135g", "AC100V~240V 대응", "케이블을 줄이고 싶은 출장·여행"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "GaN II", "—", "접이식(90도 스윙)", "약 45.2 × 38.1 × 43.8mm", "약 98g", "1포트의 심플한 구성·사용 가능 지역은 일본", "국내 출장·1포트로 노트북까지"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W(USB-C 단일 포트 이용 시)", "USB-C × 2, USB-A × 1", "Anker GaN II", "—", "접이식", "약 38 × 29 × 66mm(플러그부 제외)", "약 130g", "3포트·입력 100-240V", "노트북과 스마트폰을 1대로 정리하는 출장"],
         ["UGREEN 65W GaN 충전기", "최대 65W(복수 포트 사용 시 배분)", "USB-C × 2, USB-A × 1", "GaN", "—", "접이식", "—", "—", "3포트·입력 100-240V", "노트북과 스마트폰을 1대로 정리하는 출장"],
@@ -596,7 +596,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
       },
       {
         title: "크기·무게",
-        body: "단품 기사에서 확인할 수 있는 무게는 ELECOM EC-AC8565WH 약 98g, ELECOM MPA-ACCP20WF 약 100g, Anker A2667 약 130g, UGREEN 55897 약 290g입니다. tama's PR-APC265C, UGREEN 65W GaN 충전기, UGREEN Nexode 65W 35530의 크기·무게는 판매 페이지에서 확인하세요. 소형 USB-C 충전기를 찾는다면 크기 수치와 함께 가지고 다니는 케이블을 포함한 전체 짐으로 비교하면 고르기 쉬워집니다.",
+        body: "단품 기사에서 확인할 수 있는 무게는 ELECOM EC-AC8565WH 약 98g, ELECOM MPA-ACCP20WF 약 100g, Anker A2667 약 130g, UGREEN 55897 약 290g입니다. tama's PR-APC265C는 약 135g, 약 31.5 × 50 × 67mm(케이블·AC 플러그 제외)입니다. UGREEN 65W GaN 충전기와 UGREEN Nexode 65W 35530의 크기·무게는 판매 페이지에서 확인하세요. 소형 USB-C 충전기를 찾는다면 크기 수치와 함께 가지고 다니는 케이블을 포함한 전체 짐으로 비교하면 고르기 쉬워집니다.",
       },
       {
         title: "짐을 줄이기 쉬운 구성",
@@ -636,12 +636,13 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         priceGuide: "가격은 판매 페이지에서 확인",
         tags: ["케이블 내장", "65W", "90° 회전식 플러그"],
         features: [
+          "약 135g / 최장 약 70cm",
           "되감기식 USB-C 케이블 내장, USB-C 포트 × 1",
           "USB Power Delivery 대응, 최대 65W, GaN 채용",
           "90° 회전식 AC 플러그, AC100V~240V 대응",
         ],
         recommendedFor: ["충전기와 USB-C 케이블을 함께 가지고 다니고 싶은 분", "검은색의 심플한 충전기를 고르고 싶은 분"],
-        cautions: ["USB-A 포트는 없음", "크기·무게와 동시 사용 시 출력은 판매 페이지에서 확인"],
+        cautions: ["2대 동시 사용 시 내장 케이블 45W + USB-C 포트 12W (합계 최대 57W)", "USB-A 포트는 없음", "크기·무게와 동시 사용 시 출력은 판매 페이지에서 확인"],
         linkLabel: "자세히 보기",
       },
       {
@@ -768,7 +769,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
       rows: [
         ["ELECOM MPA-ACCP20WF", "USB-C 20W / USB-A 12W(합계 32W)", "USB-C × 1, USB-A × 1", "1", "있음", "○(PD 3.0)", "—", "—", "—", "2대 동시 충전·접이식 플러그·약 100g", "스마트폰·태블릿 중심"],
         ["ELECOM EC-AC8565WH", "65W", "USB-C × 1", "1", "없음", "○", "○", "GaN II", "—", "1포트·접이식 플러그·약 98g", "1포트로 심플하게·노트북"],
-        ["tama's PR-APC265C", "최대 65W", "감김식 USB-C 케이블 내장, USB-C × 1", "1(+내장 USB-C 케이블)", "없음", "○", "—", "GaN", "○(감김식)", "90° 회전식 AC 플러그·AC100V~240V", "케이블 내장·휴대"],
+        ["tama's PR-APC265C", "단독 최대 65W / 2대 동시 합계 57W", "감김식 USB-C 케이블 내장, USB-C × 1", "1(+내장 USB-C 케이블)", "없음", "○", "○", "GaN", "○(감김식)", "90° 회전식 AC 플러그·AC100V~240V", "케이블 내장·휴대"],
         ["UGREEN 65W GaN 충전기", "최대 65W(여러 포트 사용 시 배분)", "USB-C × 2, USB-A × 1", "2", "있음", "○(PD 3.0)", "○", "GaN", "—", "Quick Charge 지원·접이식 플러그", "노트북과 스마트폰 병용"],
         ["Anker PowerPort III 3-Port 65W Pod A2667", "65W(USB-C 단일 포트 이용 시)", "USB-C × 2, USB-A × 1", "2", "있음", "○", "○", "Anker GaN II", "—", "PowerIQ 3.0(Gen2)·접이식 플러그·약 130g", "노트북과 스마트폰 병용·출장"],
         ["UGREEN Nexode 65W 35530", "합계 최대 65W(USB-C1 / USB-C2 단일 포트 시 65W)", "USB-C × 3, USB-A × 1", "3", "있음", "○(PD 3.0)", "○", "GaN(GaNInfinity)", "—", "4포트·접이식 플러그", "여러 기기 한꺼번에 충전·데스크"],
@@ -902,12 +903,13 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         priceGuide: "가격은 판매 페이지에서 확인",
         tags: ["65W", "케이블 내장", "GaN"],
         features: [
+          "약 135g / 최장 약 70cm",
           "감김식 USB-C 케이블 내장, USB-C 포트 × 1",
           "USB Power Delivery 지원, 최대 65W, GaN 채택",
           "90° 회전식 AC 플러그, AC100V~240V 지원",
         ],
         recommendedFor: ["충전기와 USB-C 케이블을 함께 들고 다니고 싶은 분", "검고 심플한 충전기를 고르고 싶은 분"],
-        cautions: ["USB-A 포트 없음", "동시 사용 시 출력과 크기·무게는 판매 페이지에서 확인"],
+        cautions: ["2대 동시 사용 시 내장 케이블 45W + USB-C 포트 12W (합계 최대 57W)", "USB-A 포트 없음", "동시 사용 시 출력과 크기·무게는 판매 페이지에서 확인"],
         linkLabel: "자세히 보기",
       },
       {
@@ -1768,7 +1770,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         ["EWINE 계열 트랙볼 마우스", "트랙볼 마우스", "PC 조작", "2.4GHz / Bluetooth 5.0·3.0", "약 135.31 × 98.92 × 45.55mm", "3대 연결·5단계 DPI·7버튼·저소음 설계", "공간 절약·여러 기기"],
         ["Logicool G203 LIGHTSYNC G203-BK", "유선 게이밍 마우스", "PC 조작·게임", "유선(USB)", "62.15 × 38.2 × 116.6mm", "200~8,000dpi·6버튼·LIGHTSYNC RGB", "게임·일상 사용"],
         ["tama's PR-AP160UC3", "콘센트 충전기", "충전", "USB-C 3포트 / USB-A 1포트", "판매 페이지에서 확인", "USB PD 100W·GaN·접이식 플러그", "데스크 주변·여러 기기 충전"],
-        ["tama's PR-APC265C", "콘센트 충전기", "충전", "감기식 USB-C 케이블 내장 / USB-C 1포트", "판매 페이지에서 확인", "USB PD 최대 65W·GaN·90° 회전식 AC 플러그", "휴대·출장"],
+        ["tama's PR-APC265C", "콘센트 충전기", "충전", "감기식 USB-C 케이블 내장 / USB-C 1포트", "판매 페이지에서 확인", "단독 최대 65W / 2대 동시 합계 57W·GaN·90° 회전식 AC 플러그·약 135g", "휴대·출장"],
         ["tama's PR-WC64", "무선 충전기", "충전", "Qi2 무선 충전 / USB-C 직결 케이블(약 1.5m)", "판매 페이지에서 확인", "최대 15W·마그넷식·접이식 스탠드", "데스크 주변·스마트폰 충전"],
         ["RORRY CharmGo T1", "보조배터리", "충전", "USB-C 케이블(입출력)", "판매 페이지에서 확인", "10000mAh·최대 30W·키홀더 포함", "휴대·외출 중"],
       ],
@@ -1898,12 +1900,13 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
         priceGuide: "게재 시점에 1만 엔 이하 판매 확인(최신 가격은 판매 페이지에서 확인)",
         tags: ["USB 충전기", "65W", "케이블 내장"],
         features: [
+          "약 135g / 최장 약 70cm",
           "감기식 USB-C 케이블 내장, USB-C 포트 1포트",
           "USB Power Delivery 대응, 최대 65W",
           "GaN(질화갈륨) 채용, 90° 회전식 AC 플러그, AC100V~240V 대응",
         ],
         recommendedFor: ["충전기와 USB-C 케이블을 따로 들고 다니는 구성을 줄이고 싶은 사람", "출장이나 외출 중에 노트북 등을 충전하고 싶은 사람"],
-        cautions: ["해외에서 사용할 경우 국가나 지역에 따라 변환 플러그가 필요할 수 있음"],
+        cautions: ["2대 동시 사용 시 내장 케이블 45W + USB-C 포트 12W (합계 최대 57W)", "해외에서 사용할 경우 국가나 지역에 따라 변환 플러그가 필요할 수 있음"],
         linkLabel: "자세히 보기",
       },
       {
@@ -8904,7 +8907,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     productType: "콘센트 충전기",
     excerpt: "감아서 수납하는 USB-C 케이블을 내장한, 블랙 65W 충전기.",
     intro:
-      "타마 전자공업의 tama's PR-APC265C는 감아서 수납하는 USB-C 케이블을 내장한 USB Power Delivery 대응 충전기입니다. 최대 65W, GaN(질화갈륨) 채용, USB-C 포트, 90° 회전식 AC 플러그를 갖추고 있습니다. 제조사에서는 노트북, 스마트폰, 태블릿, 게임기 등의 충전 용도로 안내하고 있습니다. 블랙 기조의 심플한 외관으로, 충전기와 USB-C 케이블을 따로 들고 다니는 구성을 줄일 수 있는 제품입니다. 최신 정보는 판매 페이지에서 확인해 주세요.",
+      "타마 전자공업의 tama's PR-APC265C는 감아서 수납하는 USB-C 케이블을 내장한 USB Power Delivery 대응 충전기입니다. 최대 65W, GaN(질화갈륨) 채용, USB-C 포트, 90° 회전식 AC 플러그를 갖추고 있습니다. 제조사에서는 노트북, 스마트폰, 태블릿, 게임기 등의 충전 용도로 안내하고 있습니다. 블랙 기조의 심플한 외관으로, 충전기와 USB-C 케이블을 따로 들고 다니는 구성을 줄일 수 있는 제품입니다. 최신 정보는 판매 페이지에서 확인해 주세요. 제조사 사양은 약 135g, 내장 케이블은 최장 약 70cm입니다. 단독 사용 시 케이블과 포트 모두 최대 65W이며, 동시 사용 시 내장 케이블 45W와 포트 12W(합계 최대 57W)로 나뉩니다.",
     pointsTitle: "PR-APC265C의 특징",
     points: [
       "USB Power Delivery 대응, 최대 65W",
