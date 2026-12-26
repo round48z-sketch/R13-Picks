@@ -14,27 +14,27 @@ export const affiliateLinks: Record<string, string> = {
   "wasser90-led-clamp-light":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fwasser90%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frennkou-syouji%2Fi%2F10019527%2F",
   "led-deco-light-001":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fdeko0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frennkou-syouji%2Fi%2F10000068%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fdeko0001%2F",
   "wasser27-led-desk-light":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fskywym%2Fwasser27%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fskywym%2Fi%2F10002497%2F",
   "wasser39-led-clamp-light":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fwasser39%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frennkou-syouji%2Fi%2F10007887%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fwasser39%2F",
   "lit000101-desk-lamp":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fgekiyasukaguya%2Flit000101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgekiyasukaguya%2Fi%2F10025595%2F",
   "sanwa-direct-800-led079":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanwadirect%2F800-led079%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanwadirect%2Fi%2F10102048%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanwadirect%2F800-led079%2F",
   "atrise-y0662-led-desk-light":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fy0662%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-risecreation%2Fi%2F10004386%2F",
   "elecom-ec-ac8565wh-65w-charger":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550305549%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Felecom%2Fi%2F10064053%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550305549%2F",
   "ugreen-55897-65w-retractable-charger":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F55897%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fugreen-gear%2Fi%2F10001407%2F",
   "ugreen-nexode-65w-35530":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F35530%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fugreen-gear%2Fi%2F10000948%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F35530%2F",
   "elecom-mpa-accp20wf":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550215053%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Felecom%2Fi%2F10055834%2F",
   "case-by-case-fast-charging-cable-1000":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcase-by-case%2F1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcase-by-case%2Fi%2F10002065%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcase-by-case%2F1000%2F",
   "anker-powerport-iii-3-port-65w-pod-a2667":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa2667%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10001085%2F",
   "ugreen-65w-gan-charger-10334":
@@ -46,33 +46,33 @@ export const affiliateLinks: Record<string, string> = {
   "lad-weather-lad024":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla-vague%2Flad024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla-vague%2Fi%2F10521138%2F",
   "lad-weather-lad017":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla-vague%2Flad017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla-vague%2Fi%2F10520677%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla-vague%2Flad017%2F",
   "salvatore-marra-sm15116":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhstyle%2Fitem-51720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhstyle%2Fi%2F10160684%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhstyle%2Fitem-51720%2F",
   "olevs-os2892":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fidealstore%2Fos2892%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fidealstore%2Fi%2F10002894%2F",
   "salvatore-marra-sm16110":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcameron%2Fsm13102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcameron%2Fi%2F10008499%2F",
   "seiko-prospex-sbej029":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanaple%2Fsbej029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnanaple%2Fi%2F10152095%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanaple%2Fsbej029%2F",
   "spqr-ventuno-pr":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ff202045-okaya%2Fo-019025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff202045-okaya%2Fi%2F10000323%2F",
   "rolex-submariner-16610-u-16610-14":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-rasin%2Fu-16610-14%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-rasin%2Fi%2F10042926%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-rasin%2Fu-16610-14%2F",
   "pcastore-mini-mouse-10002930":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpcastore%2F10002930%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpcastore%2Fi%2F10006553%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpcastore%2F10002930%2F",
   "elecom-m-k6urbk-rs":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-express%2F4953103553859%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-express%2Fi%2F10537749%2F",
   "buffalo-bsmbu308gr":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4950190365785%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F10978322%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4950190365785%2F",
   "elecom-m-y8ubbk":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonan%2F4953103373143v%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonan%2Fi%2F11322523%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonan%2F4953103373143v%2F",
   "elecom-m-xgl30ubskabk":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550298995%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Felecom%2Fi%2F10062842%2F",
   "sanwa-400-ma096":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanwadirect%2F400-ma096%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanwadirect%2Fi%2F10090880%2F",
   "blenck-sb-a100":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Faskrtech%2Fa100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faskrtech%2Fi%2F10000437%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Faskrtech%2Fa100%2F",
   "sanwa-400-ma124bk":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanwadirect%2F400-ma124bk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanwadirect%2Fi%2F10094544%2F",
   "sanwa-400-mawbt207":
@@ -86,47 +86,21 @@ export const affiliateLinks: Record<string, string> = {
   "logicool-m240gr":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Flogicool%2Fm240gr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flogicool%2Fi%2F10000536%2F",
   "ewine-trackball-100938":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fezone%2F100938%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fezone%2Fi%2F10001705%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fezone%2F100938%2F",
   "wayetto-wtms0001":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwayetto%2Fwtms0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwayetto%2Fi%2F10000005%2F",
   "blenck-q23":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Faskrtech%2Fq23%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faskrtech%2Fi%2F10000300%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Faskrtech%2Fq23%2F",
   "sanwa-direct-400-ma097":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fzzap%2Fs-b07cyqpzcq-20260713%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzzap%2Fi%2F10068069%2F",
   "panasonic-lets-note-cf-sv9-refurbished":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Fpanasonic-lets-note-cf-sv9",
+    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BW0YB&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Fpanasonic-lets-note-cf-sv9",
   "fujitsu-lifebook-u9312-k-refurbished":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook-u9312-k",
+    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BW0YB&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook-u9312-k",
   "fujitsu-lifebook-u9311x-f-refurbished":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook-u9311-xf",
+    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BW0YB&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook-u9311-xf",
   "fujitsu-lifebook-refurbished":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook",
-  "acer-vg270s6bmix":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-vg270s6bmix",
-  "acer-extensa-15-ex215-24-a38u":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-ex215-24-a38u",
-  "acer-chromebook-315-cb315-7h-h18p":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-cb315-7h-h18p",
-  "acer-pm161qta1bmiuux":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-pm161qta1bmiuux",
-  "acer-ek271p6bi":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-ek271p6bi",
-  "acer-ek241ygbmix":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-23-8-ek241ygbmix",
-  "acer-nitro-16s-ai-an16s-61-f93z57t":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-an16s-61-f93z57t",
-  "acer-swift-air-16-sfa16-61m-n73y":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-sfa16-61m-n73y",
-  "acer-aspire-lite-15-al15-74p-n76y":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-al15-74p-n76y",
-  "tamas-te015":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fte015%2F",
-  "rede-suhada":
-    "https://px.a8.net/svt/ejp?a8mat=4BCDBG+19UGOA+4KJC+NT4HD&a8ejpredirect=https%3A%2F%2Fchouchou-shop.jp%2Fproducts%2Frede-suhada",
-  "rede-hairstraight":
-    "https://px.a8.net/svt/ejp?a8mat=4BCDBG+19UGOA+4KJC+NT4HD&a8ejpredirect=https%3A%2F%2Fchouchou-shop.jp%2Fproducts%2Frede-hairstraight",
-  "rede-hairdry-plus":
-    "https://px.a8.net/svt/ejp?a8mat=4BCDBG+19UGOA+4KJC+NT4HD&a8ejpredirect=https%3A%2F%2Fchouchou-shop.jp%2Fproducts%2Frede-hairdry",
+    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BW0YB&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook",
   "olivia-burton-3d-flower-midi-gold-black-leather":
     "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000222",
   "brillamico-late-31mm-black-silver-leather-belt":
@@ -157,8 +131,6 @@ export const affiliateLinks: Record<string, string> = {
     "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKV3E+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fze500-asmr-jp",
   "final-ze300":
     "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKV3E+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fze300",
-  "tamas-tbs86k":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Ftbs86k%2F",
   "edifier-w280nb-pro":
     "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fw280nb-pro",
   "edifier-x5-pro-2025":
@@ -185,26 +157,16 @@ export const affiliateLinks: Record<string, string> = {
     "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Fanchor-chain-bracelet",
   "gluck-horseshoe-necklace":
     "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Fhorseshoe-necklace",
-  "self-reflection-moon-to-moon":
-    "https://px.a8.net/svt/ejp?a8mat=4BA9HD+4XF9D6+5TJC+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.album-hair.com%2Fproducts%2F4570106739617",
   "kinujo-sapphire-straight-pro":
     "https://px.a8.net/svt/ejp?a8mat=4BA9HD+4XF9D6+5TJC+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.album-hair.com%2Fproducts%2F4589946771138",
   "life-pocket-digital-case":
     "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H40IY+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fdigital-case",
-  "tamas-pr-wc64":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-wc64%2F",
-  "tamas-pr-ap160uc3":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-ap160uc3%2F",
   "brillamico-grace-double":
     "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fgrace-grace-double",
   "brillamico-grace-mia-black":
     "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fgrace-mia-black",
   "brillamico-lily-46mm-black-gold":
     "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flily-46mm-black-x-gold-%25E9%259D%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588-1",
-  "tamas-pr-apc265c":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-apc265c%2F",
-  "gtplayer-ch488":
-    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+94ND0Q+4U8S+BW0YB&a8ejpredirect=https%3A%2F%2Fjp.gtplayer.com%2Fcollections%2F%25E3%2582%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25A2%2Fproducts%2Fch320-1",
   "kinujo-silk-premium-dryer-pro":
     "https://px.a8.net/svt/ejp?a8mat=4BA9HD+4XF9D6+5TJC+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.album-hair.com%2Fproducts%2F4589946771176%3F_pos%3D4%26_fid%3D77a3fb838%26_ss%3Dc",
   "rorry-charmgo-t1":
