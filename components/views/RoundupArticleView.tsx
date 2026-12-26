@@ -6,6 +6,7 @@ import { RoundupMoshimoPurchase } from "./RoundupMoshimoPurchase";
 import { MoshimoOfficialMaterial } from "@/components/MoshimoOfficialMaterial";
 import { A8ProductLink } from "@/components/A8ProductLink";
 import { AdSlot } from "@/components/AdSlot";
+import { pausedPurchases, pausedComparisonPurchases } from "@/content/purchase-availability";
 import { PurchaseStatus } from "@/components/PurchaseStatus";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { RelatedArticles } from "@/components/RelatedArticles";
@@ -366,12 +367,13 @@ export function RoundupArticleView({
           <section className="roundup-picks" aria-labelledby="roundup-picks-heading">
             <h2 id="roundup-picks-heading">{article.picksTitle ?? ui.readMore}</h2>
             {picks.map((pick) => {
-              const a8Html = getA8ProductLinkHtml(pick.slug);
-              const officialHtml = officialMaterials && !isTrialGuide ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
+              const paused = pausedPurchases[pick.slug] || pausedComparisonPurchases[article.slug]?.[pick.slug];
+              const a8Html = paused ? undefined : getA8ProductLinkHtml(pick.slug);
+              const officialHtml = !paused && officialMaterials && !isTrialGuide ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
               const trialTracking = { articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale };
               return (
                 <article key={pick.slug} id={isDiscoveryGuide ? `guide-pick-${pick.slug}` : undefined} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
-                  {isTrialGuide ? <div className="roundup-pick-card__official-photo"><TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="photo" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /></div> : officialMaterials && officialHtml ? (
+                  {isTrialGuide && !paused ? <div className="roundup-pick-card__official-photo"><TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="photo" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /></div> : officialMaterials && officialHtml ? (
                     <div className="roundup-pick-card__official-photo">
                       {isA8NightGuide ? (
                         <div className="roundup-official-ad" aria-label={a8Label}>
@@ -446,13 +448,13 @@ export function RoundupArticleView({
                       >
                         {pick.linkLabel ?? ui.readMore}
                       </Link>
-                      {isTrialGuide ? <TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="purchase" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /> : directPurchase && officialHtml && (
+                      {isTrialGuide && !paused ? <TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="purchase" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /> : directPurchase && !paused && (officialHtml || (isNightGuide && nightPurchaseAds[pick.slug]?.[locale])) && (
                         <RoundupMoshimoPurchase slug={pick.slug} locale={locale} officialHtml={isNightGuide ? nightPurchaseAds[pick.slug]?.[locale] : undefined} tracking={{
                           articleSlug: article.slug, articleTitle: article.title, productName: pick.name,
                           category: article.category, language: locale,
                         }} />
                       )}
-                      {!officialMaterials && affiliateLinks[pick.slug] ? (
+                      {!paused && !officialMaterials && affiliateLinks[pick.slug] ? (
                         <AffiliateButton
                           slug={pick.slug}
                           label={ui.viewProduct}
@@ -467,7 +469,7 @@ export function RoundupArticleView({
                         />
                       ) : null}
                     </div>
-                    <PurchaseStatus slug={pick.slug} locale={locale} />
+                    <PurchaseStatus slug={pick.slug} locale={locale} articleSlug={article.slug} />
                   </div>
                 </article>
               );

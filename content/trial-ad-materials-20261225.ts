@@ -25,9 +25,9 @@ export const trialAdMaterials = {
   "anker-nano-a210b-new": {
     "network": "moshimo",
     "productUrl": "https://item.rakuten.co.jp/anker/a210b/",
-    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/listing/product/a210b/a210b_sub_1.jpg?_ex=300x300",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a2/a210b_normal.jpg?_ex=300x300",
     "imageFile": "anker-nano.jpg",
-    "imageHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa210b%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10002635%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\"><img src=\"//thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/listing/product/a210b/a210b_sub_1.jpg?_ex=300x300\" alt=\"\" style=\"border: none;\" /></a><img src=\"//i.moshimo.com/af/i/impression?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616\" alt=\"\" loading=\"lazy\" width=\"1\" height=\"1\" style=\"border: 0px;\">",
+    "imageHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa210b%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10002635%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\"><img src=\"//thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a2/a210b_normal.jpg?_ex=300x300\" alt=\"\" style=\"border: none;\" /></a><img src=\"//i.moshimo.com/af/i/impression?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616\" alt=\"\" loading=\"lazy\" width=\"1\" height=\"1\" style=\"border: 0px;\">",
     "textHtmlOriginal": "<a href=\"//af.moshimo.com/af/c/click?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa210b%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10002635%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\">【期間限定セール実施中 12/25まで】Anker Nano USB-C ハブ (8-in-1, Dual Display)</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5804358&amp;p_id=54&amp;pc_id=54&amp;pl_id=616\" alt=\"\" loading=\"lazy\" width=\"1\" height=\"1\" style=\"border: 0px;\" />"
   },
   "switchbot-motion-sensor-new": {
