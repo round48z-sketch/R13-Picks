@@ -3,9 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { A8ProductLink } from "@/components/A8ProductLink";
 import { AdSlot } from "@/components/AdSlot";
+import { PurchaseStatus } from "@/components/PurchaseStatus";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import { RoundupArticleView } from "@/components/views/RoundupArticleView";
+import { getAffiliateUrl } from "@/content/affiliate-links";
 import { getA8ProductLinkHtml } from "@/content/a8-product-links";
 import { getMoshimoProductLinkHtml } from "@/content/moshimo-product-links";
 import type { Locale } from "@/content/i18n/config";
@@ -72,7 +74,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
 
       <div className={`article-hero${a8ProductLinkHtml ? " article-hero--a8" : ""}`}>
         {a8ProductLinkHtml ? (
-          <A8ProductLink html={a8ProductLinkHtml} />
+          <A8ProductLink html={a8ProductLinkHtml} locale={locale} name={article.productName ?? article.title} image={hero.src} />
         ) : (
           <Image
             src={hero.src}
@@ -165,7 +167,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
         {["ugreen-55897-65w-retractable-charger", "cofo-chair-lite"].includes(article.slug) && article.sourceLinks?.length ? <section><h2>{{ja:"確認した公式仕様・販売ページ",en:"Official specifications and seller",ko:"공식 사양 및 판매 페이지",zh:"官方规格及销售页面"}[locale]}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></section> : null}
         {article.note ? <p>{article.note}</p> : null}
 
-        {!article.hideAffiliateCta ? (
+        {!article.hideAffiliateCta && getAffiliateUrl(article.slug) ? (
           <div className="article-cta">
             <AffiliateButton
               slug={article.slug}
@@ -181,6 +183,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
           </div>
         ) : null}
 
+        <PurchaseStatus slug={article.slug} locale={locale} />
         <AdSlot size="rectangle" />
       </div>
 

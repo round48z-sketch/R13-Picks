@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  env: { NEXT_PUBLIC_R13_PRODUCTION_BUILD: process.env.VERCEL_ENV === "production" ? "true" : "false" },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "thumbnail.image.rakuten.co.jp", pathname: "/@0_mall/**" },

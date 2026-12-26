@@ -1156,7 +1156,7 @@ export const articles: Article[] = [
     productType: "LEDデスクライト",
     publishedAt: "2026-10-13",
     image: {
-      src: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-risecreation/cabinet/product/top/y0662_c.jpg?_ex=500x500",
+      src: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-risecreation/cabinet/product/top/y0662_ttt.jpg?_ex=500x500",
       alt: "atRise Y0662 LEDデスクライト",
       width: 500,
       height: 500,
@@ -1511,7 +1511,7 @@ export const articles: Article[] = [
         cautions: ["ノートPCまで充電したい場合は65Wクラスを検討", "ケーブル別売り、使用可能地域は日本"],
         linkLabel: "詳しく見る",
         image: {
-          src: "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1635/4549550215053.jpg?_ex=500x500",
+          src: "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/2026_skumain/mpa-accp20_01.jpg?_ex=500x500",
           alt: "ELECOM MPA-ACCP20WF",
           width: 500,
           height: 500,
@@ -1704,7 +1704,7 @@ export const articles: Article[] = [
         cautions: ["ノートPCまで1台で充電したい場合は65Wクラス以上を検討", "ケーブル別売り、使用可能地域は日本"],
         linkLabel: "詳しく見る",
         image: {
-          src: "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1635/4549550215053.jpg?_ex=500x500",
+          src: "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/2026_skumain/mpa-accp20_01.jpg?_ex=500x500",
           alt: "ELECOM MPA-ACCP20WF",
           width: 500,
           height: 500,
@@ -2388,7 +2388,7 @@ export const articles: Article[] = [
     productType: "USB AC充電器",
     publishedAt: "2026-10-12",
     image: {
-      src: "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1635/4549550215053.jpg?_ex=500x500",
+      src: "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/2026_skumain/mpa-accp20_01.jpg?_ex=500x500",
       alt: "ELECOM MPA-ACCP20WF USB AC充電器（ホワイトフェイス）",
       width: 500,
       height: 500,

@@ -32,7 +32,7 @@ export const affiliateLinks: Record<string, string> = {
   "ugreen-nexode-65w-35530":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F35530%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fugreen-gear%2Fi%2F10000948%2F",
   "elecom-mpa-accp20wf":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549550215053-45-46775-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13185027%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550215053%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Felecom%2Fi%2F10055834%2F",
   "case-by-case-fast-charging-cable-1000":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcase-by-case%2F1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcase-by-case%2Fi%2F10002065%2F",
   "anker-powerport-iii-3-port-65w-pod-a2667":
@@ -69,8 +69,6 @@ export const affiliateLinks: Record<string, string> = {
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonan%2F4953103373143v%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonan%2Fi%2F11322523%2F",
   "elecom-m-xgl30ubskabk":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550298995%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Felecom%2Fi%2F10062842%2F",
-  "rgb-wired-gaming-mouse02":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffukuroyuri%2Fmouse02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffukuroyuri%2Fi%2F10000124%2F",
   "sanwa-400-ma096":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanwadirect%2F400-ma096%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanwadirect%2Fi%2F10090880%2F",
   "blenck-sb-a100":
@@ -101,8 +99,6 @@ export const affiliateLinks: Record<string, string> = {
     "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook-u9312-k",
   "fujitsu-lifebook-u9311x-f-refurbished":
     "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook-u9311-xf",
-  "nec-mobile-silver-refurbished":
-    "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Fnecmobile-silver",
   "fujitsu-lifebook-refurbished":
     "https://px.a8.net/svt/ejp?a8mat=4BCGFK+3ZHJVU+4X3U+BWGDT&a8ejpredirect=https%3A%2F%2Fpcnext.shop%2Fproducts%2Ffujitsu-lifebook",
   "acer-vg270s6bmix":
@@ -124,9 +120,7 @@ export const affiliateLinks: Record<string, string> = {
   "acer-aspire-lite-15-al15-74p-n76y":
     "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BWGDT&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-al15-74p-n76y",
   "tamas-te015":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I4KA+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fte015%2F",
-  "epeios-okare-pulse":
-    "https://px.a8.net/svt/ejp?a8mat=4BCDBG+1VVI22+5T0G+BWGDT&a8ejpredirect=https%3A%2F%2Fepeios.jp%2Fproducts%2Fokare_pulse",
+    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fte015%2F",
   "rede-suhada":
     "https://px.a8.net/svt/ejp?a8mat=4BCDBG+19UGOA+4KJC+NT4HD&a8ejpredirect=https%3A%2F%2Fchouchou-shop.jp%2Fproducts%2Frede-suhada",
   "rede-hairstraight":
@@ -134,41 +128,39 @@ export const affiliateLinks: Record<string, string> = {
   "rede-hairdry-plus":
     "https://px.a8.net/svt/ejp?a8mat=4BCDBG+19UGOA+4KJC+NT4HD&a8ejpredirect=https%3A%2F%2Fchouchou-shop.jp%2Fproducts%2Frede-hairdry",
   "olivia-burton-3d-flower-midi-gold-black-leather":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MHI2+2JXG+2BCGZ5&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000222",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000222",
   "brillamico-late-31mm-black-silver-leather-belt":
-    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40ODJU+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flate-31mm-black-silver-%25E9%259D%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588",
+    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flate-31mm-black-silver-%25E9%259D%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588",
   "brillamico-quilt-33mm-black-gold-quilting-belt":
-    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40ODJU+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fquilt-33mm-black-gold-%25E3%2582%25AD%25E3%2583%25AB%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588",
+    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fquilt-33mm-black-gold-%25E3%2582%25AD%25E3%2583%25AB%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588",
   "brillamico-lily-limited-46mm-matte-black":
-    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40ODJU+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flily-limited-46mm-matte-black",
+    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flily-limited-46mm-matte-black",
   "olivia-burton-varsity-big-matte-black-gold-detail-38mm":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MHI2+2JXG+2BCGZ5&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob16vs05",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob16vs05",
   "olivia-burton-under-the-sea-mermaid-tail-rose-gold-boucle-mesh":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MHI2+2JXG+2BCGZ5&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob16us45",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob16us45",
   "olivia-burton-signature-28mm-butterfly-ultra-slim-rose-gold-mellow-rose":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MHI2+2JXG+2BCGZ5&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000126",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000126",
   "olivia-burton-signature-30mm-azure-blue-silver-mesh":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MHI2+2JXG+2BCGZ5&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000335",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000335",
   "olivia-burton-signature-30mm-illustrated-floral-rose-gold-chalk-blue":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MHI2+2JXG+2BCGZ5&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000227",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000227",
   "olivia-burton-classic-16mm-mini-grove-gold-black":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MHI2+2JXG+2BCGZ5&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000284",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+97MJ1M+2JXG+2BC1JN&a8ejpredirect=https%3A%2F%2Fwww.oliviaburton.jp%2Fc%2Fwatch%2Fob24000284",
   "moondrop-space-travel-2-ultra":
-    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+8P61QY+55QO+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.e-earphone.jp%2Fcollections%2Fwireless_earphone%2Fproducts%2F640999%3F_pos%3D23%26_fid%3D95576100c%26_ss%3Dc%26filter.p.m.custom.is_on_sale%3D%25E8%25B2%25A9%25E5%25A3%25B2%25E4%25B8%25AD",
+    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+8P63AI+55QO+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.e-earphone.jp%2Fcollections%2Fwireless_earphone%2Fproducts%2F640999%3F_pos%3D23%26_fid%3D95576100c%26_ss%3Dc%26filter.p.m.custom.is_on_sale%3D%25E8%25B2%25A9%25E5%25A3%25B2%25E4%25B8%25AD",
   "earfun-air-pro-4i":
-    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+8P61QY+55QO+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.e-earphone.jp%2Fcollections%2Fwireless_earphone%2Fproducts%2F629497%3F_pos%3D7%26_fid%3D28f7c991a%26_ss%3Dc%26filter.p.m.custom.is_on_sale%3D%25E8%25B2%25A9%25E5%25A3%25B2%25E4%25B8%25AD",
+    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+8P63AI+55QO+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.e-earphone.jp%2Fcollections%2Fwireless_earphone%2Fproducts%2F629497%3F_pos%3D7%26_fid%3D28f7c991a%26_ss%3Dc%26filter.p.m.custom.is_on_sale%3D%25E8%25B2%25A9%25E5%25A3%25B2%25E4%25B8%25AD",
   "final-gear01-plus-gaming":
-    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKTJU+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fgear01-gaming",
+    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKV3E+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fgear01-gaming",
   "final-ze500-for-asmr":
-    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKTJU+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fze500-asmr-jp",
+    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKV3E+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fze500-asmr-jp",
   "final-ze300":
-    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKTJU+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fze300",
+    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+9DKV3E+53XY+BW0YB&a8ejpredirect=https%3A%2F%2Ffinal-inc.com%2Fproducts%2Fze300",
   "tamas-tbs86k":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I4KA+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Ftbs86k%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Ftbs86k%2F",
   "edifier-w280nb-pro":
     "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fw280nb-pro",
-  "edifier-comfo-q":
-    "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fcomfo-q",
   "edifier-x5-pro-2025":
     "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fedifier-x5-pro-2025",
   "edifier-x2-pro":
@@ -176,47 +168,47 @@ export const affiliateLinks: Record<string, string> = {
   "edifier-evobuds":
     "https://px.a8.net/svt/ejp?a8mat=4BIXKR+CEJ6SQ+5BV8+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.edifier.jp%2Fproducts%2Fevobuds",
   "itoki-czr-147bac-1w9":
-    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVTY2+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-desks%2Fitoki%2F326211%2F1140588%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVVHM+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-desks%2Fitoki%2F326211%2F1140588%2F",
   "kokuyo-invent-tkg-d127e6am10n":
-    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVTY2+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-desks%2Fkokuyo%2F323093%2F1129972%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVVHM+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-desks%2Fkokuyo%2F323093%2F1129972%2F",
   "cofo-chair-lite":
-    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVTY2+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-chairs%2Fcofo%2F370000%2F1378398%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVVHM+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-chairs%2Fcofo%2F370000%2F1378398%2F",
   "okamura-sylphy-c685xr-fmp1":
-    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVTY2+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-chairs%2Fokamura%2F11561%2F67473%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BC3YK+EPVVHM+486W+BW0YB&a8ejpredirect=https%3A%2F%2Fwww.kagg.jp%2Foffice-chairs%2Fokamura%2F11561%2F67473%2F",
   "life-pocket-sacoche-wallet":
-    "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H3YZE+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fbg001",
+    "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H40IY+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fbg001",
   "gluck-sonne-coin-necklace":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXQCA+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fcollections%2Fall%2Fproducts%2Fsonne-coin-necklace",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fcollections%2Fall%2Fproducts%2Fsonne-coin-necklace",
   "gluck-twist-bangle":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXQCA+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Ftwist-bangle",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Ftwist-bangle",
   "gluck-anchor-chain-bracelet":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXQCA+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Fanchor-chain-bracelet",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Fanchor-chain-bracelet",
   "gluck-horseshoe-necklace":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXQCA+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Fhorseshoe-necklace",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Fhorseshoe-necklace",
   "self-reflection-moon-to-moon":
     "https://px.a8.net/svt/ejp?a8mat=4BA9HD+4XF9D6+5TJC+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.album-hair.com%2Fproducts%2F4570106739617",
   "kinujo-sapphire-straight-pro":
     "https://px.a8.net/svt/ejp?a8mat=4BA9HD+4XF9D6+5TJC+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.album-hair.com%2Fproducts%2F4589946771138",
   "life-pocket-digital-case":
-    "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H3YZE+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fdigital-case",
+    "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H40IY+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fdigital-case",
   "tamas-pr-wc64":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I4KA+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-wc64%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-wc64%2F",
   "tamas-pr-ap160uc3":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I4KA+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-ap160uc3%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-ap160uc3%2F",
   "brillamico-grace-double":
-    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40ODJU+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fgrace-grace-double",
+    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fgrace-grace-double",
   "brillamico-grace-mia-black":
-    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40ODJU+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fgrace-mia-black",
+    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Fgrace-mia-black",
   "brillamico-lily-46mm-black-gold":
-    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40ODJU+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flily-46mm-black-x-gold-%25E9%259D%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588-1",
+    "https://px.a8.net/svt/ejp?a8mat=4BACLG+40OF3E+46HS+BW0YB&a8ejpredirect=https%3A%2F%2Fbrillamico.jp%2Fproducts%2Flily-46mm-black-x-gold-%25E9%259D%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%2588-1",
   "tamas-pr-apc265c":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I4KA+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-apc265c%2F",
+    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+62I63U+54VA+BW0YB&a8ejpredirect=https%3A%2F%2Fshop.tamadenco.co.jp%2Fproduct%2Fpr-apc265c%2F",
   "gtplayer-ch488":
-    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+94NBH6+4U8S+BW0YB&a8ejpredirect=https%3A%2F%2Fjp.gtplayer.com%2Fcollections%2F%25E3%2582%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25A2%2Fproducts%2Fch320-1",
+    "https://px.a8.net/svt/ejp?a8mat=4BA2HB+94ND0Q+4U8S+BW0YB&a8ejpredirect=https%3A%2F%2Fjp.gtplayer.com%2Fcollections%2F%25E3%2582%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25A2%2Fproducts%2Fch320-1",
   "kinujo-silk-premium-dryer-pro":
-    "https://px.a8.net/svt/ejp?a8mat=4BA9HD+4XF7TM+5TJC+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.album-hair.com%2Fproducts%2F4589946771176%3F_pos%3D4%26_fid%3D77a3fb838%26_ss%3Dc",
+    "https://px.a8.net/svt/ejp?a8mat=4BA9HD+4XF9D6+5TJC+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.album-hair.com%2Fproducts%2F4589946771176%3F_pos%3D4%26_fid%3D77a3fb838%26_ss%3Dc",
   "rorry-charmgo-t1":
-    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+61WOYI+5W80+BW0YB&a8ejpredirect=https%3A%2F%2Frorryjapan.com%2Fproducts%2Frorry-charmgo-t1-10000mah-30w-power-bank%3Fvariant%3D47185055842496",
+    "https://px.a8.net/svt/ejp?a8mat=4BAFPE+61WQI2+5W80+BW0YB&a8ejpredirect=https%3A%2F%2Frorryjapan.com%2Fproducts%2Frorry-charmgo-t1-10000mah-30w-power-bank%3Fvariant%3D47185055842496",
   "life-pocket-slim-wallet":
     "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H40IY+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fwl005%3Fvariant%3D41584058630296",
   "sony-ult-wear":
@@ -234,5 +226,5 @@ export const affiliateLinks: Record<string, string> = {
 };
 
 export function getAffiliateUrl(slug: string) {
-  return affiliateLinks[slug] ?? "https://www.amazon.co.jp/";
+  return affiliateLinks[slug];
 }

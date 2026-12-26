@@ -1,11 +1,17 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { useCommercialEnabled } from "@/lib/use-commercial";
+import { CommercialPreview } from "./CommercialPreview";
+import type { Locale } from "@/content/i18n/config";
 
 type A8ProductLinkProps = {
   /** Exact A8 product-link HTML snippet (do not alter before passing). */
   html: string;
   className?: string;
+  locale?: Locale;
+  name?: string;
+  image?: string;
 };
 
 declare global {
@@ -52,12 +58,13 @@ function loadExternalScript(src: string) {
  * Injects an A8.net product-link snippet so scripts execute under Next.js.
  * Script URL and showAd payload are taken from the provided HTML as-is.
  */
-export function A8ProductLink({ html, className }: A8ProductLinkProps) {
+export function A8ProductLink({ html, className, locale, name, image }: A8ProductLinkProps) {
+  const enabled = useCommercialEnabled();
   const hostRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const host = hostRef.current;
-    if (!host || !html.trim()) {
+    if (!enabled || !host || !html.trim()) {
       return;
     }
 
@@ -117,8 +124,9 @@ export function A8ProductLink({ html, className }: A8ProductLinkProps) {
       }
       host.replaceChildren();
     };
-  }, [html]);
+  }, [html, enabled]);
 
+  if (!enabled) return <CommercialPreview locale={locale} name={name} image={image} />;
   return (
     <div
       ref={hostRef}

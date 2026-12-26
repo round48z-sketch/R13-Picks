@@ -6,6 +6,7 @@ import { RoundupMoshimoPurchase } from "./RoundupMoshimoPurchase";
 import { MoshimoOfficialMaterial } from "@/components/MoshimoOfficialMaterial";
 import { A8ProductLink } from "@/components/A8ProductLink";
 import { AdSlot } from "@/components/AdSlot";
+import { PurchaseStatus } from "@/components/PurchaseStatus";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import type { Article } from "@/content/articles";
@@ -374,7 +375,7 @@ export function RoundupArticleView({
                     <div className="roundup-pick-card__official-photo">
                       {isA8NightGuide ? (
                         <div className="roundup-official-ad" aria-label={a8Label}>
-                          <A8ProductLink html={officialHtml} />
+                          <A8ProductLink html={officialHtml} locale={locale} name={pick.name} image={pick.image.src} />
                           <p>{a8Label}</p>
                         </div>
                       ) : <MoshimoOfficialMaterial html={officialHtml} label={adMaterialLabel} tracking={{ articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale }} />}
@@ -387,7 +388,7 @@ export function RoundupArticleView({
                     }
                   >
                     {a8Html ? (
-                      <A8ProductLink html={a8Html} />
+                      <A8ProductLink html={a8Html} locale={locale} name={pick.name} image={pick.image.src} />
                     ) : (
                       <Image
                         src={pick.image.src}
@@ -466,6 +467,7 @@ export function RoundupArticleView({
                         />
                       ) : null}
                     </div>
+                    <PurchaseStatus slug={pick.slug} locale={locale} />
                   </div>
                 </article>
               );

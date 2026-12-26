@@ -1,5 +1,8 @@
 "use client";
 
+import { useCommercialEnabled } from "@/lib/use-commercial";
+import { commercialLabels } from "./CommercialPreview";
+import type { Locale } from "@/content/i18n/config";
 import { getAffiliateUrl } from "@/content/affiliate-links";
 import { trackAffiliateClick, type AffiliateClickContext } from "@/lib/analytics";
 
@@ -11,7 +14,11 @@ type AffiliateButtonProps = {
 };
 
 export function AffiliateButton({ slug, label, className, tracking }: AffiliateButtonProps) {
+  const enabled = useCommercialEnabled();
   const href = getAffiliateUrl(slug);
+  if (!href) return null;
+  const locale = (tracking?.language ?? "ja") as Locale;
+  if (!enabled) return <button type="button" disabled className={`cta-button ${className ?? ""}`} title={commercialLabels[locale].preview}>{label}</button>;
   const isMoshimo = href.startsWith("//af.moshimo.com/");
 
   return (

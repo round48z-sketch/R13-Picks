@@ -1,3 +1,4 @@
+import { commercialEnabled } from "@/lib/commercial-environment";
 import { sendGAEvent } from "@next/third-parties/google";
 
 export type AffiliateClickContext = {
@@ -17,6 +18,7 @@ function getAffiliateNetwork(url: string) {
 }
 
 export function trackAffiliateClick(destinationUrl: string, context: AffiliateClickContext) {
+  if (!commercialEnabled()) return;
   try {
     const params: Record<string, string> = {
       article_slug: context.articleSlug,

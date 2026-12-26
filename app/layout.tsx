@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { GFS_Didot, Inter, Noto_Sans_JP, Zen_Kurenaido } from "next/font/google";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import { CommercialScripts } from "@/components/CommercialScripts";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { HtmlLang } from "@/components/HtmlLang";
@@ -62,8 +62,8 @@ export const metadata: Metadata = {
     type: "website",
   },
   robots: {
-    index: true,
-    follow: true,
+    index: process.env.VERCEL_ENV === "production",
+    follow: process.env.VERCEL_ENV === "production",
   },
 };
 
@@ -73,22 +73,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       lang="ja"
       className={`${sans.variable} ${display.variable} ${brand.variable} ${hand.variable}`}
     >
-      <head>
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2686187361737003"
-          crossOrigin="anonymous"
-        />
-      </head>
       <body>
         <HtmlLang />
+        <CommercialScripts />
         <div className="site-shell">
           <Header />
           <main className="site-main">{children}</main>
           <Footer />
         </div>
       </body>
-      <GoogleAnalytics gaId="G-P1CXMVNL4C" />
     </html>
   );
 }
