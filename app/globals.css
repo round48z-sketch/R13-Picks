@@ -4068,3 +4068,9 @@ h3 {
 .purchase-status { font-size:.86rem; line-height:1.65; color:#bcbcbc; border-left:2px solid #555; padding:.45rem .85rem; margin:1rem 0; }
 .purchase-status p { margin:.3rem 0; }
 .purchase-status a { color:inherit; text-decoration:underline; }
+
+/* Style the wrapper and its issued anchor, not the supplied advertising markup. */
+.verified-purchase-material {width:100%;}
+.verified-purchase-material.cta-button--inline {width:auto!important;}
+.verified-purchase-material > a {display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:52px;padding:0 20px;border:1px solid #6f6f6f;background:transparent;color:var(--ink);font-family:var(--display);font-size:12px;letter-spacing:.22em;text-transform:uppercase;}
+.verified-purchase-material > a:hover,.verified-purchase-material > a:focus-visible {background:#f3f3f3;color:#111;border-color:#f3f3f3;}
