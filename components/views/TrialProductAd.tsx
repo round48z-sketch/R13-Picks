@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { commercialEnabled } from "@/lib/commercial-environment";
 import { trialAdMaterials, type TrialProductId } from "@/content/trial-ad-materials-20261225";
 import type { Locale } from "@/content/i18n/config";
 import { MoshimoOfficialMaterial } from "@/components/MoshimoOfficialMaterial";
@@ -23,7 +24,7 @@ export function TrialProductAd({ id, locale, name, placement, productionBuild, t
   useEffect(() => {
     // Real markup is never inserted in SSR, preview deployments or local testing.
     // Enable only in the approved Vercel production build on the registered domain.
-    setLive(productionBuild && window.location.protocol === "https:" && window.location.hostname === "r13-picks.com");
+    setLive(productionBuild && commercialEnabled());
     // Private local QA fixtures are not part of the deployment patch.
     setFixture(process.env.NEXT_PUBLIC_R13_TRIAL_LOCAL_PREVIEW === "1" &&
       ["localhost","127.0.0.1"].includes(window.location.hostname));

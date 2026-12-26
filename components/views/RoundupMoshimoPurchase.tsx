@@ -1,5 +1,7 @@
 "use client";
 
+import { useCommercialEnabled } from "@/lib/use-commercial";
+import { commercialLabels } from "@/components/CommercialPreview";
 import type { MouseEvent } from "react";
 import type { Locale } from "@/content/i18n/config";
 import { trackAffiliateClick, type AffiliateClickContext } from "@/lib/analytics";
@@ -46,8 +48,10 @@ export function RoundupMoshimoPurchase({ slug, locale, tracking, officialHtml }:
   officialHtml?: string;
   tracking: AffiliateClickContext;
 }) {
+  const enabled = useCommercialEnabled();
   const html = officialHtml ?? purchaseMaterials[slug]?.[locale];
   if (!html) return null;
+  if (!enabled) return <div className="roundup-purchase-ad"><button type="button" disabled className="cta-button cta-button--inline" title={commercialLabels[locale].preview}>{commercialLabels[locale].product}</button></div>;
   function onClick(event: MouseEvent<HTMLDivElement>) {
     const target = event.target;
     if (!(target instanceof Element)) return;
