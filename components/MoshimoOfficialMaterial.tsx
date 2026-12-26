@@ -1,5 +1,8 @@
 "use client";
 
+import { useCommercialEnabled } from "@/lib/use-commercial";
+import { CommercialPreview } from "./CommercialPreview";
+import type { Locale } from "@/content/i18n/config";
 import type { MouseEvent } from "react";
 import { trackAffiliateClick, type AffiliateClickContext } from "@/lib/analytics";
 
@@ -9,6 +12,8 @@ export function MoshimoOfficialMaterial({ html, label, tracking }: {
   label: string;
   tracking: AffiliateClickContext;
 }) {
+  const enabled = useCommercialEnabled();
+  if (!enabled) return <CommercialPreview locale={tracking.language as Locale} name={tracking.productName} />;
   function onClick(event: MouseEvent<HTMLDivElement>) {
     const target = event.target;
     if (!(target instanceof Element)) return;
