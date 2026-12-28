@@ -1,5 +1,6 @@
 "use client";
 
+import { purchaseLabel,storeLabel } from "@/lib/commerce-presentation";
 import { isAdMaterialHeld } from "@/content/ad-material-review";
 import { useEffect, useState } from "react";
 import { commercialEnabled } from "@/lib/commercial-environment";
@@ -33,17 +34,10 @@ export function TrialProductAd({ id, locale, name, placement, productionBuild, t
   const material = trialAdMaterials[id as TrialProductId];
   if (!material) return null;
   const label = labels[locale];
+  const destination=material.network==="a8"?material.link:material.textHtmlOriginal;
   // Independent editorial figures replace merchant photos whose reuse permission
   // could not be established. Preserve the separate issued purchase URL.
-  if (material.network === "a8" && placement === "photo") {
-    const caption = { ja: "編集部の仕様図（商品写真ではありません）", en: "Editorial specification graphic (not a product photo)", ko: "편집부 사양 안내 그림(제품 사진 아님)", zh: "编辑部规格图（非商品照片）" }[locale];
-    return <div className="roundup-official-ad">
-      <div className="roundup-official-ad__asset">
-        <img src={"/images/articles/"+id+"-editorial.svg"} alt={name+" — "+caption} width={400} height={400} style={{maxWidth:"100%",height:"auto",margin:"0 auto"}} />
-      </div>
-      <p>{caption}</p>
-    </div>;
-  }
+  if (material.network === "a8" && placement === "photo") return null;
 
   if (isAdMaterialHeld(placement === "purchase" && material.network === "moshimo" ? "trialAdMaterials (original before permitted label substitution)" : "trialAdMaterials",id)) {
     if (placement === "purchase") return null;
@@ -52,7 +46,7 @@ export function TrialProductAd({ id, locale, name, placement, productionBuild, t
   if (!live) {
     if (placement === "purchase") return (
       <div className="roundup-purchase-ad trial-inert-purchase">
-        <button type="button" className="cta-button cta-button--inline" disabled title={label.inactive}>{label.product}</button>
+        <button type="button" className="cta-button cta-button--inline" disabled title={label.inactive}>{material.network==="moshimo"?label.product:purchaseLabel(destination,locale)}</button>
       </div>
     );
     return (
@@ -74,5 +68,5 @@ export function TrialProductAd({ id, locale, name, placement, productionBuild, t
   }
   // Issued A8 purchase URL remains separate from the independent figure.
   const click = () => trackAffiliateClick(material.link,tracking);
-  return <div className="roundup-purchase-ad"><a href={material.link} target="_blank" rel="nofollow sponsored" onClick={click}>{label.product}</a></div>;
+  return <div className="roundup-purchase-ad commerce-primary"><a href={material.link} target="_blank" rel="nofollow sponsored" onClick={click}>{purchaseLabel(material.link,locale)}</a></div>;
 }

@@ -1,4 +1,4 @@
-import { getGuideEditorialPhoto, getProductConceptPhoto } from "@/content/guide-editorial-photos";
+import { guideCover } from "@/lib/media-presentation";
 import type { Article, RoundupPick } from "@/content/articles";
 import type { Locale } from "@/content/i18n/config";
 import type { ArticleTranslation, RoundupPickTranslation } from "@/content/i18n/article-types";
@@ -42,19 +42,9 @@ function mergeRoundupPicks(
 }
 
 export function localizeArticle(article: Article, locale: Locale): Article {
-  const photo = getGuideEditorialPhoto(article.slug, locale);
-  const withEditorialPhoto = (value: Article): Article => {
-    const adapted = photo ? { ...value, heroImage: photo, thumbnailImage: photo, guideThumbnailImage: photo } : value;
-    if (!adapted.picks) return adapted;
-    return {
-      ...adapted,
-      picks: adapted.picks.map((pick) => {
-        const needsPhoto = pick.image.src.endsWith(".svg") || /^gluck-(twist-bangle|anchor-chain-bracelet|horseshoe-necklace)$/.test(pick.slug);
-        const concept = needsPhoto ? getProductConceptPhoto(pick.slug, locale) : undefined;
-        return concept ? { ...pick, image: concept } : pick;
-      }),
-    };
-  };
+  const photo = guideCover(article, locale);
+  const withEditorialPhoto = (value: Article): Article =>
+    photo ? { ...value, heroImage: photo, thumbnailImage: photo, guideThumbnailImage: photo } : value;
   if (locale === "ja") {
     return withEditorialPhoto(article);
   }

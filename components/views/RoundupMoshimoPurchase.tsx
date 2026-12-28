@@ -1,5 +1,6 @@
 "use client";
 
+import { purchaseLabel,storeLabel,issuedTextLabel } from "@/lib/commerce-presentation";
 import { isAdMaterialHeld } from "@/content/ad-material-review";
 import { useCommercialEnabled } from "@/lib/use-commercial";
 import { commercialLabels } from "@/components/CommercialPreview";
@@ -54,13 +55,13 @@ export function RoundupMoshimoPurchase({ slug, locale, tracking, officialHtml, m
   // Do not fall back across evidence sources. A night/trial slot without its own approved material stays empty.
   const html = officialHtml ?? (materialSource === "RoundupMoshimoPurchase" ? purchaseMaterials[slug]?.[locale] : undefined);
   if (!html || isAdMaterialHeld(materialSource,slug)) return null;
-  if (!enabled) return <div className="roundup-purchase-ad"><button type="button" disabled className="cta-button cta-button--inline" title={commercialLabels[locale].preview}>{commercialLabels[locale].product}</button></div>;
+  if (!enabled) return <div className="commerce-issued-action"><span className="commerce-store">{storeLabel(html,locale)}</span><div className="roundup-purchase-ad"><button type="button" disabled className="cta-button cta-button--inline commerce-primary" title={commercialLabels[locale].preview}>{issuedTextLabel(html,locale)}</button></div></div>;
   function onClick(event: MouseEvent<HTMLDivElement>) {
     const target = event.target;
     if (!(target instanceof Element)) return;
     const link = target.closest("a");
     if (link && (link.hostname === "af.moshimo.com" || link.hostname === "px.a8.net")) trackAffiliateClick(link.href, tracking);
   }
-  return <div className="roundup-purchase-ad" onClick={onClick}
-    dangerouslySetInnerHTML={{ __html: html }} />;
+  return <div className="commerce-issued-action"><span className="commerce-store">{storeLabel(html,locale)}</span><div className="roundup-purchase-ad commerce-primary" onClick={onClick}
+    dangerouslySetInnerHTML={{ __html: html }} /></div>;
 }

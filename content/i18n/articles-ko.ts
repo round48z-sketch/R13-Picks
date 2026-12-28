@@ -4114,7 +4114,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     productType: "뱅글",
     excerpt: "얇은 트위스트 뱅글. 골드와 실버 중에서 고를 수 있음.",
     intro:
-      "GLUCK(그루크)의 Twist bangle은 공식 온라인 스토어에서 판매되고 있는 뱅글입니다. 꼬임을 준 얇은 오픈 뱅글 형태이며, 컬러는 골드와 실버입니다. 기프트 래핑 옵션도 있습니다. 최신 가격·재고는 공식 판매 페이지에서 확인해 주세요. 정확한 상품 사진의 이용 조건을 확인 중이므로 안내 이미지를 표시합니다. 외관은 공식 상품 페이지에서 확인하세요.",
+      "GLUCK(그루크)의 Twist bangle은 공식 온라인 스토어에서 판매되고 있는 뱅글입니다. 꼬임을 준 얇은 오픈 뱅글 형태이며, 컬러는 골드와 실버입니다. 기프트 래핑 옵션도 있습니다. 최신 가격·재고는 공식 판매 페이지에서 확인해 주세요.",
     pointsTitle: "GLUCK Twist bangle이란",
     points: [
       "브랜드는 GLUCK(그루크)",
@@ -4156,7 +4156,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     productType: "브레이슬릿",
     excerpt: "실버 계열 체인의 존재감. 사이즈를 고를 수 있는 브레이슬릿.",
     intro:
-      "GLUCK(그루크)의 Anchor Chain Bracelet은 공식 온라인 스토어에서 판매되고 있는 체인 브레이슬릿입니다. 실버 계열 체인으로, 잠금 부분까지 보여 주는 디자인이 특징입니다. 사이즈는 S와 M 중에서 고를 수 있고, 기프트 래핑 옵션도 있습니다. 최신 가격·재고는 공식 판매 페이지에서 확인해 주세요. 정확한 상품 사진의 이용 조건을 확인 중이므로 안내 이미지를 표시합니다. 외관은 공식 상품 페이지에서 확인하세요.",
+      "GLUCK(그루크)의 Anchor Chain Bracelet은 공식 온라인 스토어에서 판매되고 있는 체인 브레이슬릿입니다. 실버 계열 체인으로, 잠금 부분까지 보여 주는 디자인이 특징입니다. 사이즈는 S와 M 중에서 고를 수 있고, 기프트 래핑 옵션도 있습니다. 최신 가격·재고는 공식 판매 페이지에서 확인해 주세요.",
     pointsTitle: "GLUCK Anchor Chain Bracelet이란",
     points: [
       "브랜드는 GLUCK(그루크)",
@@ -4196,7 +4196,7 @@ export const articleTranslationsKo: Record<string, ArticleTranslation> = {
     productType: "목걸이",
     excerpt: "지르코니아 한 알의 말굽 모티프. 골드와 실버 중에서 고를 수 있는 목걸이.",
     intro:
-      "GLUCK(그루크)의 Horseshoe Necklace는 공식 온라인 스토어에서 판매되고 있는 호스슈(말굽) 모티프 목걸이입니다. 공식에서는 지르코니아 한 알을 박아 넣은 디자인으로 소개하고 있습니다. 컬러는 골드와 실버입니다. 기프트 래핑 옵션도 있습니다. 최신 가격·재고 상황은 공식 판매 페이지에서 확인해 주세요. 정확한 상품 사진의 이용 조건을 확인 중이므로 안내 이미지를 표시합니다. 외관은 공식 상품 페이지에서 확인하세요.",
+      "GLUCK(그루크)의 Horseshoe Necklace는 공식 온라인 스토어에서 판매되고 있는 호스슈(말굽) 모티프 목걸이입니다. 공식에서는 지르코니아 한 알을 박아 넣은 디자인으로 소개하고 있습니다. 컬러는 골드와 실버입니다. 기프트 래핑 옵션도 있습니다. 최신 가격·재고 상황은 공식 판매 페이지에서 확인해 주세요.",
     points: [
       "브랜드는 GLUCK(그루크)",
       "제품명은 Horseshoe Necklace(호스슈 네클리스)",
