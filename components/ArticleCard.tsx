@@ -1,3 +1,4 @@
+import { getGuideEditorialPhoto, guidePhotoShortLabel } from "@/content/guide-editorial-photos";
 import Image from "next/image";
 import Link from "next/link";
 import type { Article } from "@/content/articles";
@@ -14,13 +15,14 @@ type ArticleCardProps = {
 export function ArticleCard({ article, locale = "ja" }: ArticleCardProps) {
   const category = getArticleCategory(article);
   const ui = getUi(locale);
-  const thumbnail = article.guideThumbnailImage ?? getArticleThumbnail(article);
-  const isRoundupCollage =
+  const editorialPhoto = getGuideEditorialPhoto(article.slug, locale);
+  const thumbnail = editorialPhoto ?? article.guideThumbnailImage ?? getArticleThumbnail(article);
+  const isRoundupCollage = !editorialPhoto && (
     Boolean(article.guideThumbnailImage) ||
     article.slug === "beauty-appliances-5-picks" ||
     article.slug === "desk-setup-5-picks" ||
     article.slug === "wireless-earbuds-under-10000" ||
-    article.slug === "refurbished-laptops-5-picks";
+    article.slug === "refurbished-laptops-5-picks");
 
   return (
     <article className="article-card">
@@ -44,11 +46,12 @@ export function ArticleCard({ article, locale = "ja" }: ArticleCardProps) {
             style={
               isRoundupCollage
                 ? { objectFit: "contain", objectPosition: "center" }
-                : { objectFit: "cover", objectPosition: "center" }
+                : { objectFit: "cover", objectPosition: editorialPhoto?.position ?? "center" }
             }
           />
         </div>
         <div className="article-card__body">
+          {editorialPhoto && <span className="guide-editorial-photo__label">{guidePhotoShortLabel[locale]}</span>}
           <p className="eyebrow">{category?.name}</p>
           <h3>{article.title}</h3>
           <p>{article.excerpt}</p>

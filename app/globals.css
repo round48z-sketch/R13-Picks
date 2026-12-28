@@ -4096,3 +4096,30 @@ img[src$="-rights-26.svg"], img[src$="-rights-27.svg"] { object-fit: contain !im
 /* Editorial spec tiles keep the dark palette; untouched photo/official ad artwork retains existing frames. */
 .roundup-hero__strip-cell:has(img[src$=".svg"]) { background:#14161a; }
 .roundup-hero__strip-cell:has(img[src$=".svg"]) .roundup-hero__strip-img-box { padding: 0; }
+
+
+/* Stage 39: editorial concept photography, not product imagery. */
+.guide-editorial-photo { margin-inline: auto; margin-bottom: 0; max-width: 100%; box-sizing: border-box; }
+.guide-editorial-photo img { opacity: 1; aspect-ratio: 16 / 9; object-fit: cover; }
+.guide-editorial-photo__caption {
+  color: #c1c1c1; background: #0b0b0b; text-align: right;
+  font-size: 12px; line-height: 1.5; padding: 7px 12px; margin: 0;
+}
+.guide-editorial-photo__label {
+  display: inline-block; width: fit-content; max-width: 100%;
+  color: #dedede; background: rgba(0,0,0,.58); border: 1px solid rgba(255,255,255,.22);
+  font-size: 11px; line-height: 1.4; padding: 3px 7px; border-radius: 2px; margin: 0 0 6px;
+  white-space: normal;
+}
+.guide-editorial-supplement {
+  min-width: 0; max-width: 100%; box-sizing: border-box; overflow: hidden;
+  margin: 20px 0 26px; padding: 12px; background: #0d0d0d; border: 1px solid var(--line);
+}
+.guide-editorial-supplement > h2 { color: #ddd; font-size: 15px; line-height: 1.5; margin: 0 0 7px; }
+.guide-editorial-supplement > p { color: #aaa; font-size: 12px; margin: 0 0 8px; }
+.guide-editorial-supplement .roundup-hero__strip-wrap { padding: 4px 0 !important; width: 100%; border: 0; }
+.guide-editorial-supplement .roundup-hero__strip {
+  width: 100% !important; margin: 0 !important; display: flex !important; padding: 0 !important;
+  justify-content: flex-start !important; overflow-x: auto !important;
+}
+.guide-editorial-supplement .roundup-hero__strip-cell { flex: 0 0 90px !important; }

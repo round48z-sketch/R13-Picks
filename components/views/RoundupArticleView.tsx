@@ -1,3 +1,4 @@
+import { getGuideEditorialPhoto, guidePhotoCaption, guidePhotoSupplement } from "@/content/guide-editorial-photos";
 import { EditorialAlternativeGuides } from "@/components/EditorialAlternativeGuides";
 import { getShareImagePath } from "@/lib/editorial-image";
 import { EditorialDisclosure } from "@/components/EditorialDisclosure";
@@ -59,6 +60,7 @@ export function RoundupArticleView({
   const sourceLabel = { ja: "確認した販売元・公式資料", en: "Seller and official sources", ko: "판매처 및 공식 자료", zh: "销售方与官方资料" }[locale];
   const adMaterialLabel = { ja: "PR｜商品写真から楽天市場の商品ページへ", en: "Ad · Product photo links to Rakuten", ko: "광고 · 상품 사진을 누르면 라쿠텐 상품 페이지", zh: "广告 · 商品图片链接至乐天商品页" }[locale];
   const a8Label = isExtraGuide ? { ja: "PR｜商品写真から販売元の商品ページへ", en: "Ad · Product photo links to the seller", ko: "광고 · 상품 사진을 누르면 판매처 페이지", zh: "广告 · 商品图片链接至销售方商品页" }[locale] : { ja: "PR｜商品写真からe☆イヤホンの商品ページへ", en: "Ad · Product photo links to e☆earphone", ko: "광고 · 상품 사진을 누르면 e☆이어폰 상품 페이지", zh: "广告 · 商品图片链接至 e☆earphone 商品页" }[locale];
+  const editorialPhoto = getGuideEditorialPhoto(article.slug, locale);
   const hero = article.heroImage ?? article.image;
   const url = `${getSiteUrl()}${localizePath(`/picks/${article.slug}`, locale)}`;
   const jsonLdImage = getShareImagePath(hero.src).startsWith("http") ? getShareImagePath(hero.src) : `${getSiteUrl()}${getShareImagePath(hero.src)}`;
@@ -182,6 +184,34 @@ export function RoundupArticleView({
       </section>
     ) : null;
 
+  const modelStrip = (
+          <div className="roundup-hero__strip-wrap" aria-label={editorialPhoto ? guidePhotoSupplement[locale].title : "掲載モデル比較ビジュアル"}>
+            <div className="roundup-hero__strip">
+              {picks.map((pick, index) => (
+                <Link
+                  key={pick.slug}
+                  href={localizePath(`/picks/${pick.slug}`, locale)}
+                  className="roundup-hero__strip-cell"
+                  title={pick.name}
+                >
+                  <div className="roundup-hero__strip-img-box">
+                    <Image
+                      src={pick.image.src}
+                      alt={pick.image.alt}
+                      width={pick.image.width || 400}
+                      height={pick.image.height || 400}
+                      priority={!editorialPhoto && index < 7}
+                      sizes="(max-width: 768px) 110px, 150px"
+                      unoptimized={pick.image.src.includes("thumbnail.image.rakuten.co.jp/@0_gold/")}
+                      className="roundup-hero__strip-img"
+                    />
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+  );
+
   return (
     <article className={isDiscoveryGuide ? `${roundupPageClass} roundup-page--discovery` : roundupPageClass}>
       {directPurchase && <style>{`
@@ -254,32 +284,13 @@ export function RoundupArticleView({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="roundup-hero">
-        {picks.length > 0 && !officialMaterials ? (
-          <div className="roundup-hero__strip-wrap" aria-label="掲載モデル比較ビジュアル">
-            <div className="roundup-hero__strip">
-              {picks.map((pick, index) => (
-                <Link
-                  key={pick.slug}
-                  href={localizePath(`/picks/${pick.slug}`, locale)}
-                  className="roundup-hero__strip-cell"
-                  title={pick.name}
-                >
-                  <div className="roundup-hero__strip-img-box">
-                    <Image
-                      src={pick.image.src}
-                      alt={pick.image.alt}
-                      width={pick.image.width || 400}
-                      height={pick.image.height || 400}
-                      priority={index < 7}
-                      sizes="(max-width: 768px) 110px, 150px"
-                      unoptimized={pick.image.src.includes("thumbnail.image.rakuten.co.jp/@0_gold/")}
-                      className="roundup-hero__strip-img"
-                    />
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
+        {editorialPhoto ? (
+          <figure className="roundup-hero__banner guide-editorial-photo">
+            <Image src={editorialPhoto.src} alt={editorialPhoto.alt} width={editorialPhoto.width} height={editorialPhoto.height} priority sizes="100vw" />
+            <figcaption className="guide-editorial-photo__caption">{guidePhotoCaption[locale]}</figcaption>
+          </figure>
+        ) : picks.length > 0 && !officialMaterials ? (
+          modelStrip
         ) : (
           <div className="roundup-hero__banner">
             <Image
@@ -307,6 +318,13 @@ export function RoundupArticleView({
 
       <div className="narrow article-body roundup-body">
         <p className="article-intro">{article.intro}</p>
+        {editorialPhoto && picks.length > 0 && !officialMaterials ? (
+          <section className="guide-editorial-supplement">
+            <h2>{guidePhotoSupplement[locale].title}</h2>
+            <p>{guidePhotoSupplement[locale].detail}</p>
+            {modelStrip}
+          </section>
+        ) : null}
 
         {picks.length > 0 ? (
           <section className="roundup-overview" aria-labelledby="roundup-overview-heading">
