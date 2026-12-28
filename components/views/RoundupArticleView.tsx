@@ -343,11 +343,11 @@ export function RoundupArticleView({
               const a8Html = paused ? undefined : getA8ProductLinkHtml(pick.slug);
               const moshimoHtml = !paused && !officialMaterials && !a8Html && reviewedMoshimoForGuide.has(pick.slug) ? getMoshimoProductLinkHtml(pick.slug) : undefined;
               const officialHtml = !paused && officialMaterials && !isTrialGuide ? (isNightGuide ? reviewMaterial("nightImageAds",pick.slug,nightImageAds[pick.slug]) : reviewMaterial("pilotMoshimoMaterials",pick.slug,getPilotMoshimoMaterial(pick.slug))) : undefined;
-              const newImageHtml = !paused && !isTrialGuide && !officialHtml && !(!officialMaterials && a8Html) && !moshimoHtml ? getAdditionalOfficialImage(pick.slug) : undefined;
+              const newImageHtml = !paused && !officialHtml && !(!officialMaterials && a8Html) && !moshimoHtml ? getAdditionalOfficialImage(pick.slug) : undefined;
               const trialTracking = { articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale };
               return (
                 <article key={pick.slug} id={`guide-pick-${pick.slug}`} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
-                  {isTrialGuide && !paused ? <div className="roundup-pick-card__official-photo" data-product-photo-slot={pick.slug} data-photo-source="trial"><TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="photo" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /></div> : officialMaterials && officialHtml ? (
+                  {isTrialGuide && !paused && !newImageHtml ? <div className="roundup-pick-card__official-photo" data-product-photo-slot={pick.slug} data-photo-source="trial"><TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="photo" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /></div> : officialMaterials && officialHtml ? (
                     <div className="roundup-pick-card__official-photo" data-product-photo-slot={pick.slug} data-photo-source={isNightGuide?"night":"pilot"}>
                       {isA8NightGuide ? (
                         <div className="roundup-official-ad" aria-label={a8Label}>
