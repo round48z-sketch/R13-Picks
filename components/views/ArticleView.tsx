@@ -1,3 +1,4 @@
+import { isProductConcept, guidePhotoCaption } from "@/content/guide-editorial-photos";
 import { EditorialAlternativeGuides } from "@/components/EditorialAlternativeGuides";
 import { getShareImagePath } from "@/lib/editorial-image";
 import Image from "next/image";
@@ -90,6 +91,9 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
           />
         )}
       </div>
+      {isProductConcept(article.slug, hero.src) && (!a8ProductLinkHtml || process.env.VERCEL_ENV !== "production") && (
+        <p className="guide-editorial-photo__caption narrow">{guidePhotoCaption[locale]}</p>
+      )}
 
       <div className="narrow article-head">
         <p className="eyebrow">
