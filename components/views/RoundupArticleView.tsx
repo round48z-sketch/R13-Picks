@@ -1,4 +1,4 @@
-import { getGuideEditorialPhoto, guidePhotoCaption, guidePhotoSupplement } from "@/content/guide-editorial-photos";
+import { getGuideEditorialPhoto, getProductConceptPhoto, isProductConcept, guidePhotoCaption, guidePhotoShortLabel, guidePhotoSupplement } from "@/content/guide-editorial-photos";
 import { EditorialAlternativeGuides } from "@/components/EditorialAlternativeGuides";
 import { getShareImagePath } from "@/lib/editorial-image";
 import Image from "next/image";
@@ -44,6 +44,7 @@ export function RoundupArticleView({
 }: RoundupArticleViewProps) {
   const ui = getUi(locale);
   const picks = article.picks ?? [];
+  const hasConceptPicks = picks.some((pick) => isProductConcept(pick.slug, pick.image.src));
   const officialMaterials = article.roundupUseOfficialMoshimo === true;
   const isDayGuide = article.slug === deskGuideSlug || article.slug === hubGuideSlug || article.slug === robotGuideSlug || article.slug === chairGuideSlug || article.slug === speakerGuideSlug;
   const isTrialGuide = trialGuideSlugs.some(slug => slug === article.slug);
@@ -184,7 +185,7 @@ export function RoundupArticleView({
     ) : null;
 
   const modelStrip = (
-          <div className="roundup-hero__strip-wrap" aria-label={editorialPhoto ? guidePhotoSupplement[locale].title : "掲載モデル比較ビジュアル"}>
+          <div className="roundup-hero__strip-wrap" aria-label={hasConceptPicks ? guidePhotoCaption[locale] : editorialPhoto ? guidePhotoSupplement[locale].title : "掲載モデル比較ビジュアル"}>
             <div className="roundup-hero__strip">
               {picks.map((pick, index) => (
                 <Link
@@ -208,6 +209,7 @@ export function RoundupArticleView({
                 </Link>
               ))}
             </div>
+            {hasConceptPicks && <p className="guide-editorial-photo__caption">{guidePhotoCaption[locale]}</p>}
           </div>
   );
 
@@ -319,7 +321,7 @@ export function RoundupArticleView({
         {editorialPhoto && picks.length > 0 && !officialMaterials ? (
           <section className="guide-editorial-supplement">
             <h2>{guidePhotoSupplement[locale].title}</h2>
-            <p>{guidePhotoSupplement[locale].detail}</p>
+            <p>{hasConceptPicks ? guidePhotoCaption[locale] : guidePhotoSupplement[locale].detail}</p>
             {modelStrip}
           </section>
         ) : null}
@@ -346,6 +348,7 @@ export function RoundupArticleView({
                   </div>}
                   <div className="roundup-overview-card__body">
                     <p className="roundup-overview-card__name">{pick.name}</p>
+                    {!officialMaterials && isProductConcept(pick.slug, pick.image.src) && <span className="guide-editorial-photo__label">{guidePhotoShortLabel[locale]}</span>}
                     <p className="roundup-overview-card__label">{pick.shortLabel}</p>
                     {pick.priceGuide && <p className="roundup-overview-card__price">{pick.priceGuide}</p>}
                     <span className="roundup-overview-card__cta">{pick.linkLabel ?? ui.readMore}</span>
@@ -390,8 +393,10 @@ export function RoundupArticleView({
             {picks.map((pick) => {
               const paused = pausedPurchases[pick.slug] || pausedComparisonPurchases[article.slug]?.[pick.slug];
               const acerJapanDirect = article.slug === monitorGuideSlug && ["acer-ek241ygbmix", "acer-ek271p6bi"].includes(pick.slug) && !paused && affiliateLinks[pick.slug]?.startsWith("https://px.a8.net/");
-              const acerDiagram = acerJapanDirect ? getArticleBySlug(pick.slug)?.image : undefined;
-              const safeDiagram = getArticleBySlug(pick.slug)?.image ?? pick.image;
+              const conceptPhoto = getProductConceptPhoto(pick.slug, locale);
+              const rawDiagram = getArticleBySlug(pick.slug)?.image ?? pick.image;
+              const safeDiagram = rawDiagram.src.endsWith(".svg") || /^gluck-(twist-bangle|anchor-chain-bracelet|horseshoe-necklace)$/.test(pick.slug) ? conceptPhoto ?? rawDiagram : rawDiagram;
+              const acerDiagram = acerJapanDirect ? safeDiagram : undefined;
               const a8Html = paused ? undefined : getA8ProductLinkHtml(pick.slug);
               const officialHtml = !paused && officialMaterials && !isTrialGuide ? (isNightGuide ? reviewMaterial("nightImageAds",pick.slug,nightImageAds[pick.slug]) : reviewMaterial("pilotMoshimoMaterials",pick.slug,getPilotMoshimoMaterial(pick.slug))) : undefined;
               const trialTracking = { articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale };
@@ -407,8 +412,8 @@ export function RoundupArticleView({
                       ) : <MoshimoOfficialMaterial html={officialHtml} label={adMaterialLabel} tracking={{ articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale }} />}
                     </div>
                   ) : acerDiagram ? <div className="roundup-pick-card__media">
-                    <Image src={acerDiagram.src} alt={pick.name + " — " + {ja:"編集部の仕様図（商品写真ではありません）",en:"Editorial specification graphic (not a product photo)",ko:"편집 사양 그림(상품 사진 아님)",zh:"编辑规格图（非商品照片）"}[locale]} fill sizes="(max-width: 720px) 100vw, 280px" style={{objectFit:"contain"}} />
-                  </div> : officialMaterials && safeDiagram?.src.startsWith("/images/") ? <div className="roundup-pick-card__media"><Image src={safeDiagram.src} alt={safeDiagram.alt} fill sizes="(max-width: 720px) 100vw, 280px" style={{objectFit:"contain"}} /></div> : !officialMaterials ? <div
+                    <Image src={acerDiagram.src} alt={isProductConcept(pick.slug, acerDiagram.src) ? guidePhotoCaption[locale] : pick.name + " — " + {ja:"編集部の仕様図（商品写真ではありません）",en:"Editorial specification graphic (not a product photo)",ko:"편집 사양 그림(상품 사진 아님)",zh:"编辑规格图（非商品照片）"}[locale]} fill sizes="(max-width: 720px) 100vw, 280px" style={{objectFit:isProductConcept(pick.slug, acerDiagram.src) ? "cover" : "contain"}} />
+                  </div> : officialMaterials && safeDiagram?.src.startsWith("/images/") ? <div className="roundup-pick-card__media"><Image src={safeDiagram.src} alt={safeDiagram.alt} fill sizes="(max-width: 720px) 100vw, 280px" style={{objectFit:isProductConcept(pick.slug, safeDiagram.src) ? "cover" : "contain"}} /></div> : !officialMaterials ? <div
                     className={
                       a8Html
                         ? "roundup-pick-card__media roundup-pick-card__media--a8"
@@ -432,6 +437,7 @@ export function RoundupArticleView({
                     <h3>
                       <Link href={isDiscoveryGuide ? `#guide-detail-${pick.slug}` : localizePath(`/picks/${pick.slug}`, locale)}>{pick.name}</Link>
                     </h3>
+                    {(!(isTrialGuide && !paused) && !(officialMaterials && officialHtml) && ((officialMaterials && isProductConcept(pick.slug, safeDiagram.src)) || (!officialMaterials && !a8Html && isProductConcept(pick.slug, pick.image.src)))) && <span className="guide-editorial-photo__label">{guidePhotoShortLabel[locale]}</span>}
                     <p className="roundup-pick-card__tagline">{pick.tagline}</p>
                     {pick.priceGuide && <p className="roundup-pick-card__price">{pick.priceGuide}</p>}
                     {pick.tags.length > 0 ? (
