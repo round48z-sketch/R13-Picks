@@ -1,3 +1,6 @@
+import { EditorialAlternativeGuides } from "@/components/EditorialAlternativeGuides";
+import { getShareImagePath } from "@/lib/editorial-image";
+import { EditorialDisclosure } from "@/components/EditorialDisclosure";
 import Image from "next/image";
 import { TrialProductAd } from "./TrialProductAd";
 import { trialGuideSlugs, trialSourceLabel } from "@/content/trial-editorial-20261225";
@@ -17,7 +20,8 @@ import { deskGuideSlug, hubGuideSlug, robotGuideSlug, chairGuideSlug, speakerGui
 import { miniGuideSlug, panGuideSlug } from "@/content/discovery-editorial-20261223";
 import { walletGuideSlug, dryerGuideSlug } from "@/content/extra-editorial-20261223";
 import { getPilotMoshimoMaterial } from "@/content/pilot-moshimo-rakuten-materials";
-import { affiliateLinks } from "@/content/affiliate-links";
+import { reviewMaterial } from "@/content/ad-material-review";
+import { getAffiliateUrl, affiliateLinks } from "@/content/affiliate-links";
 import type { Locale } from "@/content/i18n/config";
 import { getUi } from "@/content/i18n/ui";
 import { getSiteUrl, siteConfig } from "@/content/site";
@@ -57,7 +61,7 @@ export function RoundupArticleView({
   const a8Label = isExtraGuide ? { ja: "PR｜商品写真から販売元の商品ページへ", en: "Ad · Product photo links to the seller", ko: "광고 · 상품 사진을 누르면 판매처 페이지", zh: "广告 · 商品图片链接至销售方商品页" }[locale] : { ja: "PR｜商品写真からe☆イヤホンの商品ページへ", en: "Ad · Product photo links to e☆earphone", ko: "광고 · 상품 사진을 누르면 e☆이어폰 상품 페이지", zh: "广告 · 商品图片链接至 e☆earphone 商品页" }[locale];
   const hero = article.heroImage ?? article.image;
   const url = `${getSiteUrl()}${localizePath(`/picks/${article.slug}`, locale)}`;
-  const jsonLdImage = hero.src.startsWith("http") ? hero.src : `${getSiteUrl()}${hero.src}`;
+  const jsonLdImage = getShareImagePath(hero.src).startsWith("http") ? getShareImagePath(hero.src) : `${getSiteUrl()}${getShareImagePath(hero.src)}`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -263,7 +267,7 @@ export function RoundupArticleView({
                   <div className="roundup-hero__strip-img-box">
                     <Image
                       src={pick.image.src}
-                      alt={pick.name}
+                      alt={pick.image.alt}
                       width={pick.image.width || 400}
                       height={pick.image.height || 400}
                       priority={index < 7}
@@ -297,6 +301,7 @@ export function RoundupArticleView({
           <p className="roundup-hero__type">{article.productType}</p>
           <h1>{article.title}</h1>
           <p className="pr-note">{ui.prNote}</p>
+          <EditorialDisclosure locale={locale} />
         </div>
       </div>
 
@@ -368,8 +373,11 @@ export function RoundupArticleView({
             <h2 id="roundup-picks-heading">{article.picksTitle ?? ui.readMore}</h2>
             {picks.map((pick) => {
               const paused = pausedPurchases[pick.slug] || pausedComparisonPurchases[article.slug]?.[pick.slug];
+              const acerJapanDirect = article.slug === monitorGuideSlug && ["acer-ek241ygbmix", "acer-ek271p6bi"].includes(pick.slug) && !paused && affiliateLinks[pick.slug]?.startsWith("https://px.a8.net/");
+              const acerDiagram = acerJapanDirect ? getArticleBySlug(pick.slug)?.image : undefined;
+              const safeDiagram = getArticleBySlug(pick.slug)?.image ?? pick.image;
               const a8Html = paused ? undefined : getA8ProductLinkHtml(pick.slug);
-              const officialHtml = !paused && officialMaterials && !isTrialGuide ? (isNightGuide ? nightImageAds[pick.slug] : getPilotMoshimoMaterial(pick.slug)) : undefined;
+              const officialHtml = !paused && officialMaterials && !isTrialGuide ? (isNightGuide ? reviewMaterial("nightImageAds",pick.slug,nightImageAds[pick.slug]) : reviewMaterial("pilotMoshimoMaterials",pick.slug,getPilotMoshimoMaterial(pick.slug))) : undefined;
               const trialTracking = { articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale };
               return (
                 <article key={pick.slug} id={isDiscoveryGuide ? `guide-pick-${pick.slug}` : undefined} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
@@ -382,7 +390,9 @@ export function RoundupArticleView({
                         </div>
                       ) : <MoshimoOfficialMaterial html={officialHtml} label={adMaterialLabel} tracking={{ articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale }} />}
                     </div>
-                  ) : !officialMaterials ? <div
+                  ) : acerDiagram ? <div className="roundup-pick-card__media">
+                    <Image src={acerDiagram.src} alt={pick.name + " — " + {ja:"編集部の仕様図（商品写真ではありません）",en:"Editorial specification graphic (not a product photo)",ko:"편집 사양 그림(상품 사진 아님)",zh:"编辑规格图（非商品照片）"}[locale]} fill sizes="(max-width: 720px) 100vw, 280px" style={{objectFit:"contain"}} />
+                  </div> : officialMaterials && safeDiagram?.src.startsWith("/images/") ? <div className="roundup-pick-card__media"><Image src={safeDiagram.src} alt={safeDiagram.alt} fill sizes="(max-width: 720px) 100vw, 280px" style={{objectFit:"contain"}} /></div> : !officialMaterials ? <div
                     className={
                       a8Html
                         ? "roundup-pick-card__media roundup-pick-card__media--a8"
@@ -448,13 +458,14 @@ export function RoundupArticleView({
                       >
                         {pick.linkLabel ?? ui.readMore}
                       </Link>
-                      {isTrialGuide && !paused ? <TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="purchase" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /> : directPurchase && !paused && (officialHtml || (isNightGuide && nightPurchaseAds[pick.slug]?.[locale])) && (
-                        <RoundupMoshimoPurchase slug={pick.slug} locale={locale} officialHtml={isNightGuide ? nightPurchaseAds[pick.slug]?.[locale] : undefined} tracking={{
+                      {isTrialGuide && !paused ? <TrialProductAd id={pick.slug} locale={locale} name={pick.name} placement="purchase" productionBuild={process.env.VERCEL_ENV === "production"} tracking={trialTracking} /> : directPurchase && !paused && (
+                        <RoundupMoshimoPurchase slug={pick.slug} locale={locale} officialHtml={isNightGuide ? nightPurchaseAds[pick.slug]?.[locale] : undefined} materialSource={isNightGuide ? "nightPurchaseAds" : "RoundupMoshimoPurchase"} tracking={{
                           articleSlug: article.slug, articleTitle: article.title, productName: pick.name,
                           category: article.category, language: locale,
                         }} />
                       )}
-                      {!paused && !officialMaterials && affiliateLinks[pick.slug] ? (
+                      {acerJapanDirect ? <AffiliateButton slug={pick.slug} label={{ja:"日本公式ストアを見る",en:"View Japan store",ko:"일본 공식 스토어 보기",zh:"查看日本官方商店"}[locale]} className="cta-button--inline" tracking={trialTracking} /> : null}
+                      {!paused && !officialMaterials && getAffiliateUrl(pick.slug) ? (
                         <AffiliateButton
                           slug={pick.slug}
                           label={ui.viewProduct}
@@ -517,6 +528,7 @@ export function RoundupArticleView({
         {article.sourceLinks && article.sourceLinks.length > 0 && (
           <section><h2>{sourceLabel}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} rel="noopener noreferrer" target="_blank">{isTrialGuide ? trialSourceLabel(source.url, locale, source.label) : isNightGuide ? nightSourceLabel(source.url, locale, source.label) : source.label}</a></li>)}</ul></section>
         )}
+        <EditorialAlternativeGuides slug={article.slug} locale={locale} />
         <AdSlot size="rectangle" />
       </div>
 

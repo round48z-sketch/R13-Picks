@@ -30,6 +30,7 @@ export type ArticleTranslation = {
   note?: string;
   ctaLabel: string;
   imageAlt: string;
+  sourceLinks?: Article["sourceLinks"];
   overviewTitle?: string;
   comparisonTable?: ComparisonTable;
   picksTitle?: string;

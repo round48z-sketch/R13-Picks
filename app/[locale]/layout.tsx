@@ -1,3 +1,5 @@
+import { SiteRootLayout } from "@/components/SiteRootLayout";
+export { metadata } from "@/components/SiteRootLayout";
 import { notFound } from "next/navigation";
 import { isPrefixedLocale, prefixedLocales } from "@/content/i18n/config";
 
@@ -15,5 +17,5 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
   if (!isPrefixedLocale(locale)) {
     notFound();
   }
-  return children;
+  return <SiteRootLayout locale={locale}>{children}</SiteRootLayout>;
 }

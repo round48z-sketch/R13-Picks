@@ -6,7 +6,7 @@ export const siteConfig = {
     "R13 Picksは、暮らしに馴染むモノを紹介するメディアです。オーディオ、ガジェット、時計、ファッション、デスク、ライフスタイルから、毎日に取り入れたいものだけを選びます。",
   email: "r13picks@gmail.com",
   locale: "ja_JP",
-  defaultOgImage: "/images/articles/earbuds-matte.jpg",
+  defaultOgImage: "/images/articles/laptop-stand-comparison-2.jpg",
 };
 
 export function getSiteUrl() {

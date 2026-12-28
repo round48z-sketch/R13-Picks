@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="KPS24 plate size, temperature range and domestic power specifications. Editorial graphic, not a product photo.">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202220"/><stop offset="1" stop-color="#111211"/></linearGradient></defs>
+  <rect width="800" height="800" fill="url(#bg)"/><rect x="28" y="28" width="744" height="744" rx="12" fill="none" stroke="#524f48"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+  <text x="68" y="85" font-size="18" font-weight="700" fill="#cbb99d" letter-spacing="3">R13 PICKS / SPEC NOTES</text>
+  <path d="M68 111H732" stroke="#514d44"/>
+  <text x="68" y="164" font-size="34" fill="#f4f0ea" font-weight="600">SAPPHIRE STRAIGHT PRO</text>
+  <text x="68" y="198" font-size="20" fill="#a8a59e" letter-spacing="1">KPS24 · SALON-ORIENTED</text>
+  <g fill="none" stroke="#cebc9f" stroke-width="2">
+    <rect x="88" y="245" width="88" height="320" rx="11"/>
+    <path d="M88 229h88m-88 6v-12m88 12v-12M194 245v320m-7-320h14m-14 320h14"/>
+    <path d="M113 251v308m38-308v308" opacity=".2"/>
+  </g>
+  <text x="132" y="224" text-anchor="middle" fill="#cbb99d" font-size="14">24 mm</text>
+  <text x="214" y="405" fill="#cbb99d" font-size="15" transform="rotate(-90 214 405)" text-anchor="middle">100 mm</text>
+  <text x="88" y="602" fill="#a8a59e" font-size="14">PLATE SIZE</text>
+  <path d="M263 235v370" stroke="#514d44"/>
+  <text x="294" y="296" fill="#f4f0ea" font-size="53" font-weight="700">50–220°C</text>
+  <text x="296" y="330" fill="#cbb99d" font-size="18">18 temperature settings</text>
+  <path d="M294 365H720" stroke="#514d44"/>
+  <text x="294" y="421" fill="#f4f0ea" font-size="42" font-weight="700">1 sec</text>
+  <text x="296" y="455" fill="#cbb99d" font-size="18">Count-tone interval</text>
+  <path d="M294 487H720" stroke="#514d44"/>
+  <text x="294" y="539" fill="#f4f0ea" font-size="38" font-weight="700">AC 100V</text>
+  <text x="296" y="570" fill="#cbb99d" font-size="18">Japan only · 50/60Hz</text>
+  <path d="M68 652H732" stroke="#514d44"/>
+  <text x="68" y="691" font-size="16" fill="#b0ada6">Published specifications · not measured</text>
+  <text x="68" y="721" font-size="17" fill="#cbb99d" font-weight="700" letter-spacing=".5">EDITORIAL GRAPHIC / NOT A PRODUCT PHOTO</text>
+  </g>
+</svg>

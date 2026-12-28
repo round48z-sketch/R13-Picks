@@ -153,8 +153,7 @@ export const nightGuides:Article[]=[
  ...discoveryGuides,
  ...extraGuides,
  articleBase(monitorGuideSlug,monJA,"gadget",[m24,m27,"work-gadgets-recommendations-10","laptop-stand-comparison-2"],[
-  {label:"Acer EK241YGbmix｜公式仕様・販売",url:"https://store.acer.com/ja-jp/acer-23-8-ek241ygbmix"},{label:"Acer EK271P6bi｜公式仕様・販売",url:"https://store.acer.com/ja-jp/acer-ek271p6bi"},
-  {label:"Acer Direct EK241YGbmix｜楽天市場",url:"https://item.rakuten.co.jp/acer-direct/ek241ygbmix/"},{label:"Acer Direct EK271P6bi｜楽天市場",url:"https://item.rakuten.co.jp/acer-direct/ek271p6bi/"}],"pc-monitor"),
+  {label:"Acer EK241YGbmix｜公式仕様・販売",url:"https://store.acer.com/ja-jp/acer-23-8-ek241ygbmix"},{label:"Acer EK271P6bi｜公式仕様・販売",url:"https://store.acer.com/ja-jp/acer-ek271p6bi"}],"pc-monitor"),
  articleBase(headphoneGuideSlug,hpJA,"audio",[space,ult,"black-wireless-earbuds","wireless-earbuds-under-10000"],[
   {label:"Anker Japan｜Soundcore Space 2",url:"https://www.ankerjapan.com/products/d1402"},
   {label:"Sony｜ULT WEAR 仕様",url:"https://www.sony.jp/headphone/products/ULT_WEAR/spec.html"},

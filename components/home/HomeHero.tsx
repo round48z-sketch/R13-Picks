@@ -53,6 +53,7 @@ export function HomeHero({ locale = "ja", searchEntries }: HomeHeroProps) {
   const imageAlt = homeHeroImageAlt[locale];
 
   return (
+    <>
     <section
       className="home-hero"
       aria-label={ui.homeHeroAria}
@@ -76,6 +77,7 @@ export function HomeHero({ locale = "ja", searchEntries }: HomeHeroProps) {
             alt={imageAlt}
             fill
             priority
+            unoptimized
             sizes="100vw"
             className={
               hasMobileArt
@@ -90,6 +92,7 @@ export function HomeHero({ locale = "ja", searchEntries }: HomeHeroProps) {
             alt={imageAlt}
             fill
             priority
+            unoptimized
             sizes="100vw"
             className="home-hero__image home-hero__image--mobile"
           />
@@ -144,5 +147,9 @@ export function HomeHero({ locale = "ja", searchEntries }: HomeHeroProps) {
         ) : null}
       </div>
     </section>
+    {hasImage && (
+      <p className="home-hero__attribution">Created with Grok</p>
+    )}
+    </>
   );
 }
