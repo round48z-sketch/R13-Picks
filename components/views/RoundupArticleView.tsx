@@ -1,7 +1,6 @@
 import { getGuideEditorialPhoto, guidePhotoCaption, guidePhotoSupplement } from "@/content/guide-editorial-photos";
 import { EditorialAlternativeGuides } from "@/components/EditorialAlternativeGuides";
 import { getShareImagePath } from "@/lib/editorial-image";
-import { EditorialDisclosure } from "@/components/EditorialDisclosure";
 import Image from "next/image";
 import { TrialProductAd } from "./TrialProductAd";
 import { trialGuideSlugs, trialSourceLabel } from "@/content/trial-editorial-20261225";
@@ -312,7 +311,6 @@ export function RoundupArticleView({
           <p className="roundup-hero__type">{article.productType}</p>
           <h1>{article.title}</h1>
           <p className="pr-note">{ui.prNote}</p>
-          <EditorialDisclosure locale={locale} />
         </div>
       </div>
 
