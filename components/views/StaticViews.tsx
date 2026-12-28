@@ -26,6 +26,7 @@ function StaticProse({ page }: { page: StaticPageCopy }) {
           ))}
         </div>
       ))}
+      {page.resourceLinks?.length ? <ul>{page.resourceLinks.map(link => <li key={link.url}><a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a></li>)}</ul> : null}
     </div>
   );
 }

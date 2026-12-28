@@ -1,3 +1,6 @@
+import { reviewMaterial } from "./ad-material-review";
+import { pausedPurchases } from "./purchase-availability";
+
 /**
  * アフィリエイトリンク一覧
  *
@@ -7,12 +10,20 @@
  * キーは記事の slug と一致させます。
  */
 export const affiliateLinks: Record<string, string> = {
+  "acer-vg270s6bmix": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-vg270s6bmix",
+  "acer-swift-air-16-sfa16-61m-n73y": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-sfa16-61m-n73y",
+  "acer-ek241ygbmix": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-23-8-ek241ygbmix",
+  "acer-chromebook-315-cb315-7h-h18p": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-cb315-7h-h18p",
+  "acer-extensa-15-ex215-24-a38u": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-ex215-24-a38u",
+  "acer-aspire-lite-15-al15-74p-n76y": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-al15-74p-n76y",
+  "acer-pm161qta1bmiuux": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-pm161qta1bmiuux",
+  "acer-ek271p6bi": "https://px.a8.net/svt/ejp?a8mat=4BCGFK+4J4UUI+5G54+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.acer.com%2Fja-jp%2Facer-ek271p6bi",
   "ugreen-45418-laptop-stand":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F45418%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fugreen-gear%2Fi%2F10000982%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F45418%2F",
   "wayetto-wtps0006-laptop-stand":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwayetto%2Fwtps0006%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwayetto%2Fi%2F10000152%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwayetto%2Fwtps0006%2F",
   "wasser90-led-clamp-light":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fwasser90%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frennkou-syouji%2Fi%2F10019527%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fwasser90%2F",
   "led-deco-light-001":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frennkou-syouji%2Fdeko0001%2F",
   "wasser27-led-desk-light":
@@ -24,7 +35,7 @@ export const affiliateLinks: Record<string, string> = {
   "sanwa-direct-800-led079":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanwadirect%2F800-led079%2F",
   "atrise-y0662-led-desk-light":
-    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fy0662%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-risecreation%2Fi%2F10004386%2F",
+    "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fy0662%2F",
   "elecom-ec-ac8565wh-65w-charger":
     "//af.moshimo.com/af/c/click?a_id=5804358&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550305549%2F",
   "ugreen-55897-65w-retractable-charger":
@@ -150,7 +161,7 @@ export const affiliateLinks: Record<string, string> = {
   "life-pocket-sacoche-wallet":
     "https://px.a8.net/svt/ejp?a8mat=4BAE5C+7H40IY+4Q2I+BW0YB&a8ejpredirect=https%3A%2F%2Fstore.life-pocket.jp%2Fproducts%2Fbg001",
   "gluck-sonne-coin-necklace":
-    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fcollections%2Fall%2Fproducts%2Fsonne-coin-necklace",
+    "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Fsonne-coin-necklace",
   "gluck-twist-bangle":
     "https://px.a8.net/svt/ejp?a8mat=4BC2EG+6NXRVU+56MC+BW0YB&a8ejpredirect=https%3A%2F%2Fgluck.style%2Fproducts%2Ftwist-bangle",
   "gluck-anchor-chain-bracelet":
@@ -188,5 +199,5 @@ export const affiliateLinks: Record<string, string> = {
 };
 
 export function getAffiliateUrl(slug: string) {
-  return affiliateLinks[slug];
+  return pausedPurchases[slug] ? undefined : reviewMaterial("affiliateLinks",slug,affiliateLinks[slug]);
 }

@@ -28,8 +28,8 @@ export const homeHeroConfig = {
 } as const;
 
 export const homeHeroImageAlt: Record<Locale, string> = {
-  ja: "R13 Picksのヒーロービジュアル",
-  en: "R13 Picks hero visual",
-  ko: "R13 Picks 히어로 비주얼",
-  zh: "R13 Picks 首页主视觉",
+  ja: "ヘッドホンを着けた女性のAI生成イメージ",
+  en: "AI-generated editorial image of a woman wearing headphones",
+  ko: "헤드폰을 착용한 여성의 AI 생성 이미지",
+  zh: "佩戴耳机的女性 AI 生成图像",
 };

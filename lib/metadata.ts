@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getShareImagePath } from "@/lib/editorial-image";
 import { getSiteUrl, siteConfig } from "@/content/site";
 import { localeOgLocale, type Locale } from "@/content/i18n/config";
 import { getAlternateLanguagePaths, localizePath } from "@/lib/i18n/path";
@@ -26,7 +27,8 @@ export function buildMetadata({
   const siteUrl = getSiteUrl();
   const localizedPath = localizePath(path, locale);
   const url = `${siteUrl}${localizedPath === "/" ? "/" : localizedPath}`;
-  const imageUrl = image.startsWith("http") ? image : `${siteUrl}${image}`;
+  const shareImage = getShareImagePath(image);
+  const imageUrl = shareImage.startsWith("http") ? shareImage : `${siteUrl}${shareImage}`;
   const languages = getAlternateLanguagePaths(path);
   const absoluteLanguages = Object.fromEntries(
     Object.entries(languages).map(([key, value]) => [
@@ -53,8 +55,7 @@ export function buildMetadata({
       images: [
         {
           url: imageUrl,
-          width: 1200,
-          height: 1500,
+          ...(shareImage !== image ? { width: 1200, height: 630 } : {}),
           alt: title,
         },
       ],
@@ -84,7 +85,7 @@ export function buildHomeMetadata(locale: Locale): Metadata {
     path: "/",
     locale,
   });
-  const homeOgImageUrl = `${getSiteUrl()}/images/articles/refurbished-laptops-5-picks-collage.jpg`;
+  const homeOgImageUrl = `${getSiteUrl()}/images/og/refurbished-laptops-5-picks-cover-rights-27.jpg`;
   return {
     ...base,
     title: {
@@ -92,7 +93,7 @@ export function buildHomeMetadata(locale: Locale): Metadata {
     },
     openGraph: {
       ...base.openGraph,
-      images: [{ url: homeOgImageUrl, width: 800, height: 1000, alt: homeTitle }],
+      images: [{ url: homeOgImageUrl, width: 1200, height: 630, alt: homeTitle }],
     },
     twitter: {
       ...base.twitter,

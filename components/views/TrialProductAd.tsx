@@ -1,5 +1,6 @@
 "use client";
 
+import { isAdMaterialHeld } from "@/content/ad-material-review";
 import { useEffect, useState } from "react";
 import { commercialEnabled } from "@/lib/commercial-environment";
 import { trialAdMaterials, type TrialProductId } from "@/content/trial-ad-materials-20261225";
@@ -32,6 +33,22 @@ export function TrialProductAd({ id, locale, name, placement, productionBuild, t
   const material = trialAdMaterials[id as TrialProductId];
   if (!material) return null;
   const label = labels[locale];
+  // Independent editorial figures replace merchant photos whose reuse permission
+  // could not be established. Preserve the separate issued purchase URL.
+  if (material.network === "a8" && placement === "photo") {
+    const caption = { ja: "編集部の仕様図（商品写真ではありません）", en: "Editorial specification graphic (not a product photo)", ko: "편집부 사양 안내 그림(제품 사진 아님)", zh: "编辑部规格图（非商品照片）" }[locale];
+    return <div className="roundup-official-ad">
+      <div className="roundup-official-ad__asset">
+        <img src={"/images/articles/"+id+"-editorial.svg"} alt={name+" — "+caption} width={400} height={400} style={{maxWidth:"100%",height:"auto",margin:"0 auto"}} />
+      </div>
+      <p>{caption}</p>
+    </div>;
+  }
+
+  if (isAdMaterialHeld(placement === "purchase" && material.network === "moshimo" ? "trialAdMaterials (original before permitted label substitution)" : "trialAdMaterials",id)) {
+    if (placement === "purchase") return null;
+    return <div className="roundup-official-ad"><p>{name}</p></div>;
+  }
   if (!live) {
     if (placement === "purchase") return (
       <div className="roundup-purchase-ad trial-inert-purchase">
@@ -53,20 +70,9 @@ export function TrialProductAd({ id, locale, name, placement, productionBuild, t
     // The official Moshimo product-link generator expressly permits changing
     // the visible text. All other issued markup, including its pixel, stays intact.
     const html = material.textHtmlOriginal.replace(/>([^<]*)<\/a>/,">"+label.product+"</a>");
-    return <RoundupMoshimoPurchase slug={id} locale={locale} officialHtml={html} tracking={tracking} />;
+    return <RoundupMoshimoPurchase slug={id} locale={locale} officialHtml={html} materialSource="trialAdMaterials (original before permitted label substitution)" tracking={tracking} />;
   }
-  // A8's normal Free Material URL is issued for the named media and may be
-  // used with the advertiser's permitted unmodified product photo or text.
+  // Issued A8 purchase URL remains separate from the independent figure.
   const click = () => trackAffiliateClick(material.link,tracking);
-  if (placement === "photo") return (
-    <div className="roundup-official-ad">
-      <div className="roundup-official-ad__asset">
-        <a href={material.link} rel="nofollow sponsored" target="_blank" onClick={click} aria-label={name}>
-          <img src={material.imageUrl} alt={name} style={{width:300,maxWidth:"100%",height:"auto",objectFit:"contain"}} />
-        </a>
-      </div>
-      <p>{label.live}</p>
-    </div>
-  );
   return <div className="roundup-purchase-ad"><a href={material.link} target="_blank" rel="nofollow sponsored" onClick={click}>{label.product}</a></div>;
 }

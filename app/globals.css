@@ -2700,6 +2700,20 @@ h3 {
   color: #f2f2f2;
 }
 
+/* A readable credit adjacent to the hero; no overlay or image modification. */
+.home-hero__attribution {
+  margin: 0;
+  padding: 6px clamp(16px, 2.2vw, 32px);
+  background-color: #0a0a0a;
+  color: #bdbdbd;
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.035em;
+  text-align: right;
+}
+
 .home-hero__media {
   position: absolute;
   inset: 0;
@@ -2761,6 +2775,7 @@ h3 {
       rgba(6, 6, 6, 0.1) 100%
     );
 }
+
 
 .home-hero__inner {
   position: relative;
@@ -4074,3 +4089,10 @@ h3 {
 .verified-purchase-material.cta-button--inline {width:auto!important;}
 .verified-purchase-material > a {display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:52px;padding:0 20px;border:1px solid #6f6f6f;background:transparent;color:var(--ink);font-family:var(--display);font-size:12px;letter-spacing:.22em;text-transform:uppercase;}
 .verified-purchase-material > a:hover,.verified-purchase-material > a:focus-visible {background:#f3f3f3;color:#111;border-color:#f3f3f3;}
+
+/* Keep editorial diagrams readable without affecting merchant ad artwork. */
+img[src$="-rights-26.svg"], img[src$="-rights-27.svg"] { object-fit: contain !important; object-position: center !important; filter: none !important; }
+
+/* Editorial spec tiles keep the dark palette; untouched photo/official ad artwork retains existing frames. */
+.roundup-hero__strip-cell:has(img[src$=".svg"]) { background:#14161a; }
+.roundup-hero__strip-cell:has(img[src$=".svg"]) .roundup-hero__strip-img-box { padding: 0; }

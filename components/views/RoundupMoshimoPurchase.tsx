@@ -1,5 +1,6 @@
 "use client";
 
+import { isAdMaterialHeld } from "@/content/ad-material-review";
 import { useCommercialEnabled } from "@/lib/use-commercial";
 import { commercialLabels } from "@/components/CommercialPreview";
 import type { MouseEvent } from "react";
@@ -42,15 +43,17 @@ const purchaseMaterials: Record<string, Record<Locale, string>> = {
   }
 };
 
-export function RoundupMoshimoPurchase({ slug, locale, tracking, officialHtml }: {
+export function RoundupMoshimoPurchase({ slug, locale, tracking, officialHtml, materialSource = "RoundupMoshimoPurchase" }: {
   slug: string;
   locale: Locale;
   officialHtml?: string;
+  materialSource?: string;
   tracking: AffiliateClickContext;
 }) {
   const enabled = useCommercialEnabled();
-  const html = officialHtml ?? purchaseMaterials[slug]?.[locale];
-  if (!html) return null;
+  // Do not fall back across evidence sources. A night/trial slot without its own approved material stays empty.
+  const html = officialHtml ?? (materialSource === "RoundupMoshimoPurchase" ? purchaseMaterials[slug]?.[locale] : undefined);
+  if (!html || isAdMaterialHeld(materialSource,slug)) return null;
   if (!enabled) return <div className="roundup-purchase-ad"><button type="button" disabled className="cta-button cta-button--inline" title={commercialLabels[locale].preview}>{commercialLabels[locale].product}</button></div>;
   function onClick(event: MouseEvent<HTMLDivElement>) {
     const target = event.target;

@@ -1,9 +1,14 @@
+import { EditorialAlternativeGuides } from "@/components/EditorialAlternativeGuides";
+import { getShareImagePath } from "@/lib/editorial-image";
+import { EditorialDisclosure } from "@/components/EditorialDisclosure";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { A8ProductLink } from "@/components/A8ProductLink";
 import { AdSlot } from "@/components/AdSlot";
 import { PurchaseStatus } from "@/components/PurchaseStatus";
+import { pausedPurchases } from "@/content/purchase-availability";
+import { commercialLabels } from "@/components/CommercialPreview";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import { RoundupArticleView } from "@/components/views/RoundupArticleView";
@@ -54,7 +59,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
     "@type": "Article",
     headline: article.title,
     description: article.description,
-    image: [hero.src.startsWith("http") ? hero.src : `${getSiteUrl()}${hero.src}`],
+    image: [getShareImagePath(hero.src).startsWith("http") ? getShareImagePath(hero.src) : `${getSiteUrl()}${getShareImagePath(hero.src)}`],
     datePublished: article.publishedAt,
     mainEntityOfPage: url,
     inLanguage: locale === "zh" ? "zh-CN" : locale,
@@ -94,7 +99,8 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
           ) : null}
         </p>
         <h1>{article.title}</h1>
-        <p className="pr-note">{ui.prNote}</p>
+        <p className="pr-note">{pausedPurchases[article.slug] ? commercialLabels[locale].blocked : ui.prNote}</p>
+          <EditorialDisclosure locale={locale} />
       </div>
 
       <div className="narrow article-body">
@@ -164,7 +170,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
         ) : null}
 
         {article.slug === "sony-ult-wear" && <section><h2>{sonyNotice[0]}</h2><p>{sonyNotice[1]}</p><p><a href="https://www.sony.jp/headphone/info/20250123.html" target="_blank" rel="noopener noreferrer">{sonyNotice[2]}</a></p></section>}
-        {["ugreen-55897-65w-retractable-charger", "cofo-chair-lite"].includes(article.slug) && article.sourceLinks?.length ? <section><h2>{{ja:"確認した公式仕様・販売ページ",en:"Official specifications and seller",ko:"공식 사양 및 판매 페이지",zh:"官方规格及销售页面"}[locale]}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></section> : null}
+        {article.sourceLinks?.length ? <section><h2>{{ja:"確認した公式仕様・販売ページ",en:"Official specifications and seller",ko:"공식 사양 및 판매 페이지",zh:"官方规格及销售页面"}[locale]}</h2><ul>{article.sourceLinks.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></section> : null}
         {article.note ? <p>{article.note}</p> : null}
 
         {!article.hideAffiliateCta && getAffiliateUrl(article.slug) ? (
@@ -184,6 +190,7 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
         ) : null}
 
         <PurchaseStatus slug={article.slug} locale={locale} />
+        <EditorialAlternativeGuides slug={article.slug} locale={locale} />
         <AdSlot size="rectangle" />
       </div>
 

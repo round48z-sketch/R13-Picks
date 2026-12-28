@@ -14,6 +14,7 @@ const translationMaps: Record<Exclude<Locale, "ja">, Record<string, ArticleTrans
 function mergeRoundupPicks(
   basePicks: RoundupPick[] | undefined,
   translated: RoundupPickTranslation[] | undefined,
+  locale: Exclude<Locale, "ja">,
 ): RoundupPick[] | undefined {
   if (!translated) {
     return basePicks;
@@ -24,9 +25,12 @@ function mergeRoundupPicks(
 
   return translated.map((pick) => {
     const basePick = basePicks.find((item) => item.slug === pick.slug);
+    const baseImage = basePick?.image;
+    const isEditorialDiagram = baseImage?.src.endsWith("-editorial.svg") || baseImage?.src.endsWith("-rights-26.svg") || baseImage?.src.endsWith("-rights-27.svg") || baseImage?.src.endsWith("-phase19-spec.svg");
+    const editorialAlt = { en: "Editorial specification illustration (not a product photograph)", ko: "편집부 사양 그림(상품 사진 아님)", zh: "编辑规格插图（非商品照片）" }[locale];
     return {
       ...pick,
-      image: basePick?.image ?? {
+      image: isEditorialDiagram && baseImage ? { ...baseImage, alt: pick.name + " — " + editorialAlt } : baseImage ?? {
         src: "",
         alt: pick.name,
         width: 1008,
@@ -45,6 +49,12 @@ export function localizeArticle(article: Article, locale: Locale): Article {
   if (!translation) {
     return article;
   }
+
+  const imageAlt = (src: string, ordinary: string) => {
+    if (!/-rights-(26|27)\.svg$/.test(src)) return ordinary;
+    const label = {en: "Editorial specification or buying guide (not a product photograph)", ko: "편집부 사양·구매 가이드(상품 사진 아님)", zh: "编辑规格或选购图（非商品照片）"}[locale];
+    return translation.title + " — " + label;
+  };
 
   return {
     ...article,
@@ -65,11 +75,12 @@ export function localizeArticle(article: Article, locale: Locale): Article {
     scenes: translation.scenes,
     summary: translation.summary,
     note: translation.note,
+    sourceLinks: translation.sourceLinks ?? article.sourceLinks,
     ctaLabel: translation.ctaLabel,
     overviewTitle: translation.overviewTitle ?? article.overviewTitle,
     comparisonTable: translation.comparisonTable ?? article.comparisonTable,
     picksTitle: translation.picksTitle ?? article.picksTitle,
-    picks: mergeRoundupPicks(article.picks, translation.picks),
+    picks: mergeRoundupPicks(article.picks, translation.picks, locale),
     pickFeaturesLabel: translation.pickFeaturesLabel ?? article.pickFeaturesLabel,
     pickRecommendedLabel: translation.pickRecommendedLabel ?? article.pickRecommendedLabel,
     pickCautionLabel: translation.pickCautionLabel ?? article.pickCautionLabel,
@@ -78,18 +89,19 @@ export function localizeArticle(article: Article, locale: Locale): Article {
     useCaseGroups: translation.useCaseGroups ?? article.useCaseGroups,
     image: {
       ...article.image,
-      alt: translation.imageAlt,
+      alt: imageAlt(article.image.src, translation.imageAlt),
     },
+    heroImage: (article.heroImage && /-rights-(26|27)\.svg$/.test(article.heroImage.src)) ? { ...article.heroImage, alt: imageAlt(article.heroImage.src, translation.imageAlt) } : article.heroImage,
     thumbnailImage: article.thumbnailImage
       ? {
           ...article.thumbnailImage,
-          alt: translation.imageAlt,
+          alt: imageAlt(article.thumbnailImage.src, translation.imageAlt),
         }
       : article.thumbnailImage,
     guideThumbnailImage: article.guideThumbnailImage
       ? {
           ...article.guideThumbnailImage,
-          alt: translation.imageAlt,
+          alt: imageAlt(article.guideThumbnailImage.src, translation.imageAlt),
         }
       : article.guideThumbnailImage,
   };

@@ -116,10 +116,10 @@ export const trialGuides: Article[] = [
         ],
         "linkLabel": "詳しく見る",
         "image": {
-          "src": "/images/articles/switchbot-co2-meter-vs-meter-plus.jpg",
-          "alt": "冬の窓辺の黒い机と架空の室内環境モニターのAI生成イメージ",
-          "width": 1672,
-          "height": 941
+          "src": "/images/articles/switchbot-meter-plus-new-editorial.svg",
+          "alt": "METER PLUS — editorial specifications, not a product photo",
+          "width": 800,
+          "height": 800
         }
       },
       {
@@ -147,10 +147,10 @@ export const trialGuides: Article[] = [
         ],
         "linkLabel": "詳しく見る",
         "image": {
-          "src": "/images/articles/switchbot-co2-meter-vs-meter-plus.jpg",
-          "alt": "冬の窓辺の黒い机と架空の室内環境モニターのAI生成イメージ",
-          "width": 1672,
-          "height": 941
+          "src": "/images/articles/switchbot-co2-meter-new-editorial.svg",
+          "alt": "CO₂ METER — editorial specifications, not a product photo",
+          "width": 800,
+          "height": 800
         }
       }
     ],
@@ -511,10 +511,10 @@ export const trialGuides: Article[] = [
         ],
         "linkLabel": "詳しく見る",
         "image": {
-          "src": "/images/articles/switchbot-motion-sensor-vs-pro.jpg",
-          "alt": "照明がついた暗い書斎と架空の人感センサーのAI生成イメージ",
-          "width": 1672,
-          "height": 941
+          "src": "/images/articles/switchbot-motion-sensor-new-editorial.svg",
+          "alt": "MOTION SENSOR — editorial specifications, not a product photo",
+          "width": 800,
+          "height": 800
         }
       },
       {
@@ -542,10 +542,10 @@ export const trialGuides: Article[] = [
         ],
         "linkLabel": "詳しく見る",
         "image": {
-          "src": "/images/articles/switchbot-motion-sensor-vs-pro.jpg",
-          "alt": "照明がついた暗い書斎と架空の人感センサーのAI生成イメージ",
-          "width": 1672,
-          "height": 941
+          "src": "/images/articles/switchbot-presence-sensor-new-editorial.svg",
+          "alt": "PRESENCE SENSOR PRO — editorial specifications, not a product photo",
+          "width": 800,
+          "height": 800
         }
       }
     ],
