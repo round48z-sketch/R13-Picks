@@ -1,6 +1,5 @@
 import { EditorialAlternativeGuides } from "@/components/EditorialAlternativeGuides";
 import { getShareImagePath } from "@/lib/editorial-image";
-import { EditorialDisclosure } from "@/components/EditorialDisclosure";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -100,7 +99,6 @@ export function ArticleView({ slug, locale }: { slug: string; locale: Locale }) 
         </p>
         <h1>{article.title}</h1>
         <p className="pr-note">{pausedPurchases[article.slug] ? commercialLabels[locale].blocked : ui.prNote}</p>
-          <EditorialDisclosure locale={locale} />
       </div>
 
       <div className="narrow article-body">
