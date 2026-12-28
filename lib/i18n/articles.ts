@@ -1,3 +1,4 @@
+import { getGuideEditorialPhoto } from "@/content/guide-editorial-photos";
 import type { Article, RoundupPick } from "@/content/articles";
 import type { Locale } from "@/content/i18n/config";
 import type { ArticleTranslation, RoundupPickTranslation } from "@/content/i18n/article-types";
@@ -41,13 +42,17 @@ function mergeRoundupPicks(
 }
 
 export function localizeArticle(article: Article, locale: Locale): Article {
+  const photo = getGuideEditorialPhoto(article.slug, locale);
+  const withEditorialPhoto = (value: Article): Article => photo
+    ? { ...value, heroImage: photo, thumbnailImage: photo, guideThumbnailImage: photo }
+    : value;
   if (locale === "ja") {
-    return article;
+    return withEditorialPhoto(article);
   }
 
   const translation = translationMaps[locale][article.slug];
   if (!translation) {
-    return article;
+    return withEditorialPhoto(article);
   }
 
   const imageAlt = (src: string, ordinary: string) => {
@@ -56,7 +61,7 @@ export function localizeArticle(article: Article, locale: Locale): Article {
     return translation.title + " — " + label;
   };
 
-  return {
+  return withEditorialPhoto({
     ...article,
     title: translation.title,
     seoTitle: translation.seoTitle,
@@ -104,5 +109,5 @@ export function localizeArticle(article: Article, locale: Locale): Article {
           alt: imageAlt(article.guideThumbnailImage.src, translation.imageAlt),
         }
       : article.guideThumbnailImage,
-  };
+  });
 }

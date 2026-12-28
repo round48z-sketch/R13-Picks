@@ -1,5 +1,7 @@
 "use client";
 
+import { getGuideEditorialPhoto, guidePhotoShortLabel } from "@/content/guide-editorial-photos";
+
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import Image from "next/image";
@@ -174,7 +176,8 @@ export function FeaturedStories({ articles, locale = "ja" }: FeaturedStoriesProp
                 : null;
               const thumbnail =
                 article.guideThumbnailImage ?? getArticleThumbnail(article);
-              const roundup = isRoundupThumb(article);
+              const editorialPhoto = getGuideEditorialPhoto(article.slug, locale);
+              const roundup = !editorialPhoto && isRoundupThumb(article);
               const href = localizePath(`/picks/${article.slug}`, locale);
               const current = index === selected;
 
@@ -214,11 +217,12 @@ export function FeaturedStories({ articles, locale = "ja" }: FeaturedStoriesProp
                         style={
                           roundup
                             ? { objectFit: "contain", objectPosition: "center" }
-                            : { objectFit: "cover", objectPosition: "center" }
+                            : { objectFit: "cover", objectPosition: editorialPhoto?.position ?? "center" }
                         }
                       />
                       <div className="featured-stories__shade" aria-hidden="true" />
                       <div className="featured-stories__copy">
+                        {editorialPhoto && <span className="guide-editorial-photo__label">{guidePhotoShortLabel[locale]}</span>}
                         <p className="featured-stories__meta">
                           <span>{category?.name}</span>
                           {categoryCopy?.localName ? (

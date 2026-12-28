@@ -1,3 +1,4 @@
+import { getGuideEditorialPhoto, guidePhotoShortLabel } from "@/content/guide-editorial-photos";
 import Image from "next/image";
 import Link from "next/link";
 import type { Article } from "@/content/articles";
@@ -14,7 +15,8 @@ type GuideCardProps = {
 export function GuideCard({ article, locale = "ja" }: GuideCardProps) {
   const category = getArticleCategory(article);
   const ui = getUi(locale);
-  const thumbnail = article.guideThumbnailImage ?? getArticleThumbnail(article);
+  const editorialPhoto = getGuideEditorialPhoto(article.slug, locale);
+  const thumbnail = editorialPhoto ?? article.guideThumbnailImage ?? getArticleThumbnail(article);
 
   return (
     <article className="guide-card">
@@ -26,11 +28,13 @@ export function GuideCard({ article, locale = "ja" }: GuideCardProps) {
           <Image
             src={thumbnail.src}
             alt={thumbnail.alt}
+            style={editorialPhoto ? { objectFit: "cover", objectPosition: editorialPhoto.position } : undefined}
             fill
             sizes="(max-width: 639px) 92vw, (max-width: 979px) 42vw, 240px"
           />
         </div>
         <div className="guide-card__body">
+          {editorialPhoto && <span className="guide-editorial-photo__label">{guidePhotoShortLabel[locale]}</span>}
           <p className="guide-card__meta">
             <span>{ui.popularGuidesKind}</span>
             {category ? <span aria-hidden="true">·</span> : null}

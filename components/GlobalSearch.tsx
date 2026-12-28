@@ -1,5 +1,7 @@
 "use client";
 
+import { getGuideEditorialPhoto, guidePhotoShortLabel } from "@/content/guide-editorial-photos";
+
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -208,11 +210,12 @@ export function GlobalSearch({
                         alt=""
                         fill
                         sizes="64px"
-                        style={{ objectFit: "contain", objectPosition: "center" }}
+                        style={{ objectFit: getGuideEditorialPhoto(entry.slug, locale) ? "cover" : "contain", objectPosition: getGuideEditorialPhoto(entry.slug, locale)?.position ?? "center" }}
                       />
                     </span>
                     <span className="global-search__copy">
                       <span className="global-search__category">{entry.categoryName}</span>
+                      {getGuideEditorialPhoto(entry.slug, locale) && <span className="guide-editorial-photo__label">{guidePhotoShortLabel[locale]}</span>}
                       <span className="global-search__title">{entry.title}</span>
                       <span className="global-search__excerpt">{entry.excerpt}</span>
                     </span>

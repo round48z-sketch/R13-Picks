@@ -1,3 +1,4 @@
+import { getGuideEditorialPhoto, guidePhotoShortLabel } from "@/content/guide-editorial-photos";
 import Image from "next/image";
 import Link from "next/link";
 import type { Article } from "@/content/articles";
@@ -36,8 +37,9 @@ function EditorsPickCard({
 }) {
   const ui = getUi(locale);
   const category = getArticleCategory(article);
-  const thumbnail = article.guideThumbnailImage ?? getArticleThumbnail(article);
-  const roundup = isRoundupThumb(article);
+  const editorialPhoto = getGuideEditorialPhoto(article.slug, locale);
+  const thumbnail = editorialPhoto ?? article.guideThumbnailImage ?? getArticleThumbnail(article);
+  const roundup = !editorialPhoto && isRoundupThumb(article);
 
   return (
     <article
@@ -71,11 +73,12 @@ function EditorsPickCard({
             style={
               roundup
                 ? { objectFit: "contain", objectPosition: "center" }
-                : { objectFit: "cover", objectPosition: "center" }
+                : { objectFit: "cover", objectPosition: editorialPhoto?.position ?? "center" }
             }
           />
         </div>
         <div className="editors-picks__body">
+          {editorialPhoto && <span className="guide-editorial-photo__label">{guidePhotoShortLabel[locale]}</span>}
           <p className="editors-picks__meta">{category?.name}</p>
           <h3>{article.title}</h3>
           {variant === "feature" ? (
