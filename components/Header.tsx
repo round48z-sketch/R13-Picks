@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { mediaCopy } from "@/content/i18n/media";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { categories } from "@/content/categories";
 import { getCategoryCopy } from "@/content/i18n/categories";
@@ -38,14 +39,16 @@ export function Header() {
           </Link>
           <div className="site-header__actions">
             <nav className="desktop-nav" aria-label={ui.mainNavAria}>
+              <Link href={homeHref}>{mediaCopy[locale].home}</Link>
               {categories.map((category) => (
                 <Link
                   key={category.slug}
                   href={localizePath(`/category/${category.slug}`, locale)}
                 >
-                  {category.name}
+                  {getCategoryCopy(locale, category.slug).localName}
                 </Link>
               ))}
+        <Link href={localizePath("/picks", locale)}>{mediaCopy[locale].features}</Link>
         <Link href={localizePath("/about", locale)}>{ui.aboutShort}</Link>
         <Link href={localizePath("/contact", locale)}>{ui.contactShort}</Link>
       </nav>
@@ -65,7 +68,7 @@ export function Header() {
       </header>
       {open ? (
         <div className="mobile-menu">
-          <nav aria-label={ui.mobileNavAria}>
+          <nav aria-label={ui.mobileNavAria}><Link href={homeHref}>{mediaCopy[locale].home}</Link><Link href={localizePath("/picks",locale)}>{mediaCopy[locale].features}</Link>
             {categories.map((category) => {
               const copy = getCategoryCopy(locale, category.slug);
               return (

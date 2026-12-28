@@ -1,3 +1,4 @@
+import { listingPhoto } from "@/lib/media-presentation";
 import type { Article } from "@/content/articles";
 import { getCategory, type CategorySlug } from "@/content/categories";
 import type { Locale } from "@/content/i18n/config";
@@ -128,10 +129,7 @@ function buildHaystack(article: Article, locale: Locale): string {
 export function buildGlobalSearchIndex(locale: Locale): GlobalSearchEntry[] {
   return getAllArticles().map((article) => {
     const localized = localizeArticle(article, locale);
-    const thumbnail =
-      localized.guideThumbnailImage ??
-      localized.thumbnailImage ??
-      getArticleThumbnail(localized);
+    const thumbnail = listingPhoto(localized, locale);
     const category = getCategory(localized.category);
 
     return {
@@ -142,8 +140,8 @@ export function buildGlobalSearchIndex(locale: Locale): GlobalSearchEntry[] {
       categoryName: category?.name ?? localized.category,
       productName: localized.productName,
       image: {
-        src: thumbnail.src,
-        alt: thumbnail.alt || localized.title,
+        src: thumbnail?.src ?? "",
+        alt: thumbnail?.alt || localized.title,
       },
       haystack: buildHaystack(localized, locale),
     };

@@ -35,15 +35,7 @@ export function TrialProductAd({ id, locale, name, placement, productionBuild, t
   const label = labels[locale];
   // Independent editorial figures replace merchant photos whose reuse permission
   // could not be established. Preserve the separate issued purchase URL.
-  if (material.network === "a8" && placement === "photo") {
-    const caption = { ja: "編集部の仕様図（商品写真ではありません）", en: "Editorial specification graphic (not a product photo)", ko: "편집부 사양 안내 그림(제품 사진 아님)", zh: "编辑部规格图（非商品照片）" }[locale];
-    return <div className="roundup-official-ad">
-      <div className="roundup-official-ad__asset">
-        <img src={"/images/articles/"+id+"-editorial.svg"} alt={name+" — "+caption} width={400} height={400} style={{maxWidth:"100%",height:"auto",margin:"0 auto"}} />
-      </div>
-      <p>{caption}</p>
-    </div>;
-  }
+  if (material.network === "a8" && placement === "photo") return null;
 
   if (isAdMaterialHeld(placement === "purchase" && material.network === "moshimo" ? "trialAdMaterials (original before permitted label substitution)" : "trialAdMaterials",id)) {
     if (placement === "purchase") return null;

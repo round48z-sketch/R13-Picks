@@ -1,3 +1,4 @@
+import { metadataPhoto } from "@/lib/media-presentation";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArticleView } from "@/components/views/ArticleView";
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {};
   }
   const article = localizeArticle(base, locale);
-  const thumbnail = getArticleThumbnail(article);
+  const thumbnail = metadataPhoto(article, locale);
   const metadata = buildMetadata({
     title: article.seoTitle,
     description: article.description,
