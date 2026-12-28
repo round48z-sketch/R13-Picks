@@ -4266,3 +4266,12 @@ body{letter-spacing:.012em;line-height:1.8;background:radial-gradient(ellipse at
 .media-detail .commerce-table-jump a{border:1px solid #806d4d;border-radius:3px;color:#e7ddcb;padding:7px 11px;min-height:38px;display:inline-flex;align-items:center;font-size:12px;line-height:1.4;text-decoration:none}
 .media-detail .commerce-table-jump a:hover{background:#352c20;color:var(--gold-light)}
 @media(max-width:600px){.media-detail .roundup-pick-card:has([data-product-photo-slot]){grid-template-columns:1fr!important}.media-detail .commerce-buy-row{display:grid!important;grid-template-columns:1fr;gap:10px;align-items:stretch!important}.media-detail .commerce-buy-row .cta-button,.media-detail .commerce-buy-row .roundup-purchase-ad,.media-detail .commerce-buy-row .roundup-purchase-ad>a,.media-detail .commerce-buy-row .commerce-issued-action{width:100%;min-width:0!important}.media-detail .commerce-single-action.article-cta{justify-items:stretch}.media-detail .commerce-single-action .commerce-primary,.media-detail .commerce-single-action .commerce-issued-action{width:100%}.media-detail .commerce-table-jump{padding:12px}.media-detail .commerce-table-jump a{min-height:44px}}
+
+/* Keep the official-image product cards stacked on phones, including
+   after the genuine A8/Moshimo markup is inserted. Match desktop specificity. */
+@media (max-width: 600px) {
+  .media-detail .roundup-pick-card:has([data-product-photo-slot] [data-a8-product-link]),
+  .media-detail .roundup-pick-card:has([data-product-photo-slot] .roundup-official-ad__asset > a) {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
