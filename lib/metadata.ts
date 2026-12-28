@@ -85,7 +85,7 @@ export function buildHomeMetadata(locale: Locale): Metadata {
     path: "/",
     locale,
   });
-  const homeOgImageUrl = `${getSiteUrl()}/images/og/refurbished-laptops-5-picks-cover-rights-27.jpg`;
+  const homeOgImageUrl = `${getSiteUrl()}/images/articles/guide-editorial/refurbished-laptops-5-picks.jpg`;
   return {
     ...base,
     title: {
@@ -93,7 +93,7 @@ export function buildHomeMetadata(locale: Locale): Metadata {
     },
     openGraph: {
       ...base.openGraph,
-      images: [{ url: homeOgImageUrl, width: 1200, height: 630, alt: homeTitle }],
+      images: [{ url: homeOgImageUrl, width: 1599, height: 900, alt: homeTitle }],
     },
     twitter: {
       ...base.twitter,
