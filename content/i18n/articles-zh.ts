@@ -4092,7 +4092,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     productType: "手镯",
     excerpt: "细身麻花手镯。可从金色与银色中选择。",
     intro:
-      "GLUCK（格鲁克）的 Twist bangle 是在官方网店销售的手镯。属于带麻花扭转造型的细身开口手镯，颜色有金色与银色。也提供礼品包装的选项。最新的价格与库存请在官方销售页面确认。 确切商品照片的使用许可尚在核实，暂显示提示图。外观请参阅官方商品页面。",
+      "GLUCK（格鲁克）的 Twist bangle 是在官方网店销售的手镯。属于带麻花扭转造型的细身开口手镯，颜色有金色与银色。也提供礼品包装的选项。最新的价格与库存请在官方销售页面确认。",
     pointsTitle: "GLUCK Twist bangle 是什么",
     points: [
       "品牌为 GLUCK（格鲁克）",
@@ -4134,7 +4134,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     productType: "手链",
     excerpt: "银色系链条的存在感。可选择尺寸的手链。",
     intro:
-      "GLUCK（格鲁克）的 Anchor Chain Bracelet 是在官方网店销售的链条手链。采用银色系链条，连扣件都作为设计外露是其特征。尺寸可从 S 与 M 中选择，也提供礼品包装的选项。最新的价格与库存请在官方销售页面确认。 确切商品照片的使用许可尚在核实，暂显示提示图。外观请参阅官方商品页面。",
+      "GLUCK（格鲁克）的 Anchor Chain Bracelet 是在官方网店销售的链条手链。采用银色系链条，连扣件都作为设计外露是其特征。尺寸可从 S 与 M 中选择，也提供礼品包装的选项。最新的价格与库存请在官方销售页面确认。",
     pointsTitle: "GLUCK Anchor Chain Bracelet 是什么",
     points: [
       "品牌为 GLUCK（格鲁克）",
@@ -4174,7 +4174,7 @@ export const articleTranslationsZh: Record<string, ArticleTranslation> = {
     productType: "项链",
     excerpt: "单粒锆石的马蹄造型。可从金色与银色中选择的项链。",
     intro:
-      "GLUCK（格鲁克）的 Horseshoe Necklace 是在官方网店销售的马蹄（Horseshoe）造型项链。官方将其介绍为镶入单粒锆石的设计。颜色有金色与银色，也可选择礼品包装。最新的价格与库存状况请在官方销售页面确认。 确切商品照片的使用许可尚在核实，暂显示提示图。外观请参阅官方商品页面。",
+      "GLUCK（格鲁克）的 Horseshoe Necklace 是在官方网店销售的马蹄（Horseshoe）造型项链。官方将其介绍为镶入单粒锆石的设计。颜色有金色与银色，也可选择礼品包装。最新的价格与库存状况请在官方销售页面确认。",
     points: [
       "品牌为 GLUCK（格鲁克）",
       "商品名为 Horseshoe Necklace（马蹄项链）",

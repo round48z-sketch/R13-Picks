@@ -1,3 +1,4 @@
+import { getAdditionalOfficialImage } from "@/content/official-image-additions-20261228";
 import { commerceUi } from "@/lib/commerce-presentation";
 import { getMoshimoProductLinkHtml } from "@/content/moshimo-product-links";
 import { guidePhotoCaption } from "@/content/guide-editorial-photos";
@@ -342,6 +343,7 @@ export function RoundupArticleView({
               const a8Html = paused ? undefined : getA8ProductLinkHtml(pick.slug);
               const moshimoHtml = !paused && !officialMaterials && !a8Html && reviewedMoshimoForGuide.has(pick.slug) ? getMoshimoProductLinkHtml(pick.slug) : undefined;
               const officialHtml = !paused && officialMaterials && !isTrialGuide ? (isNightGuide ? reviewMaterial("nightImageAds",pick.slug,nightImageAds[pick.slug]) : reviewMaterial("pilotMoshimoMaterials",pick.slug,getPilotMoshimoMaterial(pick.slug))) : undefined;
+              const newImageHtml = !paused && !isTrialGuide && !officialHtml && !(!officialMaterials && a8Html) && !moshimoHtml ? getAdditionalOfficialImage(pick.slug) : undefined;
               const trialTracking = { articleSlug: article.slug, articleTitle: article.title, productName: pick.name, category: article.category, language: locale };
               return (
                 <article key={pick.slug} id={`guide-pick-${pick.slug}`} className={officialMaterials ? `roundup-pick-card roundup-pick-card--editorial${isA8NightGuide ? " roundup-pick-card--night-a8" : ""}${isExtraGuide ? " roundup-pick-card--extra-a8" : ""}` : "roundup-pick-card"}>
@@ -356,6 +358,7 @@ export function RoundupArticleView({
                     </div>
                   ) : !officialMaterials && a8Html ? <div className="roundup-pick-card__official-photo" data-product-photo-slot={pick.slug} data-photo-source="single-a8"><p className="commerce-photo-caption">{commerce.photo}</p><A8ProductLink html={a8Html} locale={locale} name={pick.name}/></div>
                     : moshimoHtml ? <div className="roundup-pick-card__official-photo" data-product-photo-slot={pick.slug} data-photo-source="single-moshimo"><MoshimoOfficialMaterial html={moshimoHtml} label={adMaterialLabel} tracking={trialTracking}/></div>
+                    : newImageHtml ? <div className="roundup-pick-card__official-photo" data-product-photo-slot={pick.slug} data-photo-source={newImageHtml.includes("a8adscript")?"new-a8":"new-moshimo"}>{newImageHtml.includes("a8adscript") ? <><p className="commerce-photo-caption">{commerce.photo}</p><A8ProductLink html={newImageHtml} locale={locale} name={pick.name}/></> : <MoshimoOfficialMaterial html={newImageHtml} label={adMaterialLabel} tracking={trialTracking}/>}</div>
                     : exactPhoto ? <div className="roundup-pick-card__media"><Image src={exactPhoto.src} alt={exactPhoto.alt} fill sizes="(max-width:720px) 100vw, 280px" style={{objectFit:"contain"}} /></div> : null}
                   <div className="roundup-pick-card__content">
                     <h3>
